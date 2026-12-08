@@ -54,6 +54,18 @@ def picture(url, alt, widths, sizes, ratio=None, eager=False, cls=""):
             f'onerror="this.onerror=null;this.removeAttribute(\'srcset\');this.src=\'{e(url)}\'">')
 
 
+def faq_html(faq):
+    if not faq:
+        return ""
+    return ('<section class="sss"><h2>Sık sorulanlar</h2>' + "".join(
+        f'<details><summary>{e(q)}</summary><p>{e(a)}</p></details>' for q, a in faq) + "</section>")
+
+
+def faq_ld(faq):
+    return {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
+        {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in faq]}
+
+
 def tarih_label(iso):
     y, m, d = iso.split("-")
     return f"{int(d)} {AYLAR[int(m) - 1]} {y}"
@@ -136,6 +148,7 @@ def serit(day):
     return f"""<div class="serit" aria-label="Dubai'de şu an">
   <div class="wrap">
     <div class="h tarih"><b>{e(day["dateLabel"])}</b></div>
+    <div class="h" id="s-saat"><span class="t">Dubai saati · TR+1</span><b>–</b></div>
     <a class="h" id="s-kur" href="/piyasa/"><span class="t">1 AED</span><b>–</b></a>
     <a class="h" id="s-altin" href="/piyasa/"><span class="t">Altın 22K</span><b>–</b></a>
     <a class="h" id="s-benzin" href="/piyasa/"><span class="t">Benzin 98</span><b>{str(next((p[1] for p in FUEL.get("prices", []) if p[0] == "Super 98"), "")).replace(".", ",")} AED</b></a>
@@ -234,7 +247,7 @@ def day_page(day, all_days, guides, is_home):
   <div class="izgara">{''.join(rehber_kart(g) for g in by_slugs(guides, FEATURED))}</div>
 </section>"""
     path = "/" if is_home else f"/gun/{day['date']}/"
-    title = ("Merhaba Dubai · Dubai'de bugün bilmen gerekenler" if is_home
+    title = ("Merhaba Dubai · Dubai'de yaşayan Türkler için günlük Türkçe rehber" if is_home
              else f"{tarih_label(day['date'])}: Dubai'de o gün · Merhaba Dubai")
     desc = ("Dubai'de yaşayan ve Dubai'ye gelen Türkler için her sabah güncellenen bilgiler: etkinlikler, ulaşım, tatiller, resmi duyurular ve rehberler."
             if is_home else f"{tarih_label(day['date'])} tarihli Dubai bilgileri: " + "; ".join(i['title'] for i in [b] + items)[:150])
@@ -326,6 +339,7 @@ def guide_page(g, guides):
     <div class="makale icerik">
       {IMSAKIYE if g.get('widget') == 'imsakiye' else ''}
       {''.join(guide_section(s) for s in g['sections'])}
+      {faq_html(g.get('faq'))}
       <div class="ipucu"><h2>İşine yarayacak ipuçları</h2><ul>{''.join(f'<li>{e(t)}</li>' for t in g.get('tips', []))}</ul></div>
       <p class="kaynakkutu">Kaynaklar: {', '.join(f'<a href="{e(s["url"])}" target="_blank" rel="noopener">{e(s["name"])}</a>' for s in g.get('sources', []))}. Ücret ve kurallar değişebilir; işlem yapmadan önce ilgili kurumun sitesinden kontrol et.</p>
     </div>
@@ -342,6 +356,8 @@ def guide_page(g, guides):
               {"@type": "ListItem", "position": 1, "name": "Ana sayfa", "item": SITE + "/"},
               {"@type": "ListItem", "position": 2, "name": "Rehberler", "item": SITE + "/rehber/"},
               {"@type": "ListItem", "position": 3, "name": g["title"], "item": SITE + path}]}]
+    if g.get("faq"):
+        ld.append(faq_ld(g["faq"]))
     return layout(title=f"{g['title']} · Merhaba Dubai", desc=g["description"], path=path, body=body,
                   og_img=g.get("image"), jsonld=ld, nav="rehber")
 
@@ -501,10 +517,18 @@ document.getElementById("soru-form").addEventListener("submit", async ev => {
 
 
 
+PIYASA_FAQ = [
+    ("Dubai'de gram altın ne kadar?", "Yukarıdaki tablo, uluslararası ons fiyatı ve güncel kurdan hesaplanan 24, 22, 21 ve 18 ayar gram fiyatını dirhem ve TL olarak gösterir. Kuyumcuda bu fiyata işçilik ücreti eklenir; işçilik modele ve dükkâna göre değişir, pazarlık yapılabilir."),
+    ("Dubai'de en çok hangi ayar altın satılır?", "Dubai kuyumcularında takılarda en yaygın ayar 22 ayardır. 24 ayar genelde külçe ve gram altın olarak, 21 ve 18 ayar ise takı olarak satılır."),
+    ("1 dirhem kaç TL?", "Güncel AED-TL kuru döviz tablosunda yer alır. BAE dirhemi ABD dolarına sabittir (1 USD = 3,6725 AED), bu yüzden dirhem-TL kuru dolar-TL kuruyla birlikte hareket eder."),
+    ("Dubai'de benzin fiyatı ne kadar?", "BAE'de akaryakıt fiyatları her ayın son günü bir sonraki ay için açıklanır ve tüm emirliklerde aynıdır. Bu ayın Super 98, Special 95, E-Plus 91 ve dizel fiyatları yukarıdaki tabloda."),
+]
+
+
 def piyasa_page():
     rows = "".join(f"<tr><td>{e(n)}</td><td>{str(a).replace('.', ',')} AED</td><td>{str(b).replace('.', ',')} AED</td></tr>" for n, a, b in FUEL.get("prices", []))
     src = FUEL.get("source", {})
-    body = f"""<section class="sayfabas"><div class="wrap"><h1>Altın, döviz ve akaryakıt</h1><p>Dubai'de altın gram fiyatı, dirhemin güncel kurları ve bu ayın benzin fiyatları tek sayfada.</p></div></section>
+    body = f"""<section class="sayfabas"><div class="wrap"><h1>Dubai altın fiyatları ve dirhem kuru</h1><p>Dubai'de bugün gram altın kaç dirhem ve kaç TL, 1 dirhem kaç lira, bu ay benzin ne kadar: hepsi tek sayfada, gün içinde güncellenir.</p></div></section>
 <main class="wrap tekkolon" id="icerik">
   <section class="grup">
     <h2 class="bolum">Altın (gram)</h2>
@@ -530,6 +554,7 @@ def piyasa_page():
     </table>
     <p class="not">BAE'de akaryakıt fiyatları her ayın son günü açıklanır ve tüm emirliklerde geçerlidir. Kaynak: <a href="{e(src.get('url'))}" target="_blank" rel="noopener">{e(src.get('name'))}</a>.</p>
   </section>
+  <section class="grup">{faq_html(PIYASA_FAQ)}</section>
 </main>
 <script>
 (() => {{
@@ -552,9 +577,9 @@ def piyasa_page():
   }});
 }})();
 </script>"""
-    return layout(title="Dubai altın fiyatları, dirhem kuru ve benzin fiyatları · Merhaba Dubai",
-                  desc="Dubai'de bugün gram altın kaç dirhem ve kaç TL? AED-TL, USD, EUR kurları ve BAE'de bu ayın benzin fiyatları.",
-                  path="/piyasa/", body=body, nav="piyasa", og_img=FUEL.get("image"))
+    return layout(title="Dubai altın fiyatları bugün: gram altın, dirhem TL kuru · Merhaba Dubai",
+                  desc="Dubai'de bugün gram altın kaç dirhem ve kaç TL? 22 ve 24 ayar altın, 1 dirhem kaç lira ve BAE'de bu ayın benzin fiyatları.",
+                  path="/piyasa/", body=body, nav="piyasa", og_img=FUEL.get("image"), jsonld=[faq_ld(PIYASA_FAQ)])
 
 
 def araclar_page():

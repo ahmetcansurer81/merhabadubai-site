@@ -93,3 +93,8 @@ if(!n){n=document.createElement('div');n.className='akis-nokta';n.setAttribute('
 for(var i=0;i<k.length;i++)n.appendChild(document.createElement('i'));
 function g(){var w=k[0].offsetWidth+14,x=Math.round(a.scrollLeft/w);if(a.scrollLeft+a.clientWidth>=a.scrollWidth-4)x=k.length-1;for(var j=0;j<n.children.length;j++)n.children[j].className=j===x?'on':'';}
 a.addEventListener('scroll',function(){requestAnimationFrame(g)},{passive:true});g();})(L[q]);})();
+
+/* Şeritte canlı Dubai saati */
+(function(){var el=document.querySelector('#s-saat b');if(!el)return;
+function t(){try{el.textContent=new Date().toLocaleTimeString('tr-TR',{timeZone:'Asia/Dubai',hour:'2-digit',minute:'2-digit'})}catch(e){}}
+t();setInterval(t,15000);})();

@@ -352,3 +352,9 @@ footer .kucuk a{color:#8D7FA6}
   .panel .not{font-size:12px;padding:8px 0 4px}
 }
 .panel.acik .not,.panel.acik .not a{color:#5E4A78}
+.sss{margin:36px 0}
+.sss h2{font-family:var(--display);font-weight:800;font-size:30px;margin-bottom:10px;color:var(--mor)}
+.sss details{border-top:1px solid var(--cizgi);padding:14px 0}
+.sss details:last-child{border-bottom:1px solid var(--cizgi)}
+.sss summary{cursor:pointer;font-weight:600;font-size:18px;color:var(--murekkep);list-style-position:outside}
+.sss details p{margin-top:8px;color:#3A3045}
