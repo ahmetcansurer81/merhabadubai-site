@@ -56,25 +56,6 @@
       el.innerHTML = `<span class="t">1 AED</span><b>${fmt(d.rates.TRY)} TL</b>`;
     }).catch(() => { const el = $("s-kur"); if (el) el.hidden = true; });
 
-  const vakitler = [["Fajr","İmsak"],["Sunrise","Güneş"],["Dhuhr","Öğle"],["Asr","İkindi"],["Maghrib","Akşam"],["Isha","Yatsı"]];
-  const gun = new Date(Date.now() + 4 * 3600000).toISOString().slice(0, 10).split("-").reverse().join("-");
-  getJSON("md_vakit_" + gun, `https://api.aladhan.com/v1/timingsByCity/${gun}?city=Dubai&country=AE&method=16`, 720)
-    .then(d => {
-      const tm = d.data.timings;
-      const now = dubaiMinutes();
-      const dk = s => { const [h, m] = s.slice(0, 5).split(":").map(Number); return h * 60 + m; };
-      let sira = vakitler.findIndex(([k]) => k !== "Sunrise" && dk(tm[k]) > now);
-      if (sira < 0) sira = 0;
-      const ul = $("vakitler");
-      if (ul) ul.innerHTML = vakitler.map(([k, ad], i) =>
-        `<li${i === sira ? ' class="simdi"' : ""}><span>${ad}</span><span>${tm[k].slice(0, 5)}</span></li>`).join("");
-      const el = $("s-vakit");
-      if (el) el.innerHTML = `<span class="t">${vakitler[sira][1]}</span><b>${tm[vakitler[sira][0]].slice(0, 5)}</b>`;
-    }).catch(() => {
-      const p = $("p-vakit"); if (p) p.hidden = true;
-      const el = $("s-vakit"); if (el) el.hidden = true;
-    });
-
   // Imsakiye (Ramadan timetable) for pages that include #imsakiye
   const im = $("imsakiye");
   if (im) {

@@ -18,12 +18,18 @@ AYLAR = ["Ocak", "Şubat", "Mart", "Nisan", "Mayıs", "Haziran", "Temmuz", "Ağu
 e = lambda s: html.escape(str(s or ""), quote=True)
 
 
+# Hosts enabled in Cloudflare Images > Transformations (Sources)
+CF_OK = ("https://d8j0ntlcm91z4.cloudfront.net/user_2wC5SBsajZjVfypT6j64QkMJsx4/",)
+
+
 def img(url, w, h=None):
     """Cloudflare image transformation URL (resized, webp/avif)."""
     if not url:
         return ""
     if not url.startswith("http"):
         return url
+    if not url.startswith(CF_OK):
+        return url  # host not enabled for Cloudflare transformations: serve as is
     opts = f"width={w},quality=78,format=auto" + (f",height={h},fit=cover" if h else "")
     return f"/cdn-cgi/image/{opts}/{url}"
 
@@ -44,7 +50,8 @@ def picture(url, alt, widths, sizes, ratio=None, eager=False, cls=""):
     load = 'fetchpriority="high"' if eager else 'loading="lazy"'
     c = f' class="{cls}"' if cls else ""
     return (f'<img{c} src="{img(url, w0, h0)}" srcset="{srcset(url, widths, ratio)}" sizes="{sizes}" '
-            f'alt="{e(alt)}" {load} decoding="async">')
+            f'alt="{e(alt)}" {load} decoding="async" '
+            f'onerror="this.onerror=null;this.removeAttribute(\'srcset\');this.src=\'{e(url)}\'">')
 
 
 def tarih_label(iso):
@@ -108,7 +115,7 @@ def layout(*, title, desc, path, body, og_img=None, jsonld=None, nav="", extra_h
     <img src="/logo-white.png" alt="Merhaba Dubai" width="58" height="44">
     <p class="not">Bilgiler resmi kurumlardan ve haber kaynaklarından derlenir, her içerikte kaynağı yazılıdır. Önemli bir karar vermeden önce ilgili kurumun güncel duyurusunu kontrol et.</p>
     <a href="mailto:info@merhabadubai.com">info@merhabadubai.com</a>
-    <p class="kucuk">Hava durumu: Open-Meteo · Döviz kuru: <a href="https://www.exchangerate-api.com" rel="noopener">Rates by Exchange Rate API</a> · Namaz vakitleri: AlAdhan, yaklaşık değerlerdir.</p>
+    <p class="kucuk">Hava durumu: Open-Meteo · Döviz kuru: <a href="https://www.exchangerate-api.com" rel="noopener">Rates by Exchange Rate API</a></p>
   </div>
 </footer>
 <script src="/panel.js?v={VERSION}" defer></script>
@@ -125,7 +132,6 @@ def serit(day):
   <div class="wrap">
     <div class="h tarih"><b>{e(day["dateLabel"])}</b></div>
     <div class="h" id="s-hava"><span class="t">Hava</span><b>–</b></div>
-    <div class="h" id="s-vakit"><span class="t">Ezan</span><b>–</b></div>
     <div class="h" id="s-kur"><span class="t">1 AED</span><b>–</b></div>
     <a class="h" id="s-altin" href="/piyasa/"><span class="t">Altın 22K</span><b>–</b></a>
   </div>
@@ -141,11 +147,6 @@ def sidebar(day, guides):
             f'<li><span><a href="/etkinlikler/">{e(x["title"])}</a></span><span>{e(x["dateLabel"])}</span></li>' for x in ev) + '</ul><p class="not"><a href="/etkinlikler/">Tüm etkinlikler</a></p></div>'
     up = "".join(f"<li><span>{e(u['title'])}</span><span>{e(u['date'])}</span></li>" for u in day.get("upcoming", []))
     return f"""<aside>
-    <div class="panel" id="p-vakit">
-      <h2>Namaz vakitleri</h2>
-      <ul id="vakitler"><li><span>Yükleniyor</span><span></span></li></ul>
-      <p class="not">Dubai için yaklaşık vakitler.</p>
-    </div>
     {evp}
     <div class="panel">
       <h2>Yaklaşan tarihler</h2>
