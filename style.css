@@ -374,8 +374,8 @@ footer .kucuk a{color:#8D7FA6}
   .serit #s-hava .t{order:-1}
 }
 @media (min-width:621px){
-  .serit .h{padding:10px 14px;gap:6px}
-  .serit .t{font-size:13px}
+  .serit .h{padding:10px 11px;gap:5px}
+  .serit .t{font-size:12.5px}
   .serit b{font-size:18px}
   .serit .tarih .t{display:none}
 }
