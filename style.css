@@ -358,3 +358,4 @@ footer .kucuk a{color:#8D7FA6}
 .sss details:last-child{border-bottom:1px solid var(--cizgi)}
 .sss summary{cursor:pointer;font-weight:600;font-size:18px;color:var(--murekkep);list-style-position:outside}
 .sss details p{margin-top:8px;color:#3A3045}
+.serit .wrap{overflow-x:auto;scrollbar-width:none}.serit .wrap::-webkit-scrollbar{display:none}
