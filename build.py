@@ -132,12 +132,12 @@ def serit(day):
     return f"""<div class="serit" aria-label="Dubai'de şu an">
   <div class="wrap">
     <div class="h tarih"><b>{e(day["dateLabel"])}</b></div>
-    <div class="h" id="s-hava"><span class="t">Hava</span><b>–</b></div>
     <a class="h" id="s-kur" href="/piyasa/"><span class="t">1 AED</span><b>–</b></a>
     <a class="h" id="s-altin" href="/piyasa/"><span class="t">Altın 22K</span><b>–</b></a>
     <a class="h" id="s-benzin" href="/piyasa/"><span class="t">Benzin 98</span><b>{str(next((p[1] for p in FUEL.get("prices", []) if p[0] == "Super 98"), "")).replace(".", ",")} AED</b></a>
     <div class="h" id="s-deniz" hidden><span class="t">Deniz</span><b>–</b></div>
     <div class="h" id="s-gunes" hidden><span class="t">Gün batımı</span><b>–</b></div>
+    <div class="h" id="s-hava"><span class="t">Hava</span><b>–</b></div>
   </div>
 </div>
 <div class="uyari" id="uyari"{"" if day.get("alert") else " hidden"}><div class="wrap"><b>{e((day.get("alert") or {}).get("title", "Hava uyarısı"))}</b> <span id="uyari-metin">{e((day.get("alert") or {}).get("text", ""))}</span></div></div>"""
