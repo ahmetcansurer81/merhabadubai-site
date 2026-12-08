@@ -90,6 +90,10 @@ def layout(*, title, desc, path, body, og_img=None, jsonld=None, nav="", extra_h
 <link rel="preload" href="/barlow-condensed-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/barlow-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/style.css?v={VERSION}">
+<link rel="preconnect" href="https://api.open-meteo.com" crossorigin>
+<link rel="preconnect" href="https://open.er-api.com" crossorigin>
+<link rel="dns-prefetch" href="https://api.gold-api.com">
+<link rel="dns-prefetch" href="https://marine-api.open-meteo.com">
 {extra_head}{ld}
 </head>
 <body>
@@ -169,7 +173,7 @@ def sidebar(day, guides):
   </aside>"""
 
 
-def rehber_kart(g, sizes="(max-width:620px) 100vw, 270px"):
+def rehber_kart(g, sizes="(max-width:620px) 68vw, 270px"):
     return f"""<a class="rkart" href="/rehber/{g['slug']}/">
       <div class="foto">{picture(g.get('image'), g['title'], [320, 480, 720], sizes, ratio=4/3)}</div>
       <div class="kat">{e(g.get('category', 'Rehber'))}</div>
@@ -200,7 +204,7 @@ def day_page(day, all_days, guides, is_home):
     if others or not is_home:
         links = ([] if is_home else ['<a href="/">Bugün</a>']) + [f'<a href="/gun/{d["date"]}/">{e(tarih_label(d["date"]))}</a>' for d in others]
         arsiv = f'<p class="arsiv">Önceki günler: {" ".join(links)}</p>'
-    hero_img = picture(b.get("image"), "", [800, 1400, 2000], "100vw", ratio=None, eager=True, cls="bg")
+    hero_img = picture(b.get("image"), "", [480, 800, 1400, 2000], "(max-width:620px) 70vw, 100vw", ratio=None, eager=True, cls="bg")
     body = f"""{serit(day)}
 <section class="hero">
   {hero_img}
@@ -237,7 +241,7 @@ def day_page(day, all_days, guides, is_home):
     ld = [{"@context": "https://schema.org", "@type": "WebSite", "name": "Merhaba Dubai", "url": SITE + "/", "inLanguage": "tr", "publisher": ORG},
           {"@context": "https://schema.org", "@type": "ItemList", "itemListElement": [
               {"@type": "ListItem", "position": n + 1, "url": f"{SITE}/bilgi/{i['slug']}/", "name": i["title"]} for n, i in enumerate([b] + items)]}]
-    pre = f'<link rel="preload" as="image" href="{img(b.get("image"), 1400)}" imagesrcset="{srcset(b.get("image"), [800, 1400, 2000])}" imagesizes="100vw">\n' if b.get("image") else ""
+    pre = f'<link rel="preload" as="image" fetchpriority="high" href="{img(b.get("image"), 1400)}" imagesrcset="{srcset(b.get("image"), [480, 800, 1400, 2000])}" imagesizes="(max-width:620px) 70vw, 100vw">\n' if b.get("image") else ""
     return layout(title=title, desc=desc, path=path, body=body, og_img=b.get("image"), jsonld=ld, nav="bugun" if is_home else "", extra_head=pre)
 
 
@@ -403,7 +407,7 @@ def gmaps(q):
 
 def mekan_kart():
     return f"""<a class="rkart" href="/mekanlar/">
-      <div class="foto">{picture(MEKAN_IMG, "Türk mekânları", [320, 480, 720], "(max-width:620px) 100vw, 270px", ratio=4/3)}</div>
+      <div class="foto">{picture(MEKAN_IMG, "Türk mekânları", [320, 480, 720], "(max-width:620px) 68vw, 270px", ratio=4/3)}</div>
       <div class="kat">Türklere özel</div>
       <h3>Dubai'de Türk mekânları</h3>
     </a>"""
