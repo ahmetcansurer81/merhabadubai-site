@@ -154,7 +154,7 @@ def serit(day):
     <div class="h" id="s-gunes" hidden><span class="t">Gün batımı</span><b>–</b></div>
     <div class="h" id="s-hava"><span class="t">Hava</span><b>–</b></div>
     <div class="h" id="s-saat"><span class="t">Dubai saati · TR+1</span><b>–</b></div>
-    <div class="h tarih"><b>{e(day["dateLabel"])}</b></div>
+    <div class="h tarih"><span class="t">Bugün</span><b>{e(day["dateLabel"])}</b></div>
   </div>
 </div>
 <div class="uyari" id="uyari"{"" if day.get("alert") else " hidden"}><div class="wrap"><b>{e((day.get("alert") or {}).get("title", "Hava uyarısı"))}</b> <span id="uyari-metin">{e((day.get("alert") or {}).get("text", ""))}</span></div></div>"""

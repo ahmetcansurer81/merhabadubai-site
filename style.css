@@ -368,3 +368,8 @@ footer .kucuk a{color:#8D7FA6}
   .serit .h .t{font-size:11px;letter-spacing:.3px}
   .serit .h b{font-size:17px}
 }
+@media (max-width:620px){
+  .serit .wrap{scroll-snap-type:none}
+  .serit #s-hava{flex-direction:column;align-items:flex-start;gap:0}
+  .serit #s-hava .t{order:-1}
+}

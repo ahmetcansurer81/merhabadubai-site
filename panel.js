@@ -29,7 +29,7 @@
       const el = $("s-hava");
       const t = Math.round(d.current.temperature_2m);
       const hi = Math.round(d.daily.temperature_2m_max[0]), lo = Math.round(d.daily.temperature_2m_min[0]);
-      if (el) el.innerHTML = `<b>${t}°</b><span class="t">${hava[d.current.weather_code] || ""} · ${lo}°/${hi}°</span>`;
+      if (el) el.innerHTML = `<span class="t">Hava · ${hava[d.current.weather_code] || ""} · ${lo}°/${hi}°</span><b>${t}°</b>`;
       const gb = $("s-gunes");
       if (gb && d.daily.sunset && d.daily.sunset[0]) { gb.innerHTML = `<span class="t">Gün batımı</span><b>${d.daily.sunset[0].slice(11, 16)}</b>`; gb.hidden = false; }
       // Automatic weather alert (only if no manual alert is shown)
@@ -98,3 +98,7 @@ a.addEventListener('scroll',function(){requestAnimationFrame(g)},{passive:true})
 (function(){var el=document.querySelector('#s-saat b');if(!el)return;
 function t(){try{el.textContent=new Date().toLocaleTimeString('tr-TR',{timeZone:'Asia/Dubai',hour:'2-digit',minute:'2-digit'})}catch(e){}}
 t();setInterval(t,15000);})();
+
+/* Şeritte tarih her zaman Dubai'deki bugünün tarihi */
+(function(){var el=document.querySelector('.serit .tarih b');if(!el)return;
+try{el.textContent=new Date().toLocaleDateString('tr-TR',{timeZone:'Asia/Dubai',day:'numeric',month:'long',year:'numeric',weekday:'long'}).replace(/ (\S+)$/,', $1')}catch(e){}})();
