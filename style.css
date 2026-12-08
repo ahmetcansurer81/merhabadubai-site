@@ -212,7 +212,7 @@ footer .kucuk a{color:#8D7FA6}
 .etk h3,.mekan h3{font-family:var(--display);font-weight:800;font-size:30px;line-height:1.05;margin:4px 0 6px}
 .etk .kat{color:var(--mor);font-size:18px}
 .yer{color:var(--gri);font-size:16px;margin-bottom:6px}
-.mekanlar{list-style:none;border-top:3px solid var(--mor)}
+.mekanlar{list-style:none}
 .mekan{display:flex;justify-content:space-between;align-items:center;gap:24px;padding:22px 0;border-bottom:1px solid var(--cizgi)}
 .mekan h3{font-size:27px}
 .harita{flex:none;font-weight:600;font-size:16px;text-decoration:none;border:1.5px solid var(--mor);border-radius:4px;padding:10px 16px}

@@ -492,7 +492,7 @@ def main():
     global VERSION, EVENTS, PLACES, TODAY, MEKAN_IMG, ETKINLIK_IMG
     days = [json.loads(p.read_text(encoding="utf-8")) for p in sorted((ROOT / "content/days").glob("*.json"), reverse=True)]
     guides = json.loads((ROOT / "content/guides.json").read_text(encoding="utf-8"))
-    VERSION = days[0]["date"].replace("-", "") + "b"
+    VERSION = days[0]["date"].replace("-", "") + "c"
     TODAY = days[0]["date"]
     EVENTS = json.loads((ROOT / "content/events.json").read_text(encoding="utf-8"))
     PLACES = json.loads((ROOT / "content/places.json").read_text(encoding="utf-8"))
