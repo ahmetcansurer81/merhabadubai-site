@@ -391,7 +391,7 @@ def write(rel, text):
     p.write_text(text, encoding="utf-8")
 
 
-FEATURED = ["dubaide-ev-kiralama-ve-ejari", "emirates-id-basvuru-ve-yenileme", "turk-ehliyetini-dubai-ehliyetine-cevirme", "salik-ve-otopark-ucretleri"]
+FEATURED = ["dubai-vizesi-turk-vatandaslari", "dubaide-ev-kiralama-ve-ejari", "emirates-id-basvuru-ve-yenileme", "turk-ehliyetini-dubai-ehliyetine-cevirme"]
 TURK = ["dubaiye-yeni-geldim-ilk-30-gun", "dubai-baskonsoloslugu-islemleri", "ramazan-2027-dubai-imsakiye"]
 FUEL = {}
 EVENTS = {"events": []}

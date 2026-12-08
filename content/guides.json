@@ -1,1297 +1,1436 @@
 [
-  {
-    "slug": "dubaiye-yeni-geldim-ilk-30-gun",
-    "title": "Dubai'ye yeni geldim: ilk 30 günde yapılacaklar",
-    "short": "İlk 30 gün",
-    "category": "Türklere özel",
-    "description": "Dubai'ye yeni taşındın mı? Vize, Emirates ID, banka, SIM kart, ev, DEWA, internet, ehliyet ve sigorta: ilk 30 günün kontrol listesi doğru sırayla.",
-    "updated": "2026-12-08",
-    "updatedLabel": "Aralık 2026",
-    "image": "https://d8j0ntlcm91z4.cloudfront.net/user_2wC5SBsajZjVfypT6j64QkMJsx4/hf_20261208_175107_c580cbd0-1d4c-4337-a99c-75a6526d648d.png",
-    "intro": "Dubai'de yeni bir hayata başlarken işlerin çoğu birbirine bağlı: Emirates ID olmadan hat alamazsın, Ejari olmadan elektrik bağlatamazsın. Bu liste işleri doğru sırayla yapman için. Her adımın detaylı rehberine linkten ulaşabilirsin.",
-    "sections": [
-      {
-        "h": "1. hafta: kimlik ve iletişim",
-        "steps": [
-          "Havalimanında ya da ilk gün turist/ziyaretçi SIM kartı al; pasaportun ve vizen yeterli.",
-          "İşverenin ya da vize ajansınla oturum vizesi sürecini başlat: sağlık kontrolü ve Emirates ID biyometrisi.",
-          "UAE PASS uygulamasını kur; devlet işlemlerinin neredeyse hepsi bununla yapılıyor.",
-          "Sağlık sigortanın başladığından emin ol; vize için zaten gerekiyor."
-        ],
-        "links": [
-          [
-            "Emirates ID rehberi",
-            "/rehber/emirates-id-basvuru-ve-yenileme/"
-          ],
-          [
-            "Sağlık sigortası rehberi",
-            "/rehber/dubaide-saglik-sigortasi/"
-          ]
-        ]
-      },
-      {
-        "h": "2. hafta: banka ve hat",
-        "steps": [
-          "Emirates ID gelince (ya da başvuru belgesiyle) dijital bir bankadan hesap aç; maaşın için IBAN'ını işverenine ver.",
-          "Turist hattını kalıcı faturasız ya da faturalı hatta çevir.",
-          "Nol kartını al, şehri tanımak için metroyu kullan."
-        ],
-        "links": [
-          [
-            "Banka hesabı ve SIM kart rehberi",
-            "/rehber/dubaide-banka-hesabi-ve-sim-kart/"
-          ],
-          [
-            "Metro ve Nol kart rehberi",
-            "/rehber/dubai-metro-ve-nol-kart-rehberi/"
-          ]
-        ]
-      },
-      {
-        "h": "3. hafta: ev",
-        "steps": [
-          "Evi seç, sözleşmeyi imzala, depozito ve çekleri hazırla.",
-          "Ejari kaydını yap.",
-          "DEWA'yı bağlat ve internet başvurusu yap."
-        ],
-        "links": [
-          [
-            "Ev kiralama ve Ejari",
-            "/rehber/dubaide-ev-kiralama-ve-ejari/"
-          ],
-          [
-            "DEWA ve internet",
-            "/rehber/yeni-eve-tasinma-dewa-ve-internet/"
-          ],
-          [
-            "Taşınma maliyeti hesaplayıcı",
-            "/araclar/"
-          ]
-        ]
-      },
-      {
-        "h": "4. hafta: araç ve aile",
-        "steps": [
-          "Türk ehliyetini Dubai ehliyetine çevir; oturum aldıktan sonra yabancı ehliyetle araç kullanamazsın.",
-          "Araç alacaksan Salik hesabını ve park uygulamasını kur.",
-          "Ailen geliyorsa okul başvurularına ve aile vizesine başla.",
-          "Başkonsolosluğa adres ve iletişim bilgilerini bildirmeyi unutma."
-        ],
-        "links": [
-          [
-            "Ehliyet çevirme",
-            "/rehber/turk-ehliyetini-dubai-ehliyetine-cevirme/"
-          ],
-          [
-            "Salik ve otopark",
-            "/rehber/salik-ve-otopark-ucretleri/"
-          ],
-          [
-            "Okul seçimi",
-            "/rehber/dubaide-okul-secimi-khda/"
-          ],
-          [
-            "Konsolosluk köşesi",
-            "/rehber/dubai-baskonsoloslugu-islemleri/"
-          ]
-        ]
-      }
+ {
+  "slug": "dubaiye-yeni-geldim-ilk-30-gun",
+  "title": "Dubai'ye yeni geldim: ilk 30 günde yapılacaklar",
+  "short": "İlk 30 gün",
+  "category": "Türklere özel",
+  "description": "Dubai'ye yeni taşındın mı? Vize, Emirates ID, banka, SIM kart, ev, DEWA, internet, ehliyet ve sigorta: ilk 30 günün kontrol listesi doğru sırayla.",
+  "updated": "2026-12-08",
+  "updatedLabel": "Aralık 2026",
+  "image": "https://d8j0ntlcm91z4.cloudfront.net/user_2wC5SBsajZjVfypT6j64QkMJsx4/hf_20261208_175107_c580cbd0-1d4c-4337-a99c-75a6526d648d.png",
+  "intro": "Dubai'de yeni bir hayata başlarken işlerin çoğu birbirine bağlı: Emirates ID olmadan hat alamazsın, Ejari olmadan elektrik bağlatamazsın. Bu liste işleri doğru sırayla yapman için. Her adımın detaylı rehberine linkten ulaşabilirsin.",
+  "sections": [
+   {
+    "h": "1. hafta: kimlik ve iletişim",
+    "steps": [
+     "Havalimanında ya da ilk gün turist/ziyaretçi SIM kartı al; pasaportun ve vizen yeterli.",
+     "İşverenin ya da vize ajansınla oturum vizesi sürecini başlat: sağlık kontrolü ve Emirates ID biyometrisi.",
+     "UAE PASS uygulamasını kur; devlet işlemlerinin neredeyse hepsi bununla yapılıyor.",
+     "Sağlık sigortanın başladığından emin ol; vize için zaten gerekiyor."
     ],
-    "tips": [
-      "Pasaport, vize, Emirates ID ve Ejari'nin fotoğraflarını telefonunda bir klasörde tut; her başvuruda soruluyor.",
-      "İlk aylarda kirayı çok çekle ödemek için ev sahibiyle pazarlık yap, nakit akışın rahatlar.",
-      "Hafta sonları şehri tanımak için ücretsiz plajları ve parkları dene."
-    ],
-    "sources": [
-      {
-        "name": "u.ae (BAE resmi portalı)",
-        "url": "https://u.ae/"
-      },
-      {
-        "name": "Dubai Now",
-        "url": "https://dubainow.dubai.ae/"
-      }
+    "links": [
+     [
+      "Emirates ID rehberi",
+      "/rehber/emirates-id-basvuru-ve-yenileme/"
+     ],
+     [
+      "Sağlık sigortası rehberi",
+      "/rehber/dubaide-saglik-sigortasi/"
+     ]
     ]
-  },
-  {
-    "slug": "dubai-baskonsoloslugu-islemleri",
-    "title": "Konsolosluk köşesi: Dubai Başkonsolosluğu işlemleri",
-    "short": "Konsolosluk",
-    "category": "Türklere özel",
-    "description": "T.C. Dubai Başkonsolosluğu'nda pasaport, kimlik, nüfus, vekaletname ve askerlik işlemleri: randevu, çalışma saatleri, adres ve dövizle askerlik bilgisi.",
-    "updated": "2026-12-08",
-    "updatedLabel": "Aralık 2026",
-    "image": "https://d8j0ntlcm91z4.cloudfront.net/user_2wC5SBsajZjVfypT6j64QkMJsx4/hf_20261208_174045_98bcafc2-a88c-4053-ba77-d12d061b0252.png",
-    "intro": "Pasaport yenilemek, çocuğunu nüfusa kaydettirmek, vekaletname vermek ya da askerlik işini halletmek için gideceğin yer T.C. Dubai Başkonsolosluğu. Neredeyse tüm işlemler randevuyla yapılıyor.",
-    "sections": [
-      {
-        "h": "Adres ve çalışma saatleri",
-        "table": {
-          "head": [
-            "Bilgi",
-            "Detay"
-          ],
-          "rows": [
-            [
-              "Adres",
-              "World Trade Centre binası, Dubai"
-            ],
-            [
-              "Telefon",
-              "+971 4 331 47 88"
-            ],
-            [
-              "Çalışma saatleri",
-              "Pazartesi-Cuma 09:00-12:00 / 13:00-16:00"
-            ],
-            [
-              "Randevu",
-              "konsolosluk.gov.tr (e-Konsolosluk)"
-            ]
-          ]
-        }
-      },
-      {
-        "h": "Randevu nasıl alınır?",
-        "steps": [
-          "konsolosluk.gov.tr adresine gir ve T.C. kimlik numaranla işlemini seç.",
-          "Dubai Başkonsolosluğu'nu ve uygun saati seç.",
-          "İstenen belgeleri listeden kontrol et; eksik belge randevunu boşa çıkarır.",
-          "Randevu saatinde belgelerin asıllarıyla git."
-        ],
-        "p": [
-          "Randevusuz konsolosluk başvurusu kabul edilmiyor. Telefonla ya da e-postayla randevu verilmiyor."
-        ]
-      },
-      {
-        "h": "Kimlik, pasaport ve ehliyet teslimi",
-        "p": [
-          "Hazır olan kimlik kartı, pasaport ve ehliyetler randevusuz teslim alınabiliyor: hafta içi 10:00-12:00 arasında Başkonsolosluğa bizzat gitmen yeterli."
-        ]
-      },
-      {
-        "h": "Başlıca işlemler",
-        "list": [
-          [
-            "Pasaport ve kimlik kartı",
-            "Yeni başvuru ve yenileme randevuyla yapılır; harç ve defter bedeli işlem sırasında ödenir."
-          ],
-          [
-            "Nüfus işlemleri",
-            "Doğum, evlilik ve ölüm tescilleri. BAE'de alınan belgelerin genelde BAE Dışişleri onaylı olması gerekir."
-          ],
-          [
-            "Noter işlemleri",
-            "Vekaletname, imza tasdiki ve onaylı tercümeler."
-          ],
-          [
-            "Askerlik",
-            "Yoklama, erteleme ve dövizle askerlik başvuruları."
-          ]
-        ]
-      },
-      {
-        "h": "Dövizle askerlik",
-        "p": [
-          "Yurt dışında yaşayan ve kanundaki şartları sağlayan Türk vatandaşları askerlik yükümlülüklerini dövizle askerlik ile yerine getirebiliyor. Bedel her yıl iki kez güncelleniyor: 1 Temmuz-31 Aralık 2026 dönemi için 472.653,60 TL olarak belirlendi ve ödeme günü kuruyla dövizle ödeniyor.",
-          "Ocak 2027'de yeni dönem bedeli açıklanacak. Başvurmadan önce Başkonsolosluk duyurularını ve MSB'nin güncel şartlarını kontrol et."
-        ]
-      }
+   },
+   {
+    "h": "2. hafta: banka ve hat",
+    "steps": [
+     "Emirates ID gelince (ya da başvuru belgesiyle) dijital bir bankadan hesap aç; maaşın için IBAN'ını işverenine ver.",
+     "Turist hattını kalıcı faturasız ya da faturalı hatta çevir.",
+     "Nol kartını al, şehri tanımak için metroyu kullan."
     ],
-    "tips": [
-      "Randevular özellikle yaz ve bayram öncesi çabuk doluyor, işini erken planla.",
-      "Türkiye'ye vize başvurusu yapacak yabancı arkadaşların için başvurular aracı kuruluş üzerinden yapılıyor, Başkonsolosluk doğrudan almıyor.",
-      "Belgelerinin fotokopisini de yanında götür."
-    ],
-    "sources": [
-      {
-        "name": "T.C. Dubai Başkonsolosluğu",
-        "url": "https://dubai-cg.mfa.gov.tr/Mission/ShowAnnouncement/415614"
-      },
-      {
-        "name": "e-Konsolosluk",
-        "url": "https://www.konsolosluk.gov.tr/"
-      },
-      {
-        "name": "MSB dövizle askerlik bedeli duyurusu",
-        "url": "https://vasington-be.mfa.gov.tr/Content/assets/consulate/images/localCache/1/1bb8feba-0915-4c2d-97b8-27d9d01fdfe5.pdf"
-      }
+    "links": [
+     [
+      "Banka hesabı ve SIM kart rehberi",
+      "/rehber/dubaide-banka-hesabi-ve-sim-kart/"
+     ],
+     [
+      "Metro ve Nol kart rehberi",
+      "/rehber/dubai-metro-ve-nol-kart-rehberi/"
+     ]
     ]
-  },
-  {
-    "slug": "ramazan-2027-dubai-imsakiye",
-    "title": "Ramazan 2027 Dubai: imsakiye, bayram tatili ve bilmen gerekenler",
-    "short": "Ramazan 2027",
-    "category": "Türklere özel",
-    "widget": "imsakiye",
-    "description": "Ramazan 2027 Dubai'de ne zaman başlıyor? Dubai imsakiyesi, Ramazan Bayramı ve Kurban Bayramı tatil tarihleri, Ramazan'da çalışma saatleri ve günlük hayat.",
-    "updated": "2026-12-08",
-    "updatedLabel": "Aralık 2026",
-    "image": "https://d8j0ntlcm91z4.cloudfront.net/user_2wC5SBsajZjVfypT6j64QkMJsx4/hf_20261208_174033_76c2dfdb-f325-43d2-8e9e-da02a5e54723.png",
-    "intro": "Astronomik hesaplara göre Ramazan 2027 BAE'de 8 Şubat Pazartesi başlıyor. Kesin tarih hilalin görülmesinden sonra resmi olarak açıklanacak. Aşağıdaki imsakiye Dubai için otomatik hesaplanıyor.",
-    "sections": [
-      {
-        "h": "Önemli tarihler",
-        "table": {
-          "head": [
-            "Ne",
-            "Beklenen tarih"
-          ],
-          "rows": [
-            [
-              "Ramazan'ın ilk günü",
-              "8 Şubat 2027, Pazartesi"
-            ],
-            [
-              "Ramazan Bayramı (resmi tatil)",
-              "9-11 Mart, Ramazan 30 gün sürerse 9-12 Mart"
-            ],
-            [
-              "Arefe ve Kurban Bayramı (resmi tatil)",
-              "15-18 Mayıs 2027"
-            ]
-          ]
-        },
-        "p": [
-          "Tarihler astronomik tahmindir; BAE hilal gözlem komitesinin açıklamasıyla kesinleşir. Bayram tatilleri kamu ve özel sektör için aynıdır ve başka güne kaydırılamaz."
-        ]
-      },
-      {
-        "h": "Ramazan'da günlük hayat",
-        "p": [
-          "Ramazan boyunca çalışma saatleri kısalır; özel sektörde mesai genelde günde iki saat azalır. Okullar ve devlet daireleri de kısa saatlerle çalışır.",
-          "Gün içinde toplu alanlarda yemek ve içmek konusunda saygılı olmak beklenir. Restoranların çoğu gündüz de açık, akşamları ise iftar ve sahur menüleri sunar.",
-          "Salik ve bazı ulaşım hizmetlerinde Ramazan'a özel saatler uygulanıyor; ayrıntılar Ramazan başlamadan önce açıklanır, biz de günlük bültende paylaşacağız."
-        ]
-      }
+   },
+   {
+    "h": "3. hafta: ev",
+    "steps": [
+     "Evi seç, sözleşmeyi imzala, depozito ve çekleri hazırla.",
+     "Ejari kaydını yap.",
+     "DEWA'yı bağlat ve internet başvurusu yap."
     ],
-    "tips": [
-      "İftardan hemen önce trafik çok yoğun olur, yolculuğunu buna göre planla.",
-      "Camilerin ve iftar çadırlarının çevresinde park ve trafik düzenlemelerine dikkat et.",
-      "Fitre ve zekât için güvenilir, resmi lisanslı kuruluşları tercih et."
-    ],
-    "sources": [
-      {
-        "name": "Gulf News",
-        "url": "https://gulfnews.com/living-in-uae/ask-us/ramadan-2027-eid-al-fitr-eid-al-adha-uae-public-holidays-1.500712923"
-      },
-      {
-        "name": "Khaleej Times",
-        "url": "https://www.khaleejtimes.com/uae/ramadan-eid-al-fitr-eid-al-adha-2027-likely-dates"
-      },
-      {
-        "name": "Namaz vakitleri: AlAdhan",
-        "url": "https://aladhan.com/"
-      }
+    "links": [
+     [
+      "Ev kiralama ve Ejari",
+      "/rehber/dubaide-ev-kiralama-ve-ejari/"
+     ],
+     [
+      "DEWA ve internet",
+      "/rehber/yeni-eve-tasinma-dewa-ve-internet/"
+     ],
+     [
+      "Taşınma maliyeti hesaplayıcı",
+      "/araclar/"
+     ]
     ]
-  },
-  {
-    "slug": "dubai-istanbul-ucus-ve-seyahat-rehberi",
-    "title": "Dubai-İstanbul uçuşları ve seyahat ipuçları",
-    "short": "Uçuş ve seyahat",
-    "category": "Türklere özel",
-    "description": "Dubai'den İstanbul'a hangi havayolları uçuyor, hangi havalimanına iniliyor, yoğun dönemler ne zaman? DXB'de vakit kazandıran ipuçları Türkçe.",
-    "updated": "2026-12-08",
-    "updatedLabel": "Aralık 2026",
-    "image": "https://d8j0ntlcm91z4.cloudfront.net/user_2wC5SBsajZjVfypT6j64QkMJsx4/hf_20261208_174048_9b15ae41-8fe8-4b81-8999-981b4957a2ae.png",
-    "intro": "Dubai ile İstanbul arası yaklaşık 5 saatlik bir uçuş ve gün boyu sefer var. Doğru havalimanı, doğru saat ve yoğun dönemleri bilirsen hem para hem zaman kazanırsın.",
-    "sections": [
-      {
-        "h": "Kimler uçuyor?",
-        "list": [
-          [
-            "Emirates",
-            "İstanbul Havalimanı'na (IST) günde birkaç sefer."
-          ],
-          [
-            "Turkish Airlines",
-            "İstanbul Havalimanı'na (IST) günlük seferler."
-          ],
-          [
-            "flydubai",
-            "Hem İstanbul Havalimanı'na hem Sabiha Gökçen'e (SAW) uçuyor."
-          ],
-          [
-            "Pegasus ve AJet",
-            "Sabiha Gökçen'e (SAW) uygun fiyatlı seferler, genelde gece ve sabaha karşı."
-          ]
-        ],
-        "p": [
-          "Türkiye saati Dubai'den 1 saat geride. Uçuş süresi ortalama 4,5-5,5 saat."
-        ]
-      },
-      {
-        "h": "Yoğun dönemler",
-        "p": [
-          "Kasım sonundan Ocak ortasına kadar DXB yılın en yoğun dönemini yaşıyor; 27 Kasım 2026-16 Ocak 2027 arasında 12 milyondan fazla yolcu bekleniyor. Bayramlar, okul tatilleri ve yılbaşı haftası da hem fiyatların hem kuyrukların arttığı zamanlar.",
-          "Bu dönemlerde uçuştan en az 3 saat önce havalimanında olmak ve check-in'i önceden yapmak en güvenli yol."
-        ]
-      },
-      {
-        "h": "DXB'de vakit kazandıran ipuçları",
-        "steps": [
-          "Online check-in yap ve biniş kartını telefonuna kaydet.",
-          "Emirates ile uçuyorsan uçuştan 24 saat önceye kadar erken bagaj teslimi ya da DIFC'deki şehir içi check-in noktasını kullanabilirsin.",
-          "BAE oturumun varsa pasaport kontrolünde akıllı kapıları (smart gates) kullan.",
-          "Havalimanına metroyla gitmek yoğun günlerde trafikten kurtarır."
-        ]
-      }
+   },
+   {
+    "h": "4. hafta: araç ve aile",
+    "steps": [
+     "Türk ehliyetini Dubai ehliyetine çevir; oturum aldıktan sonra yabancı ehliyetle araç kullanamazsın.",
+     "Araç alacaksan Salik hesabını ve park uygulamasını kur.",
+     "Ailen geliyorsa okul başvurularına ve aile vizesine başla.",
+     "Başkonsolosluğa adres ve iletişim bilgilerini bildirmeyi unutma."
     ],
-    "tips": [
-      "Pasaportunun en az 6 ay geçerli olduğundan emin ol; Türkiye'ye girişte sorun olmasa da dönüşte ve aktarmalarda gerekebilir.",
-      "Sabiha Gökçen'e inen uçuşlarda şehir içi ulaşım süresini hesaba kat.",
-      "Bayram dönemi biletlerini en az 1-2 ay önceden al."
-    ],
-    "sources": [
-      {
-        "name": "Wego: Dubai-İstanbul uçuşları",
-        "url": "https://blog.wego.com/dubai-istanbul-flights/"
-      },
-      {
-        "name": "Khaleej Times",
-        "url": "https://www.khaleejtimes.com/uae/dubai-airport-passengers-increase-winter-holiday-travel-season"
-      },
-      {
-        "name": "Emirates",
-        "url": "https://www.emirates.com/media-centre/emirates-highlights-extra-busy-december-with-over-23-million-departures-and-25-million-arrivals/"
-      }
+    "links": [
+     [
+      "Ehliyet çevirme",
+      "/rehber/turk-ehliyetini-dubai-ehliyetine-cevirme/"
+     ],
+     [
+      "Salik ve otopark",
+      "/rehber/salik-ve-otopark-ucretleri/"
+     ],
+     [
+      "Okul seçimi",
+      "/rehber/dubaide-okul-secimi-khda/"
+     ],
+     [
+      "Konsolosluk köşesi",
+      "/rehber/dubai-baskonsoloslugu-islemleri/"
+     ]
     ]
-  },
-  {
-    "slug": "emirates-id-basvuru-ve-yenileme",
-    "title": "Emirates ID başvurusu ve yenileme: adım adım rehber",
-    "short": "Emirates ID",
-    "description": "Dubai'de Emirates ID nasıl alınır, nasıl yenilenir, kaybolursa ne yapılır? ICP başvurusu, gecikme cezası ve muafiyet adımları Türkçe.",
-    "updated": "2026-12-08",
-    "updatedLabel": "Aralık 2026",
-    "image": "https://d8j0ntlcm91z4.cloudfront.net/user_2wC5SBsajZjVfypT6j64QkMJsx4/hf_20261208_172519_a720b00f-22bd-46e6-bf37-1044baacef91.png",
-    "intro": "Emirates ID, BAE'de yaşayan herkesin taşıması gereken kimlik kartı. Banka hesabından telefon hattına, kiradan hastaneye kadar neredeyse her işlemde isteniyor. Kartı Federal Kimlik, Vatandaşlık, Gümrük ve Liman Güvenliği Kurumu (ICP) veriyor.",
-    "sections": [
-      {
-        "h": "İlk başvuru ne zaman yapılır?",
-        "p": [
-          "Emirates ID başvurusu oturum vizesiyle birlikte ilerler. Vize süreci başladığında kimlik başvurusu da açılır, çoğu şirket ya da vize ajansı bu adımı senin yerine yapar.",
-          "Kendin başvuracaksan ICP'nin internet sitesini, UAEICP uygulamasını ya da yetkili bir typing center'ı kullanabilirsin. Parmak izi ve fotoğraf için bir ICP merkezine çağrılabilirsin; çağrı SMS ile gelir."
-        ]
-      },
-      {
-        "h": "Yenileme nasıl yapılır?",
-        "p": [
-          "Oturum vizesi olanlar kimliği vize yenilenirken birlikte yeniler, kart tek başına erken yenilenemez. Süre dolmaya yaklaşınca ICP SMS ile hatırlatma gönderir."
-        ],
-        "steps": [
-          "UAE PASS ile ICP sitesine ya da UAEICP uygulamasına gir.",
-          "Hizmetler bölümünden kimlik kartı yenileme işlemini seç.",
-          "Pasaport ve vize bilgilerini kontrol et, istenen belgeleri yükle.",
-          "Ücreti öde. Biyometri gerekiyorsa randevu SMS'i gelir.",
-          "Yeni kart kuryeyle adresine gelir ya da merkezden teslim alırsın."
-        ]
-      },
-      {
-        "h": "Ücretler",
-        "p": [
-          "Devlet ücreti kartın geçerlilik süresine göre hesaplanır; 2026 itibarıyla geçerlilik yılı başına yaklaşık 100 AED. Üzerine ICP hizmet bedeli, typing center ücreti ve kurye eklenebilir. Ödeme ekranında çıkan toplam tutar esastır."
-        ]
-      },
-      {
-        "h": "Geciktirirsen ne olur?",
-        "p": [
-          "Süresi dolan kartı geç yenilemenin cezası günlük 20 AED. Yurt dışında kalma gibi bazı durumlarda ICP sitesinden gecikme cezası muafiyeti istenebiliyor; başvuru yine UAE PASS ile yapılıyor ve sonuç SMS ile bildiriliyor."
-        ]
-      },
-      {
-        "h": "Kart kaybolursa ya da hasar görürse",
-        "p": [
-          "Önce kaybı bildir, sonra ICP sitesi, uygulaması ya da bir ICP merkezi üzerinden yenisini iste. Acil ihtiyaç varsa ICP merkezlerindeki hızlı (Fawri) hizmetle kart 24 saat içinde çıkarılabiliyor."
-        ]
-      }
+   }
+  ],
+  "tips": [
+   "Pasaport, vize, Emirates ID ve Ejari'nin fotoğraflarını telefonunda bir klasörde tut; her başvuruda soruluyor.",
+   "İlk aylarda kirayı çok çekle ödemek için ev sahibiyle pazarlık yap, nakit akışın rahatlar.",
+   "Hafta sonları şehri tanımak için ücretsiz plajları ve parkları dene."
+  ],
+  "sources": [
+   {
+    "name": "u.ae (BAE resmi portalı)",
+    "url": "https://u.ae/"
+   },
+   {
+    "name": "Dubai Now",
+    "url": "https://dubainow.dubai.ae/"
+   }
+  ]
+ },
+ {
+  "slug": "dubai-baskonsoloslugu-islemleri",
+  "title": "Konsolosluk köşesi: Dubai Başkonsolosluğu işlemleri",
+  "short": "Konsolosluk",
+  "category": "Türklere özel",
+  "description": "T.C. Dubai Başkonsolosluğu'nda pasaport, kimlik, nüfus, vekaletname ve askerlik işlemleri: randevu, çalışma saatleri, adres ve dövizle askerlik bilgisi.",
+  "updated": "2026-12-08",
+  "updatedLabel": "Aralık 2026",
+  "image": "https://d8j0ntlcm91z4.cloudfront.net/user_2wC5SBsajZjVfypT6j64QkMJsx4/hf_20261208_174045_98bcafc2-a88c-4053-ba77-d12d061b0252.png",
+  "intro": "Pasaport yenilemek, çocuğunu nüfusa kaydettirmek, vekaletname vermek ya da askerlik işini halletmek için gideceğin yer T.C. Dubai Başkonsolosluğu. Neredeyse tüm işlemler randevuyla yapılıyor.",
+  "sections": [
+   {
+    "h": "Adres ve çalışma saatleri",
+    "table": {
+     "head": [
+      "Bilgi",
+      "Detay"
+     ],
+     "rows": [
+      [
+       "Adres",
+       "World Trade Centre binası, Dubai"
+      ],
+      [
+       "Telefon",
+       "+971 4 331 47 88"
+      ],
+      [
+       "Çalışma saatleri",
+       "Pazartesi-Cuma 09:00-12:00 / 13:00-16:00"
+      ],
+      [
+       "Randevu",
+       "konsolosluk.gov.tr (e-Konsolosluk)"
+      ]
+     ]
+    }
+   },
+   {
+    "h": "Randevu nasıl alınır?",
+    "steps": [
+     "konsolosluk.gov.tr adresine gir ve T.C. kimlik numaranla işlemini seç.",
+     "Dubai Başkonsolosluğu'nu ve uygun saati seç.",
+     "İstenen belgeleri listeden kontrol et; eksik belge randevunu boşa çıkarır.",
+     "Randevu saatinde belgelerin asıllarıyla git."
     ],
-    "tips": [
-      "Kart bilgilerin UAE PASS'a bağlı; telefon numaranı güncel tut, tüm bildirimler SMS ile geliyor.",
-      "Vize yenilemeyi son haftaya bırakma, kimlik de onunla birlikte gecikir.",
-      "Typing center kullanırsan hizmet bedeli biraz yüksek olur ama form hatası riski azalır."
-    ],
-    "sources": [
-      {
-        "name": "u.ae (BAE resmi portalı)",
-        "url": "https://u.ae/en/information-and-services/visa-and-emirates-id/emirates-id"
-      },
-      {
-        "name": "ICP",
-        "url": "https://icp.gov.ae/"
-      }
-    ],
-    "category": "Vize ve resmi işler"
-  },
-  {
-    "slug": "bae-golden-visa-kimler-alabilir",
-    "title": "BAE Golden Visa: kimler alabilir, nasıl başvurulur?",
-    "short": "Golden Visa",
-    "category": "Vize ve resmi işler",
-    "description": "BAE Golden Visa (10 yıllık oturum) için gayrimenkul, maaş ve yatırımcı şartları, başvuru adımları ve dikkat edilmesi gerekenler Türkçe.",
-    "updated": "2026-12-08",
-    "updatedLabel": "Aralık 2026",
-    "image": "https://d8j0ntlcm91z4.cloudfront.net/user_2wC5SBsajZjVfypT6j64QkMJsx4/hf_20261208_174036_7a88c4c0-820c-4296-8a51-ae3e4de9734c.png",
-    "intro": "Golden Visa, BAE'nin 10 yıllık ve kendi kendine sponsor olduğun oturum izni. İşverene ya da yerel bir sponsora bağlı kalmadan yaşamanı sağlar, ailene de sponsor olabilirsin. Şartlar başvurduğun kategoriye göre değişiyor.",
-    "sections": [
-      {
-        "h": "En sık kullanılan yollar",
-        "list": [
-          [
-            "Gayrimenkul yatırımcısı",
-            "Toplam değeri en az 2 milyon AED olan mülk. Birden fazla mülk birleştirilebiliyor; mülk değeri DLD'nin resmi değerlemesiyle de kabul edilebiliyor. İpotekli ve projeden alınan (off-plan) mülkler de belirli şartlarla sayılıyor."
-          ],
-          [
-            "Yüksek maaşlı profesyonel",
-            "Aylık en az 30.000 AED temel maaş, lisans diploması ve uygun meslek sınıflandırması."
-          ],
-          [
-            "Şirket ortağı / yatırımcı",
-            "Şirketteki payın en az 2 milyon AED değerinde olması."
-          ],
-          [
-            "Yetenek ve aday gösterilenler",
-            "Girişimciler, bilim insanları, sanatçılar, sporcular ve üstün başarılı öğrenciler için ilgili kurumun onayıyla ayrı kategoriler var."
-          ]
-        ]
-      },
-      {
-        "h": "Başvuru adımları",
-        "steps": [
-          "Hangi kategoriye uyduğunu belirle ve belgelerini topla (tapu, maaş belgesi, diploma onayı, şirket evrakı).",
-          "Dubai'de başvuruyu GDRFA (ICP) kanalları üzerinden ya da gayrimenkul yolunda DLD üzerinden başlat.",
-          "Ücretleri öde, sağlık kontrolü ve Emirates ID biyometrisini tamamla.",
-          "Onaydan sonra vize ve yeni Emirates ID düzenlenir."
-        ]
-      },
-      {
-        "h": "Dikkat edilmesi gerekenler",
-        "p": [
-          "Golden Visa sahipleri de sağlık sigortası yaptırmak zorunda. Gayrimenkul yolunda mülkü satarsan ve yerine şartları karşılayan başka bir mülk koymazsan yenileme hakkını kaybedebilirsin.",
-          "Başvuruların gecikmesinin en sık nedeni eksik ya da onaysız belgeler, özellikle diploma tasdiki ve gelir kaynağı belgeleri."
-        ]
-      }
-    ],
-    "tips": [
-      "\"Ücret karşılığı Golden Visa garanti ediyoruz\" diyen aracılara dikkat et; resmi şartlar kamuya açık.",
-      "Diplomanı Türkiye'de ve BAE'de tasdik ettirmek zaman alır, en baştan başla.",
-      "Eşin ve çocukların için sponsorluk Golden Visa süresine bağlı olarak verilir."
-    ],
-    "sources": [
-      {
-        "name": "u.ae (BAE resmi portalı)",
-        "url": "https://u.ae/en/information-and-services/visa-and-emirates-id/residence-visas/golden-visa"
-      },
-      {
-        "name": "The National",
-        "url": "https://www.thenationalnews.com/news/uae/2025/01/01/how-rules-for-obtaining-uaes-10-year-golden-visa-have-been-updated/"
-      }
+    "p": [
+     "Randevusuz konsolosluk başvurusu kabul edilmiyor. Telefonla ya da e-postayla randevu verilmiyor."
     ]
-  },
-  {
-    "slug": "dubaide-banka-hesabi-ve-sim-kart",
-    "title": "Dubai'de banka hesabı açma ve SIM kart alma",
-    "short": "Banka ve SIM kart",
-    "category": "Vize ve resmi işler",
-    "description": "Dubai'de dijital ve klasik bankalarda hesap açma şartları, minimum bakiye, gerekli belgeler; du, e& ve Virgin Mobile'dan turist ve kalıcı hat alma.",
-    "updated": "2026-12-08",
-    "updatedLabel": "Aralık 2026",
-    "image": "https://d8j0ntlcm91z4.cloudfront.net/user_2wC5SBsajZjVfypT6j64QkMJsx4/hf_20261208_175110_c64466df-f44a-490c-a07d-befd7990b634.png",
-    "intro": "Maaşını almak, kirayı ödemek ve çoğu hizmete abone olmak için BAE'de bir banka hesabına ve kendi adına kayıtlı bir telefon hattına ihtiyacın var. İkisi de birkaç dakikada açılabiliyor, yeter ki doğru belgelerin elinde olsun.",
-    "sections": [
-      {
-        "h": "Banka hesabı: dijital mi klasik mi?",
-        "list": [
-          [
-            "Dijital bankalar",
-            "Liv (Emirates NBD), Wio, Mashreq Neo, ADCB Hayyak gibi bankalarda hesap telefondan 10-15 dakikada açılabiliyor; çoğunda minimum bakiye şartı yok. Yeni gelenler için en hızlı yol."
-          ],
-          [
-            "Klasik bankalar",
-            "Emirates NBD, FAB, ADCB gibi bankalar geniş şube ağı ve kredi seçenekleri sunar. Hesap açılışı birkaç iş günü sürebilir ve bazı hesaplarda 3.000-5.000 AED civarında minimum ortalama bakiye şartı olabilir."
-          ]
-        ]
-      },
-      {
-        "h": "Gerekli belgeler",
-        "steps": [
-          "Geçerli pasaport ve BAE oturum vizesi",
-          "Emirates ID (bazı bankalar başvuru belgesini de kabul ediyor)",
-          "Maaş belgesi ya da işveren yazısı (maaş hesabı için)",
-          "Adres bilgisi (Ejari ya da kira sözleşmesi bazı bankalarda isteniyor)"
-        ]
-      },
-      {
-        "h": "Hesap açmadan önce sor",
-        "p": [
-          "Minimum ortalama bakiye ne kadar ve altına düşersen ne kadar ücret kesiliyor? İşini değiştirip maaş yatmazsa hesaba ne oluyor? Türkiye'ye para gönderirken komisyon ve kur farkı ne kadar? Bu üç soru seni ileride sürpriz ücretlerden korur."
-        ]
-      },
-      {
-        "h": "SIM kart",
-        "p": [
-          "BAE'de üç operatör var: e& (eski adıyla Etisalat), du ve du altyapısını kullanan Virgin Mobile. Her hat bir kimliğe kayıtlı olmak zorunda; kimliği olmayan hat yok.",
-          "Yeni geldiysen ve Emirates ID'n henüz çıkmadıysa pasaport ve vizenle turist hattı alabilirsin; havalimanında da satılıyor. Emirates ID'n gelince aynı numarayı kalıcı faturasız ya da faturalı hatta çevirebilirsin."
-        ]
-      }
-    ],
-    "tips": [
-      "Emirates ID'ni yenilediğinde hat kaydını da operatör uygulamasından UAE PASS ile güncelle; yoksa hat askıya alınabilir.",
-      "Türkiye'ye düzenli para gönderiyorsan banka uygulaması ile döviz bürolarının kurunu karşılaştır.",
-      "Kira ödemesi için çek defteri gerekebilir; dijital bankaların çoğu çek defteri vermiyor, bunu baştan kontrol et."
-    ],
-    "sources": [
-      {
-        "name": "Gulf News: SIM kart seçenekleri",
-        "url": "https://gulfnews.com/living-in-uae/telephone-internet/new-to-the-uae--what-are-my-sim-card-options-1.1656337696506"
-      },
-      {
-        "name": "BAE Merkez Bankası",
-        "url": "https://www.centralbank.ae/"
-      }
+   },
+   {
+    "h": "Kimlik, pasaport ve ehliyet teslimi",
+    "p": [
+     "Hazır olan kimlik kartı, pasaport ve ehliyetler randevusuz teslim alınabiliyor: hafta içi 10:00-12:00 arasında Başkonsolosluğa bizzat gitmen yeterli."
     ]
-  },
-  {
-    "slug": "dubaide-ev-kiralama-ve-ejari",
-    "title": "Dubai'de ev kiralama ve Ejari: adım adım",
-    "short": "Ev kiralama ve Ejari",
-    "category": "Ev ve yaşam",
-    "description": "Dubai'de ev kiralarken nelere dikkat etmeli? Kira çekleri, depozito, emlakçı komisyonu, Ejari kaydı ve ücretleri, sözleşme yenileme Türkçe anlatıldı.",
-    "updated": "2026-12-08",
-    "updatedLabel": "Aralık 2026",
-    "image": "https://d8j0ntlcm91z4.cloudfront.net/user_2wC5SBsajZjVfypT6j64QkMJsx4/hf_20261208_174037_57478da5-20c1-4b52-b06a-066dc4e851f6.png",
-    "intro": "Dubai'de ev bulmak hızlı ilerler ama sözleşmeyi imzalamadan önce bilmen gereken birkaç kural var. Bu rehberde ev ararken dikkat edeceklerini ve kira sözleşmesinin resmi kaydı olan Ejari'yi adım adım anlattık.",
-    "sections": [
-      {
-        "h": "Ev ararken bilmen gerekenler",
-        "p": [
-          "Kiralar genelde yıllık konuşulur ve 1 ile 4 arasında çekle ödenir; çek sayısı arttıkça ev sahibi daha yüksek fiyat isteyebilir. Yeni bir seçenek olarak bazı yeni sözleşmelerde kirayı aylık ödeme imkânı da var.",
-          "Ev sahipleri genelde depozito ister; eşyasız evlerde yıllık kiranın yaklaşık yüzde 5'i, eşyalı evlerde yüzde 10'u yaygın uygulamadır. Emlakçı kullanırsan komisyon çoğunlukla yıllık kiranın yüzde 5'i civarındadır. Emlakçının RERA kayıtlı olduğunu kontrol et."
-        ]
-      },
-      {
-        "h": "Ejari nedir, neden önemli?",
-        "p": [
-          "Ejari, kira sözleşmenin Dubai Tapu Dairesi (DLD) sistemine resmi kaydıdır. Ejari olmadan elektrik-su (DEWA) bağlatamaz, aile vizesi alamaz ve anlaşmazlık durumunda haklarını kolayca savunamazsın.",
-          "Kasım 2026'dan itibaren DubaiNow uygulamasında Ejari kaydı ile DEWA bağlantısı tek bir işlem içinde yapılabiliyor."
-        ]
-      },
-      {
-        "h": "Ejari kaydı nasıl yapılır?",
-        "steps": [
-          "Dubai REST ya da DubaiNow uygulamasını indir, UAE PASS ile giriş yap.",
-          "RERA hizmetleri altından kira sözleşmesi kaydını seç.",
-          "İmzalı standart kira sözleşmesini (unified tenancy contract), Emirates ID'ni ve ev sahibinin tapu belgesini yükle.",
-          "Ücreti öde. Onaylanınca Ejari belgesi e-postana gelir.",
-          "İstersen işlemi yetkili bir Real Estate Trustee Centre'da da yaptırabilirsin."
-        ]
-      },
-      {
-        "h": "Ücretler",
-        "table": {
-          "head": [
-            "Kanal",
-            "Yaklaşık ücret"
-          ],
-          "rows": [
-            [
-              "Online (Dubai REST, DubaiNow)",
-              "177,75 AED"
-            ],
-            [
-              "Trustee Centre (yüz yüze)",
-              "220 AED civarı"
-            ]
-          ]
-        },
-        "p": [
-          "Ücretler merkezlere göre biraz değişebilir; ödeme ekranında çıkan tutar esastır."
-        ]
-      },
-      {
-        "h": "Yenileme ve çıkış",
-        "p": [
-          "Her yeni ya da yenilenen sözleşme için Ejari yeniden yapılır. Ev sahibinin sözleşme koşullarını değiştirmek istemesi halinde sana süresi bitmeden en az 90 gün önce haber vermesi gerekir.",
-          "Evden çıkarken Ejari'nin iptal edildiğinden ve DEWA hesabının kapatıldığından emin ol; aksi halde yeni evine kayıt yaparken sorun yaşayabilirsin."
-        ]
-      }
-    ],
-    "tips": [
-      "Kira artışlarında RERA kira endeksi esas alınır; ev sahibinin istediği artışı endeksten kontrol et.",
-      "Evi teslim alırken fotoğraf ve video çek, depozitonu geri alırken işine yarar.",
-      "Peşin ödenen tutarlar için mutlaka makbuz ya da banka kaydı iste."
-    ],
-    "sources": [
-      {
-        "name": "Dubai Land Department",
-        "url": "https://dubailand.gov.ae/"
-      },
-      {
-        "name": "Emirates 24|7",
-        "url": "https://emirates247.com/uae-guide/how-to-register-ejari-and-activate-dewa-on-dubainow-steps-documents-and-fees-for-2026/7448"
-      },
-      {
-        "name": "Bayut",
-        "url": "https://www.bayut.com/mybayut/how-to-register-ejari-complete-guide"
-      }
+   },
+   {
+    "h": "Başlıca işlemler",
+    "list": [
+     [
+      "Pasaport ve kimlik kartı",
+      "Yeni başvuru ve yenileme randevuyla yapılır; harç ve defter bedeli işlem sırasında ödenir."
+     ],
+     [
+      "Nüfus işlemleri",
+      "Doğum, evlilik ve ölüm tescilleri. BAE'de alınan belgelerin genelde BAE Dışişleri onaylı olması gerekir."
+     ],
+     [
+      "Noter işlemleri",
+      "Vekaletname, imza tasdiki ve onaylı tercümeler."
+     ],
+     [
+      "Askerlik",
+      "Yoklama, erteleme ve dövizle askerlik başvuruları."
+     ]
     ]
-  },
-  {
-    "slug": "yeni-eve-tasinma-dewa-ve-internet",
-    "title": "Yeni eve taşınma: DEWA ve internet bağlatma",
-    "short": "DEWA ve internet",
-    "category": "Ev ve yaşam",
-    "description": "Dubai'de yeni eve taşınırken elektrik-su (DEWA) bağlatma, depozito tutarları ve ev interneti (du, e&) başvurusu adım adım.",
-    "updated": "2026-12-08",
-    "updatedLabel": "Aralık 2026",
-    "image": "https://d8j0ntlcm91z4.cloudfront.net/user_2wC5SBsajZjVfypT6j64QkMJsx4/hf_20261208_174031_e845983a-075b-44e3-a9c3-93164533fc23.png",
-    "intro": "Ejari'n hazırsa evi yaşanır hale getirmek için iki iş kalıyor: elektrik-su ve internet. İkisi de online yapılıyor ve doğru sırayla gidersen birkaç gün içinde biter.",
-    "sections": [
-      {
-        "h": "DEWA bağlantısı (Move-in)",
-        "p": [
-          "Ejari kaydın tamamlandığında DEWA çoğu zaman sana otomatik bir hoş geldin e-postası ve SMS gönderir. İçinde yeni hesap numaran, depozito tutarı ve ödeme linki olur. Bu gelmezse DEWA sitesi, DEWA uygulaması ya da DubaiNow üzerinden Move-in başvurusu yapabilirsin."
-        ],
-        "steps": [
-          "Ejari numaranı ve DEWA premise numaranı hazırla (Ejari belgesinde yazar).",
-          "DEWA uygulamasından ya da DubaiNow'dan Move-in başvurusunu seç.",
-          "Depozito ve bağlantı ücretini öde.",
-          "Elektrik ve su, ödemeden sonra 15 iş saati içinde açılır."
-        ]
-      },
-      {
-        "h": "Depozito ve ücretler",
-        "table": {
-          "head": [
-            "Ev tipi",
-            "İade edilen depozito"
-          ],
-          "rows": [
-            [
-              "Daire",
-              "2.000 AED"
-            ],
-            [
-              "Villa",
-              "4.000 AED"
-            ]
-          ]
-        },
-        "p": [
-          "Depozitoya ek olarak geri ödenmeyen küçük bir bağlantı ücreti alınır. Evden çıkarken hesabı kapattığında son fatura düşüldükten sonra depozito sana iade edilir. Dubai içinde taşınıyorsan Move-to hizmetiyle depoziton yeni evine aktarılır."
-        ]
-      },
-      {
-        "h": "Ev interneti",
-        "p": [
-          "Dubai'de iki büyük sağlayıcı var: e& (eski adıyla Etisalat) ve du. Çoğu binada sadece birinin fiber altyapısı bulunur, yani sağlayıcıyı aslında bina belirler. Başvurmadan önce sağlayıcıların sitesinde adresini sorgula.",
-          "Başvuru için Emirates ID ve Ejari ya da tapu gerekir; e& abonenin 21 yaşından büyük olmasını istiyor. Fiber yoksa du'nun SIM kartlı Home Wireless seçeneği ya da 5G ev internetleri pratik bir alternatif."
-        ]
-      }
-    ],
-    "tips": [
-      "Taşınma gününü DEWA'nın 15 iş saatini hesaba katarak planla; hafta sonu daha uzun sürebilir.",
-      "Eski evinden çıkarken önce DEWA Move-out yap, depozitonu geri al ya da yeni eve aktar.",
-      "İnterneti taşırken e& uygulamasındaki \"Home Move\" ya da du'nun taşınma hizmetiyle sıfırdan başvurmana gerek kalmaz."
-    ],
-    "sources": [
-      {
-        "name": "DEWA Move-in",
-        "url": "https://dewa.gov.ae/en/about-us/service-guide/consumer-services/move-in"
-      },
-      {
-        "name": "Emirates 24|7",
-        "url": "https://www.emirates247.com/uae-guide/uae-home-internet-and-landline-connection-how-to-apply-documents-required-and-costs/6694"
-      }
+   },
+   {
+    "h": "Dövizle askerlik",
+    "p": [
+     "Yurt dışında yaşayan ve kanundaki şartları sağlayan Türk vatandaşları askerlik yükümlülüklerini dövizle askerlik ile yerine getirebiliyor. Bedel her yıl iki kez güncelleniyor: 1 Temmuz-31 Aralık 2026 dönemi için 472.653,60 TL olarak belirlendi ve ödeme günü kuruyla dövizle ödeniyor.",
+     "Ocak 2027'de yeni dönem bedeli açıklanacak. Başvurmadan önce Başkonsolosluk duyurularını ve MSB'nin güncel şartlarını kontrol et."
     ]
-  },
-  {
-    "slug": "turk-ehliyetini-dubai-ehliyetine-cevirme",
-    "title": "Türk ehliyetini Dubai ehliyetine çevirme",
-    "short": "Ehliyet çevirme",
-    "description": "Türkiye ehliyeti Dubai'de sınavsız BAE ehliyetine çevrilebiliyor. Gerekli belgeler, konsolosluk yazısı, göz testi ve RTA başvuru adımları.",
-    "updated": "2026-12-08",
-    "updatedLabel": "Aralık 2026",
-    "image": "https://d8j0ntlcm91z4.cloudfront.net/user_2wC5SBsajZjVfypT6j64QkMJsx4/hf_20261208_172527_7316fb03-38ca-4fcd-a0cd-40ab8bd9e85d.png",
-    "intro": "İyi haber: Türkiye, Dubai'de ehliyeti doğrudan değiştirilebilen ülkeler listesinde. Yani sürücü kursuna gitmeden, sınava girmeden Türk ehliyetini BAE ehliyetine çevirebilirsin. RTA'ya göre Ocak 2026 itibarıyla bu listede 57 ülke var.",
-    "sections": [
-      {
-        "h": "Kimler çevirebilir?",
-        "p": [
-          "Dubai'de oturum vizesi ve Emirates ID'si olan, geçerli Türk ehliyeti taşıyan herkes başvurabilir. Oturum aldıktan sonra yabancı ehliyetle araç kullanmaya devam edemezsin, bu yüzden çevirmeyi geciktirme.",
-          "Turistler ise kısa süreli ziyaretlerde kendi ehliyetleriyle araç kiralayabiliyor; bu rehber Dubai'de yaşayanlar için."
-        ]
-      },
-      {
-        "h": "Gereken belgeler",
-        "p": [
-          "Türk ehliyetlerinde ek bir belge isteniyor: Türk konsolosluğundan ya da büyükelçiliğinden alınan ehliyet bilgi belgesi (Driving Licence Data Certificate). Bu belgenin BAE Dışişleri Bakanlığı tarafından onaylanmış olması gerekiyor."
-        ],
-        "steps": [
-          "Geçerli Türk ehliyeti (aslı)",
-          "Konsolosluktan ehliyet bilgi belgesi, BAE Dışişleri onaylı",
-          "Emirates ID",
-          "Göz testi sonucu (yetkili optik merkezlerinde yapılıyor, sistem RTA'ya otomatik iletiyor)"
-        ]
-      },
-      {
-        "h": "Başvuru adımları",
-        "p": [
-          "Başvuruyu RTA'nın internet sitesinden, RTA uygulamasından ya da RTA'ya bağlı sürücü kurslarından yapabilirsin. Bu kurslardan bazıları: Al Ahli, Belhasa, Dubai Driving Centre, Drive Dubai ve Galadari."
-        ],
-        "steps": [
-          "Önce göz testini yaptır.",
-          "RTA'da \"Exchange Licence\" ya da yeni ehliyet başvurusunu seç.",
-          "Belgeleri yükle veya kursa götür.",
-          "Ücreti öde. Belgeler tamamsa ehliyet çoğu zaman aynı gün çıkıyor."
-        ]
-      },
-      {
-        "h": "Ücret ve süre",
-        "p": [
-          "Toplam masraf göz testi ve dosya ücretleriyle birlikte 1.000 AED civarından başlıyor; kesin tutarı ödeme ekranında görürsün. Yeni ehliyet 21 yaş altına 1 yıllık, 21 yaş ve üstüne 2 yıllık veriliyor."
-        ]
-      }
-    ],
-    "tips": [
-      "Konsolosluk belgesi için Dubai Başkonsolosluğu'nun randevu sistemini önceden kontrol et.",
-      "Ehliyetin süresi dolmak üzereyse önce Türkiye'de yenile; süresi geçmiş ehliyet çevrilemez.",
-      "Başvuru sırasında Türk ehliyetinin aslını teslim etmen istenebilir."
-    ],
-    "sources": [
-      {
-        "name": "RTA",
-        "url": "https://www.rta.ae/wps/portal/rta/ae/home/news-and-media/all-news/NewsDetails/replacing-over-58000-driving-licences-from-57+countries-with-uae-ones"
-      },
-      {
-        "name": "WAM",
-        "url": "https://www.wam.ae/en/article/bybndlu-dubai-rta-replaces-over-58000-foreign-driving"
-      }
-    ],
-    "category": "Ulaşım"
-  },
-  {
-    "slug": "salik-ve-otopark-ucretleri",
-    "title": "Salik ve otopark: Dubai'de yol ve park ücretleri",
-    "short": "Salik ve otopark",
-    "category": "Ulaşım",
-    "description": "Dubai'de Salik geçiş ücretleri saatlere göre ne kadar, otopark hangi saatlerde ücretli, Pazar günleri ücretsiz mi? 2026 güncel tarifeler Türkçe.",
-    "updated": "2026-12-08",
-    "updatedLabel": "Aralık 2026",
-    "image": "https://d8j0ntlcm91z4.cloudfront.net/user_2wC5SBsajZjVfypT6j64QkMJsx4/hf_20261208_174051_93354c9a-7681-4df5-b5bc-912cd7478beb.png",
-    "intro": "Dubai'de araç kullanıyorsan iki masraf kalemi her gün karşına çıkar: Salik geçiş ücretleri ve otopark. İkisi de saate göre değişiyor; doğru saatte yola çıkmak ayda ciddi para kazandırabilir.",
-    "sections": [
-      {
-        "h": "Salik geçiş ücretleri",
-        "table": {
-          "head": [
-            "Saat (Pazartesi-Cumartesi)",
-            "Ücret",
-            "KDV dahil"
-          ],
-          "rows": [
-            [
-              "06:00-10:00 ve 16:00-20:00",
-              "6 AED",
-              "6,30 AED"
-            ],
-            [
-              "10:00-16:00 ve 20:00-01:00",
-              "4 AED",
-              "4,20 AED"
-            ],
-            [
-              "01:00-06:00",
-              "Ücretsiz",
-              "Ücretsiz"
-            ],
-            [
-              "Pazar (tüm gün)",
-              "4 AED",
-              "4,20 AED"
-            ]
-          ]
-        },
-        "p": [
-          "Şehirde 10 Salik kapısı var. Resmi tatillerde ve büyük etkinlik günlerinde Pazar da saatlik tarife uygulanabiliyor. Ramazan'da saatler değişiyor. Haziran 2026'dan beri tarifelere yüzde 5 KDV ekleniyor."
-        ]
-      },
-      {
-        "h": "Otopark",
-        "p": [
-          "Kamuya açık otoparklar Pazartesi-Cumartesi 08:00-22:00 arası ücretli. Pazar günleri ve resmi tatillerde çoğu bölgede ücretsiz; katlı otoparklar ise her gün ücretli.",
-          "08:00-10:00 ve 16:00-20:00 arası yoğun saatlerde premium bölgelerde saatlik ücret 6 AED, standart bölgelerde 4 AED. Diğer saatlerde fiyat daha düşük. Bu tutarlara da Haziran 2026'dan beri yüzde 5 KDV ekleniyor."
-        ]
-      },
-      {
-        "h": "Nasıl ödenir?",
-        "p": [
-          "Parkin uygulaması, RTA uygulaması, SMS, Nol kart ve park sayaçları kullanılabiliyor. Bazı cami çevresindeki bölgelerde namaz vakitlerinde park ücretsiz."
-        ]
-      }
-    ],
-    "tips": [
-      "Salik hesabına otomatik yükleme tanımla, bakiye bittiğinde ceza riskini önlersin.",
-      "Her gün aynı bölgeye park ediyorsan Parkin'in aylık aboneliklerine bak.",
-      "Yeni ücretli bölgeler sık açılıyor; tabelaları kontrol etmeden park etme."
-    ],
-    "sources": [
-      {
-        "name": "Salik",
-        "url": "https://www.salik.ae/"
-      },
-      {
-        "name": "Gulf News",
-        "url": "https://gulfnews.com/living-in-uae/transport/dubai-parking-and-salik-go-up-here-is-when-to-drive-and-park-for-free-1.500559586"
-      },
-      {
-        "name": "Parkin",
-        "url": "https://www.parkin.ae/"
-      }
+   }
+  ],
+  "tips": [
+   "Randevular özellikle yaz ve bayram öncesi çabuk doluyor, işini erken planla.",
+   "Türkiye'ye vize başvurusu yapacak yabancı arkadaşların için başvurular aracı kuruluş üzerinden yapılıyor, Başkonsolosluk doğrudan almıyor.",
+   "Belgelerinin fotokopisini de yanında götür."
+  ],
+  "sources": [
+   {
+    "name": "T.C. Dubai Başkonsolosluğu",
+    "url": "https://dubai-cg.mfa.gov.tr/Mission/ShowAnnouncement/415614"
+   },
+   {
+    "name": "e-Konsolosluk",
+    "url": "https://www.konsolosluk.gov.tr/"
+   },
+   {
+    "name": "MSB dövizle askerlik bedeli duyurusu",
+    "url": "https://vasington-be.mfa.gov.tr/Content/assets/consulate/images/localCache/1/1bb8feba-0915-4c2d-97b8-27d9d01fdfe5.pdf"
+   }
+  ]
+ },
+ {
+  "slug": "ramazan-2027-dubai-imsakiye",
+  "title": "Ramazan 2027 Dubai: imsakiye, bayram tatili ve bilmen gerekenler",
+  "short": "Ramazan 2027",
+  "category": "Türklere özel",
+  "widget": "imsakiye",
+  "description": "Ramazan 2027 Dubai'de ne zaman başlıyor? Dubai imsakiyesi, Ramazan Bayramı ve Kurban Bayramı tatil tarihleri, Ramazan'da çalışma saatleri ve günlük hayat.",
+  "updated": "2026-12-08",
+  "updatedLabel": "Aralık 2026",
+  "image": "https://d8j0ntlcm91z4.cloudfront.net/user_2wC5SBsajZjVfypT6j64QkMJsx4/hf_20261208_174033_76c2dfdb-f325-43d2-8e9e-da02a5e54723.png",
+  "intro": "Astronomik hesaplara göre Ramazan 2027 BAE'de 8 Şubat Pazartesi başlıyor. Kesin tarih hilalin görülmesinden sonra resmi olarak açıklanacak. Aşağıdaki imsakiye Dubai için otomatik hesaplanıyor.",
+  "sections": [
+   {
+    "h": "Önemli tarihler",
+    "table": {
+     "head": [
+      "Ne",
+      "Beklenen tarih"
+     ],
+     "rows": [
+      [
+       "Ramazan'ın ilk günü",
+       "8 Şubat 2027, Pazartesi"
+      ],
+      [
+       "Ramazan Bayramı (resmi tatil)",
+       "9-11 Mart, Ramazan 30 gün sürerse 9-12 Mart"
+      ],
+      [
+       "Arefe ve Kurban Bayramı (resmi tatil)",
+       "15-18 Mayıs 2027"
+      ]
+     ]
+    },
+    "p": [
+     "Tarihler astronomik tahmindir; BAE hilal gözlem komitesinin açıklamasıyla kesinleşir. Bayram tatilleri kamu ve özel sektör için aynıdır ve başka güne kaydırılamaz."
     ]
-  },
-  {
-    "slug": "dubai-metro-ve-nol-kart-rehberi",
-    "title": "Dubai Metro ve Nol kart rehberi: kartlar, ücretler, ipuçları",
-    "short": "Metro ve Nol kart",
-    "description": "Dubai'de metro, tramvay, otobüs ve su otobüsü için Nol kart türleri, bölge bazlı bilet ücretleri ve abonmanlar Türkçe anlatıldı.",
-    "updated": "2026-12-08",
-    "updatedLabel": "Aralık 2026",
-    "image": "https://d8j0ntlcm91z4.cloudfront.net/user_2wC5SBsajZjVfypT6j64QkMJsx4/hf_20261208_172520_a61947b7-153a-454a-ac49-399b5c3aa058.png",
-    "intro": "Dubai'de metro, tramvay, otobüs ve su otobüsünde tek bir kart kullanılıyor: Nol. Ücret mesafeye değil, geçtiğin bölge sayısına göre hesaplanıyor. Şehir 7 ulaşım bölgesine ayrılmış.",
-    "sections": [
-      {
-        "h": "Hangi kartı almalısın?",
-        "table": {
-          "head": [
-            "Kart",
-            "Kimin için",
-            "Fiyat"
-          ],
-          "rows": [
-            [
-              "Silver",
-              "Çoğu kişi için en mantıklısı, yeniden yüklenebilir",
-              "25 AED (19 AED bakiyeli)"
-            ],
-            [
-              "Gold",
-              "Metro ve tramvayda Gold Class vagonu için",
-              "25 AED, yolculuklar 2 kat"
-            ],
-            [
-              "Blue (kişisel)",
-              "İsme kayıtlı; öğrenci, 60+ ve engelli indirimleri",
-              "70 AED (20 AED bakiyeli)"
-            ],
-            [
-              "Red Ticket",
-              "Tek seferlik kısa ziyaretler",
-              "Yolculuk başına"
-            ]
-          ]
-        },
-        "p": [
-          "Silver, Gold ve Blue kartlar 5 yıl geçerli."
-        ]
-      },
-      {
-        "h": "Yolculuk ücretleri",
-        "table": {
-          "head": [
-            "Bölge",
-            "Silver / Blue",
-            "Gold",
-            "Red Ticket"
-          ],
-          "rows": [
-            [
-              "Tek bölge içinde",
-              "3 AED",
-              "6 AED",
-              "4 AED"
-            ],
-            [
-              "2 komşu bölge",
-              "5 AED",
-              "10 AED",
-              "6 AED"
-            ],
-            [
-              "2'den fazla bölge",
-              "7,50 AED",
-              "15 AED",
-              "8,50 AED"
-            ]
-          ]
-        },
-        "p": [
-          "Aynı yolculukta metro, otobüs ve tramvay arasında aktarma yaparsan ücret tek yolculuk gibi, toplam geçtiğin bölge sayısına göre alınır. Biniş ve inişte kartı okutmayı unutma."
-        ]
-      },
-      {
-        "h": "Abonmanlar",
-        "p": [
-          "İsme kayıtlı Silver ve Gold kartlara 7, 30, 90 ve 365 günlük sınırsız abonman yüklenebiliyor. Her gün aynı güzergahta işe gidip geliyorsan aylık abonman genelde tek tek ödemekten daha ucuza geliyor."
-        ]
-      },
-      {
-        "h": "Nereden alınır, nasıl yüklenir?",
-        "p": [
-          "Kartları metro istasyonlarındaki gişe ve makinelerden alabilirsin. Bakiye yüklemek için istasyon makineleri, RTA uygulaması ve nol Pay kullanılabiliyor."
-        ]
-      }
-    ],
-    "tips": [
-      "Metro ve otobüste yemek yemek, içecek içmek ve sakız çiğnemek yasak; cezası var.",
-      "Kadın ve çocuklara ayrılmış vagonlara erkekler binmemeli, bu da cezalı.",
-      "Bakiye yetersizse turnike açılmaz; yola çıkmadan önce RTA uygulamasından bakiyeni kontrol et."
-    ],
-    "sources": [
-      {
-        "name": "RTA Nol ücretleri",
-        "url": "https://rta.ae/wps/portal/rta/ae/public-transport/Nol-Fares?lang=en"
-      },
-      {
-        "name": "Visit Dubai",
-        "url": "https://www.visitdubai.com/en/plan-your-trip/getting-around-dubai"
-      }
-    ],
-    "category": "Ulaşım"
-  },
-  {
-    "slug": "dubaide-okul-secimi-khda",
-    "title": "Dubai'de okul seçimi: KHDA puanları, müfredatlar, ücretler",
-    "short": "Okul seçimi",
-    "category": "Aile ve sağlık",
-    "description": "Dubai'de çocuğun için okul seçerken KHDA puanlarını nasıl okursun, hangi müfredatlar var, ücretler ne kadar, kayıt ne zaman yapılır?",
-    "updated": "2026-12-08",
-    "updatedLabel": "Aralık 2026",
-    "image": "https://d8j0ntlcm91z4.cloudfront.net/user_2wC5SBsajZjVfypT6j64QkMJsx4/hf_20261208_174041_99ecbb5f-2473-4192-9c46-802494bee274.png",
-    "intro": "Dubai'deki Türk ailelerin büyük çoğunluğu çocuklarını özel uluslararası okullara gönderiyor. Seçenek çok, ücretler arasındaki fark da büyük. Bu rehber doğru soruları sormana yardım etmek için.",
-    "sections": [
-      {
-        "h": "KHDA nedir, puanlar ne anlama gelir?",
-        "p": [
-          "Dubai'deki özel okulları KHDA (Bilgi ve İnsani Gelişim Kurumu) denetler ve her yıl puanlar. Puanlar en iyiden en düşüğe şöyle: Outstanding, Very Good, Good, Acceptable, Weak ve Very Weak.",
-          "Puanlar akademik başarı, öğretmen kalitesi, öğrenci refahı ve tesisler gibi başlıklarda yapılan denetimlere dayanıyor. Okulun denetim raporunu KHDA'nın sitesinden ücretsiz okuyabilirsin."
-        ]
-      },
-      {
-        "h": "Hangi müfredatlar var?",
-        "list": [
-          [
-            "İngiliz",
-            "En yaygın seçenek. GCSE ve A-Level ile biter."
-          ],
-          [
-            "Amerikan",
-            "Not ortalaması ve AP derslerine dayalı sistem."
-          ],
-          [
-            "IB (Uluslararası Bakalorya)",
-            "Birçok okulda İngiliz ya da Amerikan sistemiyle birlikte sunuluyor."
-          ],
-          [
-            "Diğerleri",
-            "Hint, Fransız, Alman ve başka ülkelerin müfredatlarını uygulayan okullar da var."
-          ]
-        ]
-      },
-      {
-        "h": "Ücretler ve kayıt dönemi",
-        "p": [
-          "Yıllık okul ücretleri okula ve sınıfa göre birkaç bin AED'den 100 bin AED'nin üzerine kadar çıkabiliyor. Kayıt ücreti, kitap, servis ve üniforma genelde ayrıca ödeniyor.",
-          "Dubai'de çoğu okulda eğitim yılı Ağustos sonu ya da Eylül başında başlıyor. Popüler okullarda bekleme listeleri olduğu için başvuruyu birkaç ay önceden yapmak gerekiyor."
-        ]
-      },
-      {
-        "h": "Türkçe eğitim",
-        "p": [
-          "Dubai'de Türkiye müfredatıyla eğitim veren bir okul olduğuna dair güncel bir bilgimiz yok. Çocuğunun Türkçesini korumak için hafta sonu Türkçe dersleri ve etkinlikler için Başkonsolosluk duyurularını takip edebilirsin. Bildiğin bir okul ya da kurs varsa bize yaz, rehbere ekleyelim."
-        ]
-      }
-    ],
-    "tips": [
-      "Okul gezisinde öğretmen değişim oranını ve sınıf mevcudunu sor.",
-      "Evden okula servis süresini hesaba kat; trafik Dubai'de seçimini değiştirebilir.",
-      "Kardeş indirimi ve taksitli ödeme seçeneklerini mutlaka sor."
-    ],
-    "sources": [
-      {
-        "name": "KHDA",
-        "url": "https://web.khda.gov.ae/"
-      },
-      {
-        "name": "Bayut: KHDA rehberi",
-        "url": "https://www.bayut.com/mybayut/all-about-khda/"
-      }
+   },
+   {
+    "h": "Ramazan'da günlük hayat",
+    "p": [
+     "Ramazan boyunca çalışma saatleri kısalır; özel sektörde mesai genelde günde iki saat azalır. Okullar ve devlet daireleri de kısa saatlerle çalışır.",
+     "Gün içinde toplu alanlarda yemek ve içmek konusunda saygılı olmak beklenir. Restoranların çoğu gündüz de açık, akşamları ise iftar ve sahur menüleri sunar.",
+     "Salik ve bazı ulaşım hizmetlerinde Ramazan'a özel saatler uygulanıyor; ayrıntılar Ramazan başlamadan önce açıklanır, biz de günlük bültende paylaşacağız."
     ]
-  },
-  {
-    "slug": "dubaide-saglik-sigortasi",
-    "title": "Dubai'de sağlık sigortası: zorunluluklar ve seçenekler",
-    "short": "Sağlık sigortası",
-    "category": "Aile ve sağlık",
-    "description": "Dubai'de sağlık sigortası zorunlu mu, kim öder, en düşük plan (EBP) neleri kapsar, aile için nasıl sigorta yapılır? Türkçe rehber.",
-    "updated": "2026-12-08",
-    "updatedLabel": "Aralık 2026",
-    "image": "https://d8j0ntlcm91z4.cloudfront.net/user_2wC5SBsajZjVfypT6j64QkMJsx4/hf_20261208_174030_684fb3ab-e234-4e0e-909a-d1f51b92dbfe.png",
-    "intro": "Dubai'de yaşayan herkesin sağlık sigortası olmak zorunda. Bu kural 2013 tarihli Dubai yasasına dayanıyor ve vize işlemleri sigortaya bağlı. 2025'ten beri tüm BAE'de zorunlu.",
-    "sections": [
-      {
-        "h": "Kim öder?",
-        "p": [
-          "Çalışanların sigortasını işveren yaptırmak zorunda. Eşin, çocukların ya da ebeveynlerin için sigortayı ise onlara sponsor olan kişi, yani çoğu zaman sen yaptırıyorsun.",
-          "Kendi işini yapanlar, serbest çalışanlar ve Golden Visa sahipleri de muaf değil; kendi adlarına DHA onaylı bir plan almaları gerekiyor."
-        ]
-      },
-      {
-        "h": "En düşük plan: EBP",
-        "p": [
-          "Essential Benefits Plan (EBP), aylık geliri 4.000 AED ve altında olanlar için tasarlanmış temel paket. Yıllık teminat limiti 150.000 AED ve yıllık primi kabaca 550-750 AED arasında.",
-          "Ocak 2025'ten itibaren Dubai'deki planlara diş ve ruh sağlığı gibi yeni zorunlu teminatlar eklendi; bu yüzden primler bir miktar arttı."
-        ]
-      },
-      {
-        "h": "Plan seçerken bak",
-        "steps": [
-          "Hangi hastane ve kliniklerin ağda olduğunu kontrol et.",
-          "Muayene ve ilaçta katılım payı (co-pay) oranlarına bak.",
-          "Hamilelik, diş ve kronik hastalık kapsamını sor.",
-          "Türkiye'de ya da yurt dışında acil tedavi kapsamı olup olmadığını öğren."
-        ]
-      },
-      {
-        "h": "Acil durumda",
-        "p": [
-          "Acil durumda 998'i ara. Devlet hastanelerinin acil servisleri ve özel hastaneler acil hastayı sigortasından bağımsız olarak kabul eder; sonrasında sigorta onayı süreci işler."
-        ]
-      }
+   }
+  ],
+  "tips": [
+   "İftardan hemen önce trafik çok yoğun olur, yolculuğunu buna göre planla.",
+   "Camilerin ve iftar çadırlarının çevresinde park ve trafik düzenlemelerine dikkat et.",
+   "Fitre ve zekât için güvenilir, resmi lisanslı kuruluşları tercih et."
+  ],
+  "sources": [
+   {
+    "name": "Gulf News",
+    "url": "https://gulfnews.com/living-in-uae/ask-us/ramadan-2027-eid-al-fitr-eid-al-adha-uae-public-holidays-1.500712923"
+   },
+   {
+    "name": "Khaleej Times",
+    "url": "https://www.khaleejtimes.com/uae/ramadan-eid-al-fitr-eid-al-adha-2027-likely-dates"
+   },
+   {
+    "name": "Namaz vakitleri: AlAdhan",
+    "url": "https://aladhan.com/"
+   }
+  ]
+ },
+ {
+  "slug": "dubai-istanbul-ucus-ve-seyahat-rehberi",
+  "title": "Dubai-İstanbul uçuşları ve seyahat ipuçları",
+  "short": "Uçuş ve seyahat",
+  "category": "Türklere özel",
+  "description": "Dubai'den İstanbul'a hangi havayolları uçuyor, hangi havalimanına iniliyor, yoğun dönemler ne zaman? DXB'de vakit kazandıran ipuçları Türkçe.",
+  "updated": "2026-12-08",
+  "updatedLabel": "Aralık 2026",
+  "image": "https://d8j0ntlcm91z4.cloudfront.net/user_2wC5SBsajZjVfypT6j64QkMJsx4/hf_20261208_174048_9b15ae41-8fe8-4b81-8999-981b4957a2ae.png",
+  "intro": "Dubai ile İstanbul arası yaklaşık 5 saatlik bir uçuş ve gün boyu sefer var. Doğru havalimanı, doğru saat ve yoğun dönemleri bilirsen hem para hem zaman kazanırsın.",
+  "sections": [
+   {
+    "h": "Kimler uçuyor?",
+    "list": [
+     [
+      "Emirates",
+      "İstanbul Havalimanı'na (IST) günde birkaç sefer."
+     ],
+     [
+      "Turkish Airlines",
+      "İstanbul Havalimanı'na (IST) günlük seferler."
+     ],
+     [
+      "flydubai",
+      "Hem İstanbul Havalimanı'na hem Sabiha Gökçen'e (SAW) uçuyor."
+     ],
+     [
+      "Pegasus ve AJet",
+      "Sabiha Gökçen'e (SAW) uygun fiyatlı seferler, genelde gece ve sabaha karşı."
+     ]
     ],
-    "tips": [
-      "Sigorta kartını telefonundaki sigorta uygulamasına ekle, kliniklerde işini hızlandırır.",
-      "Aile planında her kişi için ayrı fiyat çıkar; çocukları tek tek eklemek yerine aile paketlerini karşılaştır.",
-      "Poliçeyi yenilemeden önce bir yıl içinde ne kadar kullandığını hesapla, gereksiz yüksek plan almaktan kaçın."
-    ],
-    "sources": [
-      {
-        "name": "Dubai Health Authority",
-        "url": "https://www.dha.gov.ae/"
-      },
-      {
-        "name": "Wego: Dubai sağlık sigortası",
-        "url": "https://blog.wego.com/dubai-health-insurance-expat-guide/"
-      }
+    "p": [
+     "Türkiye saati Dubai'den 1 saat geride. Uçuş süresi ortalama 4,5-5,5 saat."
     ]
-  },
-  {
-    "slug": "dubai-ucretsiz-halk-plajlari",
-    "title": "Dubai'nin ücretsiz halk plajları",
-    "short": "Ücretsiz plajlar",
-    "description": "Dubai'de para ödemeden gidebileceğin halk plajları: Kite Beach, JBR, Sunset Beach, Jumeirah Public Beach ve daha fazlası. Gece yüzme ve güvenlik ipuçları.",
-    "updated": "2026-12-08",
-    "updatedLabel": "Aralık 2026",
-    "image": "https://d8j0ntlcm91z4.cloudfront.net/user_2wC5SBsajZjVfypT6j64QkMJsx4/hf_20261208_172524_944673a6-f5ff-48f3-8f7a-83a70a054e54.png",
-    "intro": "Dubai'de denize girmek için otel ya da beach club'a para vermen gerekmiyor. Şehrin halk plajlarının çoğu ücretsiz; duş, tuvalet, soyunma kabini ve cankurtaran bulunuyor. Sadece otopark ücretli olabiliyor.",
-    "sections": [
-      {
-        "h": "En sevilen ücretsiz plajlar",
-        "list": [
-          [
-            "Kite Beach (Umm Suqeim)",
-            "Uzun, temiz kumsal, Burj Al Arab manzarası, bol kafe ve spor alanı. Işıklandırılmış resmi gece yüzme plajlarından biri."
-          ],
-          [
-            "JBR Beach",
-            "Dubai Marina'nın dibinde, yürüyüş yolu, restoranlar ve metroya yakın. Hafta sonu kalabalık olur."
-          ],
-          [
-            "Sunset Beach",
-            "Burj Al Arab'ı en iyi gören plajlardan. Gün batımı fotoğrafı ve sörf için sevilir."
-          ],
-          [
-            "Jumeirah Public Beach",
-            "Şehir merkezine yakın, aileler için sakin ve geniş."
-          ],
-          [
-            "Jebel Ali Public Beach",
-            "Şehrin güneyinde, en sakin ve kalabalıktan uzak plajlardan biri."
-          ],
-          [
-            "Al Mamzar Beach Park",
-            "Plaj değil park, girişte küçük bir ücret var. Karşılığında çimenlik, mangal alanı ve sakin koylar."
-          ]
-        ]
-      },
-      {
-        "h": "Güvenlik ve kurallar",
-        "p": [
-          "Plajlarda bayrak sistemine uy: yeşil denize girilebilir, sarı dikkat, kırmızı yasak demek. Cankurtaran sadece belirli saatlerde ve işaretli alanlarda görev yapıyor.",
-          "Gece denize girmek sadece ışıklandırılmış resmi gece yüzme alanlarında serbest; Kite Beach bunlardan biri. Plajlarda kıyafet konusunda genel kural saygılı olmak: mayo kumsalda sorun değil, plajdan çıkınca üstüne bir şey giy."
-        ]
-      },
-      {
-        "h": "Ne zaman gidilir?",
-        "p": [
-          "Ekim'den Nisan'a kadar hava ideal. Yazın öğle saatleri çok sıcak oluyor, sabah erken ya da gün batımına yakın git. Cuma ve hafta sonu sabahları otoparklar erken doluyor."
-        ]
-      }
-    ],
-    "tips": [
-      "Yanına şemsiye ve bol su al; halk plajlarında gölgelik sınırlı.",
-      "Plajlarda mangal sadece izin verilen alanlarda yakılabiliyor.",
-      "Drone uçurmak izne tabi, plajda izinsiz kullanma."
-    ],
-    "sources": [
-      {
-        "name": "Visit Dubai",
-        "url": "https://www.visitdubai.com/en/articles/best-beaches"
-      },
-      {
-        "name": "Dubai Belediyesi",
-        "url": "https://www.dm.gov.ae/"
-      }
-    ],
-    "category": "Gezi ve keyif"
-  },
-  {
-    "slug": "cocuklarla-dubai-parklar-ve-hafta-sonu",
-    "title": "Çocuklarla Dubai: parklar ve ucuz hafta sonu aktiviteleri",
-    "short": "Çocuklarla hafta sonu",
-    "category": "Gezi ve keyif",
-    "description": "Dubai'de çocuklarla gidilecek parklar, giriş ücretleri ve ücretsiz aktiviteler: Zabeel Park, Creek Park, Mushrif Park, Al Mamzar, Burj Park ve daha fazlası.",
-    "updated": "2026-12-08",
-    "updatedLabel": "Aralık 2026",
-    "image": "https://d8j0ntlcm91z4.cloudfront.net/user_2wC5SBsajZjVfypT6j64QkMJsx4/hf_20261208_175108_c4cb47bb-5107-401b-9122-4516cdb955c8.png",
-    "intro": "Kış ayları Dubai'de parkların en güzel zamanı. Belediye parklarının çoğu birkaç dirhem, bazıları tamamen ücretsiz. Mangal, oyun alanı, bisiklet yolu ve geniş çimenler çocuklu aileler için ideal.",
-    "sections": [
-      {
-        "h": "Büyük belediye parkları",
-        "list": [
-          [
-            "Zabeel Park",
-            "Dubai Frame'in bulunduğu dev park. Kişi başı 5 AED. En yakın metro: Max (Kırmızı hat)."
-          ],
-          [
-            "Creek Park",
-            "Dubai Creek kıyısında, abraları izleyerek piknik ve mangal. Kişi başı 5 AED."
-          ],
-          [
-            "Mushrif National Park",
-            "Şehrin en eski parklarından, ağaçlık alanları ve mangal yerleriyle ormanda piknik havası. Kişi başı 3 AED, araçla girişte araç başı 10 AED."
-          ],
-          [
-            "Al Mamzar Beach Park",
-            "Plaj, havuz ve çimenler bir arada. Kişi başı 5 AED ya da araç başı 30 AED."
-          ],
-          [
-            "Burj Park",
-            "Downtown'da, Burj Khalifa'nın dibinde. Ücretsiz."
-          ]
-        ],
-        "p": [
-          "2 yaş altı çocuklar ve engelli ziyaretçiler belediye parklarına ücretsiz giriyor. Parkların çoğu 08:00'de açılıyor ve hafta sonları 23:00'e kadar açık. Girişte Nol kart ya da telefonla ödeme kullanılıyor."
-        ]
-      },
-      {
-        "h": "Ücretsiz ya da ucuz fikirler",
-        "list": [
-          [
-            "Al Seef",
-            "Creek kıyısında eski Dubai havasında ücretsiz yürüyüş."
-          ],
-          [
-            "Halk plajları",
-            "Kite Beach, JBR ve Jumeirah Public Beach ücretsiz; oyun alanları ve duşlar var."
-          ],
-          [
-            "Mahalle havuz parkları",
-            "Al Barsha Pond Park gibi birçok mahalle parkı ücretsiz, koşu parkurlu."
-          ],
-          [
-            "Abra turu",
-            "Deira ile Bur Dubai arasında geleneksel abrayla birkaç dirheme kısa tekne yolculuğu."
-          ]
-        ]
-      }
-    ],
-    "tips": [
-      "Mangal yapacaksan sadece işaretli mangal alanlarını kullan.",
-      "Hafta sonu öğleden sonra parklar kalabalıklaşıyor; sabah erken git, otopark derdin olmasın.",
-      "Yaz aylarında açık hava yerine parkların kapalı oyun alanlarını ve havuzlarını tercih et."
-    ],
-    "sources": [
-      {
-        "name": "Gulf News: Dubai parkları",
-        "url": "https://gulfnews.com/lifestyle/park-season-is-here-dubais-outdoor-parks-for-kids-area-by-area-with-entry-prices-1.500699977"
-      },
-      {
-        "name": "Dubai Belediyesi",
-        "url": "https://www.dm.gov.ae/"
-      }
+   },
+   {
+    "h": "Yoğun dönemler",
+    "p": [
+     "Kasım sonundan Ocak ortasına kadar DXB yılın en yoğun dönemini yaşıyor; 27 Kasım 2026-16 Ocak 2027 arasında 12 milyondan fazla yolcu bekleniyor. Bayramlar, okul tatilleri ve yılbaşı haftası da hem fiyatların hem kuyrukların arttığı zamanlar.",
+     "Bu dönemlerde uçuştan en az 3 saat önce havalimanında olmak ve check-in'i önceden yapmak en güvenli yol."
     ]
-  },
-  {
-    "slug": "dubaiden-hafta-sonu-kacamaklari",
-    "title": "Dubai'den hafta sonu kaçamakları: Hatta, Abu Dhabi, Ras Al Khaimah, Fujairah",
-    "short": "Hafta sonu kaçamakları",
-    "category": "Gezi ve keyif",
-    "description": "Dubai'den arabayla 1,5-2 saatte gidilebilecek hafta sonu rotaları: Hatta, Abu Dhabi, Jebel Jais, Fujairah ve Al Ain. Ne yapılır, nasıl gidilir?",
-    "updated": "2026-12-08",
-    "updatedLabel": "Aralık 2026",
-    "image": "https://d8j0ntlcm91z4.cloudfront.net/user_2wC5SBsajZjVfypT6j64QkMJsx4/hf_20261208_175110_e05bc2e5-2d0b-4a0b-901e-489ee5ac69cd.png",
-    "intro": "Dubai'nin kalabalığından kaçmak için uzağa gitmene gerek yok. Arabayla 1,5-2 saat içinde dağlara, sakin plajlara ve kültür merkezlerine ulaşabilirsin. Kış ayları bu rotalar için en iyi zaman.",
-    "sections": [
-      {
-        "h": "Rotalar",
-        "list": [
-          [
-            "Hatta (yaklaşık 1,5 saat)",
-            "Hajar dağlarının arasında, turkuaz baraj gölünde kano, yürüyüş ve bisiklet. Araban yoksa Dubai Mall'dan kalkan RTA H02 otobüsüyle de gidebilirsin."
-          ],
-          [
-            "Abu Dhabi (yaklaşık 1,5 saat)",
-            "Şeyh Zayed Camii, Louvre Abu Dhabi, Saadiyat plajları ve Yas Island eğlence parkları."
-          ],
-          [
-            "Jebel Jais, Ras Al Khaimah (yaklaşık 2 saat)",
-            "BAE'nin en yüksek dağı, 1.934 metre. Manzaralı dağ yolu, serin hava ve dünyanın en uzun zipline'larından biri."
-          ],
-          [
-            "Fujairah (yaklaşık 1,5-2 saat)",
-            "Umman Denizi kıyısında sakin plajlar, şnorkel ve dalış. Dubai'den RTA otobüsü de var."
-          ],
-          [
-            "Al Ain ve Jebel Hafeet (yaklaşık 1,5-2 saat)",
-            "Hurma vahaları, tarihi kale ve zirveye kıvrılan ünlü dağ yolu."
-          ]
-        ]
-      },
-      {
-        "h": "Yola çıkmadan",
-        "steps": [
-          "Dağ yollarında yakıtını Dubai'den çıkmadan doldur.",
-          "Kışın dağlarda hava Dubai'den yaklaşık 10 derece daha serin olabilir, kat kat giyin.",
-          "Yağmur sonrası vadilerde (wadi) sel riski olabilir; hava uyarılarını kontrol et.",
-          "Umman'a geçen rotalarda (Musandam gibi) pasaport ve vize gerekir."
-        ]
-      }
-    ],
-    "tips": [
-      "Hatta ve Jebel Jais'te hafta sonu sabah erken git, öğleden sonra kalabalıklaşıyor.",
-      "Kiralık araçla gidiyorsan sigortanın dağ yollarını ve diğer emirlikleri kapsadığından emin ol.",
-      "Konaklama yapacaksan uzun hafta sonları için erken rezervasyon yap."
-    ],
-    "sources": [
-      {
-        "name": "Gulf News: BAE yol gezileri",
-        "url": "https://gulfnews.com/uae/eid-al-adha-2026-uae-road-trips-best-holiday-escapes-from-hatta-to-liwa-1.500550828"
-      },
-      {
-        "name": "Visit Dubai: Hatta",
-        "url": "https://www.visitdubai.com/en/places-to-visit/hatta"
-      }
+   },
+   {
+    "h": "DXB'de vakit kazandıran ipuçları",
+    "steps": [
+     "Online check-in yap ve biniş kartını telefonuna kaydet.",
+     "Emirates ile uçuyorsan uçuştan 24 saat önceye kadar erken bagaj teslimi ya da DIFC'deki şehir içi check-in noktasını kullanabilirsin.",
+     "BAE oturumun varsa pasaport kontrolünde akıllı kapıları (smart gates) kullan.",
+     "Havalimanına metroyla gitmek yoğun günlerde trafikten kurtarır."
     ]
-  }
+   }
+  ],
+  "tips": [
+   "Pasaportunun en az 6 ay geçerli olduğundan emin ol; Türkiye'ye girişte sorun olmasa da dönüşte ve aktarmalarda gerekebilir.",
+   "Sabiha Gökçen'e inen uçuşlarda şehir içi ulaşım süresini hesaba kat.",
+   "Bayram dönemi biletlerini en az 1-2 ay önceden al."
+  ],
+  "sources": [
+   {
+    "name": "Wego: Dubai-İstanbul uçuşları",
+    "url": "https://blog.wego.com/dubai-istanbul-flights/"
+   },
+   {
+    "name": "Khaleej Times",
+    "url": "https://www.khaleejtimes.com/uae/dubai-airport-passengers-increase-winter-holiday-travel-season"
+   },
+   {
+    "name": "Emirates",
+    "url": "https://www.emirates.com/media-centre/emirates-highlights-extra-busy-december-with-over-23-million-departures-and-25-million-arrivals/"
+   }
+  ]
+ },
+ {
+  "slug": "emirates-id-basvuru-ve-yenileme",
+  "title": "Emirates ID başvurusu ve yenileme: adım adım rehber",
+  "short": "Emirates ID",
+  "description": "Dubai'de Emirates ID nasıl alınır, nasıl yenilenir, kaybolursa ne yapılır? ICP başvurusu, gecikme cezası ve muafiyet adımları Türkçe.",
+  "updated": "2026-12-08",
+  "updatedLabel": "Aralık 2026",
+  "image": "https://d8j0ntlcm91z4.cloudfront.net/user_2wC5SBsajZjVfypT6j64QkMJsx4/hf_20261208_172519_a720b00f-22bd-46e6-bf37-1044baacef91.png",
+  "intro": "Emirates ID, BAE'de yaşayan herkesin taşıması gereken kimlik kartı. Banka hesabından telefon hattına, kiradan hastaneye kadar neredeyse her işlemde isteniyor. Kartı Federal Kimlik, Vatandaşlık, Gümrük ve Liman Güvenliği Kurumu (ICP) veriyor.",
+  "sections": [
+   {
+    "h": "İlk başvuru ne zaman yapılır?",
+    "p": [
+     "Emirates ID başvurusu oturum vizesiyle birlikte ilerler. Vize süreci başladığında kimlik başvurusu da açılır, çoğu şirket ya da vize ajansı bu adımı senin yerine yapar.",
+     "Kendin başvuracaksan ICP'nin internet sitesini, UAEICP uygulamasını ya da yetkili bir typing center'ı kullanabilirsin. Parmak izi ve fotoğraf için bir ICP merkezine çağrılabilirsin; çağrı SMS ile gelir."
+    ]
+   },
+   {
+    "h": "Yenileme nasıl yapılır?",
+    "p": [
+     "Oturum vizesi olanlar kimliği vize yenilenirken birlikte yeniler, kart tek başına erken yenilenemez. Süre dolmaya yaklaşınca ICP SMS ile hatırlatma gönderir."
+    ],
+    "steps": [
+     "UAE PASS ile ICP sitesine ya da UAEICP uygulamasına gir.",
+     "Hizmetler bölümünden kimlik kartı yenileme işlemini seç.",
+     "Pasaport ve vize bilgilerini kontrol et, istenen belgeleri yükle.",
+     "Ücreti öde. Biyometri gerekiyorsa randevu SMS'i gelir.",
+     "Yeni kart kuryeyle adresine gelir ya da merkezden teslim alırsın."
+    ]
+   },
+   {
+    "h": "Ücretler",
+    "p": [
+     "Devlet ücreti kartın geçerlilik süresine göre hesaplanır; 2026 itibarıyla geçerlilik yılı başına yaklaşık 100 AED. Üzerine ICP hizmet bedeli, typing center ücreti ve kurye eklenebilir. Ödeme ekranında çıkan toplam tutar esastır."
+    ]
+   },
+   {
+    "h": "Geciktirirsen ne olur?",
+    "p": [
+     "Süresi dolan kartı geç yenilemenin cezası günlük 20 AED. Yurt dışında kalma gibi bazı durumlarda ICP sitesinden gecikme cezası muafiyeti istenebiliyor; başvuru yine UAE PASS ile yapılıyor ve sonuç SMS ile bildiriliyor."
+    ]
+   },
+   {
+    "h": "Kart kaybolursa ya da hasar görürse",
+    "p": [
+     "Önce kaybı bildir, sonra ICP sitesi, uygulaması ya da bir ICP merkezi üzerinden yenisini iste. Acil ihtiyaç varsa ICP merkezlerindeki hızlı (Fawri) hizmetle kart 24 saat içinde çıkarılabiliyor."
+    ]
+   }
+  ],
+  "tips": [
+   "Kart bilgilerin UAE PASS'a bağlı; telefon numaranı güncel tut, tüm bildirimler SMS ile geliyor.",
+   "Vize yenilemeyi son haftaya bırakma, kimlik de onunla birlikte gecikir.",
+   "Typing center kullanırsan hizmet bedeli biraz yüksek olur ama form hatası riski azalır."
+  ],
+  "sources": [
+   {
+    "name": "u.ae (BAE resmi portalı)",
+    "url": "https://u.ae/en/information-and-services/visa-and-emirates-id/emirates-id"
+   },
+   {
+    "name": "ICP",
+    "url": "https://icp.gov.ae/"
+   }
+  ],
+  "category": "Vize ve resmi işler"
+ },
+ {
+  "slug": "dubai-vizesi-turk-vatandaslari",
+  "title": "Dubai'ye vize gerekiyor mu? Türk vatandaşları için Dubai vizesi",
+  "short": "Dubai vizesi",
+  "category": "Vize ve resmi işler",
+  "description": "Türk vatandaşları Dubai'ye vizesiz girebilir mi? Turist vizesi türleri, ücretler, gerekli belgeler, nereden ve kaç gün önce başvurulur: Türkçe rehber.",
+  "updated": "2026-12-09",
+  "updatedLabel": "Aralık 2026",
+  "image": "https://d8j0ntlcm91z4.cloudfront.net/user_2wC5SBsajZjVfypT6j64QkMJsx4/hf_20261208_174048_9b15ae41-8fe8-4b81-8999-981b4957a2ae.png",
+  "intro": "Bordo (umuma mahsus) pasaportla Dubai'ye gitmek için yola çıkmadan önce vize alman gerekiyor; kapıda vize ya da vizesiz giriş yok. Yeşil (hususi) ve gri (hizmet) pasaport sahipleri ise 90 güne kadar vizesiz girebiliyor. Vize tamamen online alınıyor, konsolosluğa gitmen gerekmiyor.",
+  "sections": [
+   {
+    "h": "Hangi pasaporta vize gerekiyor?",
+    "list": [
+     [
+      "Bordo pasaport (umuma mahsus)",
+      "Vize gerekli. Seyahatten önce online e-vize alınıyor; havalimanında vize verilmiyor."
+     ],
+     [
+      "Yeşil ve gri pasaport",
+      "BAE Dışişleri Bakanlığı'na göre hususi ve hizmet pasaportu sahipleri, pasaportları en az 6 ay geçerliyse 90 güne kadar vizesiz girebiliyor."
+     ],
+     [
+      "Diplomatik pasaport",
+      "Vizesiz giriş, 90 güne kadar."
+     ],
+     [
+      "BAE oturumu olanlar",
+      "Geçerli BAE oturum vizesi ve Emirates ID'si olan Türkler için ayrıca vize gerekmez; ülkeye oturumla girersin."
+     ]
+    ]
+   },
+   {
+    "h": "Turist vizesi türleri",
+    "list": [
+     [
+      "30 ya da 60 günlük tek girişli",
+      "En yaygın tatil vizesi. Ülkeden çıkınca vize biter, tekrar giriş için yenisi gerekir."
+     ],
+     [
+      "30 ya da 60 günlük çok girişli",
+      "Vize süresi içinde çıkıp tekrar girebilirsin; örneğin Umman ya da başka bir ülkeye geçip dönecek olanlar için."
+     ],
+     [
+      "5 yıllık çok girişli turist vizesi",
+      "Sık gelenler için. Her girişte 90 güne kadar kalınıyor, 90 gün daha uzatılabiliyor. Banka hesap dökümü, sağlık sigortası ve gidiş-dönüş bileti isteniyor."
+     ],
+     [
+      "Transit vize (48 ya da 96 saat)",
+      "Dubai aktarmalı uçuşlarda şehre çıkmak isteyenler için; genelde havayolu üzerinden alınıyor."
+     ]
+    ]
+   },
+   {
+    "h": "Nereden başvurulur?",
+    "steps": [
+     "Uçacağın havayolunun sitesinden başvur: Türk Hava Yolları, Emirates ve flydubai yolcularına online BAE vizesi hizmeti sunuyor.",
+     "Ya da yetkili bir seyahat acentesiyle başvur; tatil paketlerinde vize genelde pakete dahil.",
+     "Dubai'de yaşayan bir yakının varsa, o da seni ICP ya da GDRFA üzerinden ziyaretçi vizesiyle davet edebilir.",
+     "5 yıllık çok girişli vizeye doğrudan GDRFA Dubai'nin sitesi veya uygulamasından başvurulur."
+    ]
+   },
+   {
+    "h": "Gerekli belgeler",
+    "list": [
+     [
+      "Pasaport",
+      "Seyahat tarihinden itibaren en az 6 ay geçerli olmalı. Bilgi sayfasının net, renkli taraması isteniyor."
+     ],
+     [
+      "Biyometrik fotoğraf",
+      "Son 6 ay içinde çekilmiş, beyaz fonlu, renkli vesikalık. Online yüklemede JPEG ya da PDF."
+     ],
+     [
+      "Uçak bileti ve otel",
+      "Gidiş-dönüş bileti ve konaklama rezervasyonu. Havayolu kanalında ekran görüntüsü değil, PDF isteniyor."
+     ],
+     [
+      "Ek belgeler",
+      "Bazı başvurularda kimlik kartı, banka hesap dökümü ya da davet mektubu istenebiliyor."
+     ]
+    ]
+   },
+   {
+    "h": "Ücret ve süre",
+    "p": [
+     "Ücret, vizenin süresine, giriş sayısına ve başvurduğun kanala göre değişir: devlet harcına aracının hizmet bedeli ve %5 KDV eklenir. Türk Hava Yolları'nın Ekim 2026'da güncellediği rehbere göre havayolu kanalında toplam ücret yaklaşık 150–400 ABD doları arasında; çocuklar için indirim yok. GDRFA Dubai'nin resmi sayfasında çok girişli turist vizesi harcı 30 gün için 300 AED, 60 gün için 500 AED (KDV hariç) olarak listeleniyor.",
+     "Onay genelde 1–4 iş günü sürüyor, ama yoğun dönemlerde uzayabiliyor. Seyahatten en az 10 iş günü önce başvurmak güvenli. Onaylanan e-vize belirli bir süre içinde kullanılmalı; bu süre vize türüne göre değişiyor, onay belgende yazar."
+    ]
+   },
+   {
+    "h": "Dubai'ye taşınacaksan",
+    "p": [
+     "Turist vizesiyle çalışamazsın. Dubai'de yaşamak için iş, şirket ortaklığı, aile, gayrimenkul ya da Golden Visa üzerinden oturum vizesi alman gerekir. Oturum vizesi çıktıktan sonra Emirates ID başvurusu yapılır; ayrıntılar Golden Visa ve Emirates ID rehberlerimizde."
+    ]
+   }
+  ],
+  "faq": [
+   [
+    "Türk vatandaşları Dubai'ye vizesiz gidebilir mi?",
+    "Bordo (umuma mahsus) pasaportla gidemez; önceden online vize alınması gerekir. Yeşil (hususi), gri (hizmet) ve diplomatik pasaport sahipleri 90 güne kadar vizesiz girebilir."
+   ],
+   [
+    "Dubai'de kapıda vize var mı?",
+    "Bordo pasaportlu Türk vatandaşları için kapıda vize yok. Vize uçuştan önce havayolu, acente ya da Dubai'deki bir davet eden aracılığıyla online alınır."
+   ],
+   [
+    "Dubai vizesi kaç günde çıkar?",
+    "Çoğu başvuru 1–4 iş gününde sonuçlanır. Yoğun dönemlerde gecikme olabileceği için en az 10 iş günü önceden başvurmak önerilir."
+   ],
+   [
+    "Dubai vizesi ne kadar?",
+    "Ücret vize süresine, giriş sayısına ve başvuru kanalına göre değişir. Havayolu kanalında toplam ücret yaklaşık 150–400 ABD doları aralığındadır."
+   ],
+   [
+    "Dubai vizesiyle Abu Dabi'ye gidebilir miyim?",
+    "Evet. Dubai için alınan vize BAE vizesidir ve yedi emirliğin tamamında geçerlidir."
+   ]
+  ],
+  "tips": [
+   "Pasaportunun en az 6 ay geçerli olduğundan emin ol; havayolu check-in'de bunu kontrol ediyor.",
+   "Vizeyi uçacağın havayolundan alırsan bilet ve vize aynı yerde olur, check-in'de sorun çıkma ihtimali azalır.",
+   "Kalış süreni aşma: her ek gün için ceza ödenir ve sonraki başvurular zorlaşabilir."
+  ],
+  "sources": [
+   {
+    "name": "BAE Dışişleri Bakanlığı (Ankara Büyükelçiliği SSS)",
+    "url": "https://www.mofa.gov.ae/en/Missions/Ankara/Contact-Us/FAQS"
+   },
+   {
+    "name": "GDRFA Dubai: çok girişli turist vizesi",
+    "url": "https://gdrfad.gov.ae/en/node/13895"
+   },
+   {
+    "name": "Türk Hava Yolları: Dubai vizesi rehberi",
+    "url": "https://blog.turkishairlines.com/en/?p=64206"
+   }
+  ]
+ },
+ {
+  "slug": "bae-golden-visa-kimler-alabilir",
+  "title": "BAE Golden Visa: kimler alabilir, nasıl başvurulur?",
+  "short": "Golden Visa",
+  "category": "Vize ve resmi işler",
+  "description": "BAE Golden Visa (10 yıllık oturum) için gayrimenkul, maaş ve yatırımcı şartları, başvuru adımları ve dikkat edilmesi gerekenler Türkçe.",
+  "updated": "2026-12-08",
+  "updatedLabel": "Aralık 2026",
+  "image": "https://d8j0ntlcm91z4.cloudfront.net/user_2wC5SBsajZjVfypT6j64QkMJsx4/hf_20261208_174036_7a88c4c0-820c-4296-8a51-ae3e4de9734c.png",
+  "intro": "Golden Visa, BAE'nin 10 yıllık ve kendi kendine sponsor olduğun oturum izni. İşverene ya da yerel bir sponsora bağlı kalmadan yaşamanı sağlar, ailene de sponsor olabilirsin. Şartlar başvurduğun kategoriye göre değişiyor.",
+  "sections": [
+   {
+    "h": "En sık kullanılan yollar",
+    "list": [
+     [
+      "Gayrimenkul yatırımcısı",
+      "Toplam değeri en az 2 milyon AED olan mülk. Birden fazla mülk birleştirilebiliyor; mülk değeri DLD'nin resmi değerlemesiyle de kabul edilebiliyor. İpotekli ve projeden alınan (off-plan) mülkler de belirli şartlarla sayılıyor."
+     ],
+     [
+      "Yüksek maaşlı profesyonel",
+      "Aylık en az 30.000 AED temel maaş, lisans diploması ve uygun meslek sınıflandırması."
+     ],
+     [
+      "Şirket ortağı / yatırımcı",
+      "Şirketteki payın en az 2 milyon AED değerinde olması."
+     ],
+     [
+      "Yetenek ve aday gösterilenler",
+      "Girişimciler, bilim insanları, sanatçılar, sporcular ve üstün başarılı öğrenciler için ilgili kurumun onayıyla ayrı kategoriler var."
+     ]
+    ]
+   },
+   {
+    "h": "Başvuru adımları",
+    "steps": [
+     "Hangi kategoriye uyduğunu belirle ve belgelerini topla (tapu, maaş belgesi, diploma onayı, şirket evrakı).",
+     "Dubai'de başvuruyu GDRFA (ICP) kanalları üzerinden ya da gayrimenkul yolunda DLD üzerinden başlat.",
+     "Ücretleri öde, sağlık kontrolü ve Emirates ID biyometrisini tamamla.",
+     "Onaydan sonra vize ve yeni Emirates ID düzenlenir."
+    ]
+   },
+   {
+    "h": "Dikkat edilmesi gerekenler",
+    "p": [
+     "Golden Visa sahipleri de sağlık sigortası yaptırmak zorunda. Gayrimenkul yolunda mülkü satarsan ve yerine şartları karşılayan başka bir mülk koymazsan yenileme hakkını kaybedebilirsin.",
+     "Başvuruların gecikmesinin en sık nedeni eksik ya da onaysız belgeler, özellikle diploma tasdiki ve gelir kaynağı belgeleri."
+    ]
+   }
+  ],
+  "tips": [
+   "\"Ücret karşılığı Golden Visa garanti ediyoruz\" diyen aracılara dikkat et; resmi şartlar kamuya açık.",
+   "Diplomanı Türkiye'de ve BAE'de tasdik ettirmek zaman alır, en baştan başla.",
+   "Eşin ve çocukların için sponsorluk Golden Visa süresine bağlı olarak verilir."
+  ],
+  "sources": [
+   {
+    "name": "u.ae (BAE resmi portalı)",
+    "url": "https://u.ae/en/information-and-services/visa-and-emirates-id/residence-visas/golden-visa"
+   },
+   {
+    "name": "The National",
+    "url": "https://www.thenationalnews.com/news/uae/2025/01/01/how-rules-for-obtaining-uaes-10-year-golden-visa-have-been-updated/"
+   }
+  ]
+ },
+ {
+  "slug": "dubaide-banka-hesabi-ve-sim-kart",
+  "title": "Dubai'de banka hesabı açma ve SIM kart alma",
+  "short": "Banka ve SIM kart",
+  "category": "Vize ve resmi işler",
+  "description": "Dubai'de dijital ve klasik bankalarda hesap açma şartları, minimum bakiye, gerekli belgeler; du, e& ve Virgin Mobile'dan turist ve kalıcı hat alma.",
+  "updated": "2026-12-08",
+  "updatedLabel": "Aralık 2026",
+  "image": "https://d8j0ntlcm91z4.cloudfront.net/user_2wC5SBsajZjVfypT6j64QkMJsx4/hf_20261208_175110_c64466df-f44a-490c-a07d-befd7990b634.png",
+  "intro": "Maaşını almak, kirayı ödemek ve çoğu hizmete abone olmak için BAE'de bir banka hesabına ve kendi adına kayıtlı bir telefon hattına ihtiyacın var. İkisi de birkaç dakikada açılabiliyor, yeter ki doğru belgelerin elinde olsun.",
+  "sections": [
+   {
+    "h": "Banka hesabı: dijital mi klasik mi?",
+    "list": [
+     [
+      "Dijital bankalar",
+      "Liv (Emirates NBD), Wio, Mashreq Neo, ADCB Hayyak gibi bankalarda hesap telefondan 10-15 dakikada açılabiliyor; çoğunda minimum bakiye şartı yok. Yeni gelenler için en hızlı yol."
+     ],
+     [
+      "Klasik bankalar",
+      "Emirates NBD, FAB, ADCB gibi bankalar geniş şube ağı ve kredi seçenekleri sunar. Hesap açılışı birkaç iş günü sürebilir ve bazı hesaplarda 3.000-5.000 AED civarında minimum ortalama bakiye şartı olabilir."
+     ]
+    ]
+   },
+   {
+    "h": "Gerekli belgeler",
+    "steps": [
+     "Geçerli pasaport ve BAE oturum vizesi",
+     "Emirates ID (bazı bankalar başvuru belgesini de kabul ediyor)",
+     "Maaş belgesi ya da işveren yazısı (maaş hesabı için)",
+     "Adres bilgisi (Ejari ya da kira sözleşmesi bazı bankalarda isteniyor)"
+    ]
+   },
+   {
+    "h": "Hesap açmadan önce sor",
+    "p": [
+     "Minimum ortalama bakiye ne kadar ve altına düşersen ne kadar ücret kesiliyor? İşini değiştirip maaş yatmazsa hesaba ne oluyor? Türkiye'ye para gönderirken komisyon ve kur farkı ne kadar? Bu üç soru seni ileride sürpriz ücretlerden korur."
+    ]
+   },
+   {
+    "h": "SIM kart",
+    "p": [
+     "BAE'de üç operatör var: e& (eski adıyla Etisalat), du ve du altyapısını kullanan Virgin Mobile. Her hat bir kimliğe kayıtlı olmak zorunda; kimliği olmayan hat yok.",
+     "Yeni geldiysen ve Emirates ID'n henüz çıkmadıysa pasaport ve vizenle turist hattı alabilirsin; havalimanında da satılıyor. Emirates ID'n gelince aynı numarayı kalıcı faturasız ya da faturalı hatta çevirebilirsin."
+    ]
+   }
+  ],
+  "tips": [
+   "Emirates ID'ni yenilediğinde hat kaydını da operatör uygulamasından UAE PASS ile güncelle; yoksa hat askıya alınabilir.",
+   "Türkiye'ye düzenli para gönderiyorsan banka uygulaması ile döviz bürolarının kurunu karşılaştır.",
+   "Kira ödemesi için çek defteri gerekebilir; dijital bankaların çoğu çek defteri vermiyor, bunu baştan kontrol et."
+  ],
+  "sources": [
+   {
+    "name": "Gulf News: SIM kart seçenekleri",
+    "url": "https://gulfnews.com/living-in-uae/telephone-internet/new-to-the-uae--what-are-my-sim-card-options-1.1656337696506"
+   },
+   {
+    "name": "BAE Merkez Bankası",
+    "url": "https://www.centralbank.ae/"
+   }
+  ]
+ },
+ {
+  "slug": "dubaide-ev-kiralama-ve-ejari",
+  "title": "Dubai'de ev kiralama ve Ejari: adım adım",
+  "short": "Ev kiralama ve Ejari",
+  "category": "Ev ve yaşam",
+  "description": "Dubai'de ev kiralarken nelere dikkat etmeli? Kira çekleri, depozito, emlakçı komisyonu, Ejari kaydı ve ücretleri, sözleşme yenileme Türkçe anlatıldı.",
+  "updated": "2026-12-08",
+  "updatedLabel": "Aralık 2026",
+  "image": "https://d8j0ntlcm91z4.cloudfront.net/user_2wC5SBsajZjVfypT6j64QkMJsx4/hf_20261208_174037_57478da5-20c1-4b52-b06a-066dc4e851f6.png",
+  "intro": "Dubai'de ev bulmak hızlı ilerler ama sözleşmeyi imzalamadan önce bilmen gereken birkaç kural var. Bu rehberde ev ararken dikkat edeceklerini ve kira sözleşmesinin resmi kaydı olan Ejari'yi adım adım anlattık.",
+  "sections": [
+   {
+    "h": "Ev ararken bilmen gerekenler",
+    "p": [
+     "Kiralar genelde yıllık konuşulur ve 1 ile 4 arasında çekle ödenir; çek sayısı arttıkça ev sahibi daha yüksek fiyat isteyebilir. Yeni bir seçenek olarak bazı yeni sözleşmelerde kirayı aylık ödeme imkânı da var.",
+     "Ev sahipleri genelde depozito ister; eşyasız evlerde yıllık kiranın yaklaşık yüzde 5'i, eşyalı evlerde yüzde 10'u yaygın uygulamadır. Emlakçı kullanırsan komisyon çoğunlukla yıllık kiranın yüzde 5'i civarındadır. Emlakçının RERA kayıtlı olduğunu kontrol et."
+    ]
+   },
+   {
+    "h": "Ejari nedir, neden önemli?",
+    "p": [
+     "Ejari, kira sözleşmenin Dubai Tapu Dairesi (DLD) sistemine resmi kaydıdır. Ejari olmadan elektrik-su (DEWA) bağlatamaz, aile vizesi alamaz ve anlaşmazlık durumunda haklarını kolayca savunamazsın.",
+     "Kasım 2026'dan itibaren DubaiNow uygulamasında Ejari kaydı ile DEWA bağlantısı tek bir işlem içinde yapılabiliyor."
+    ]
+   },
+   {
+    "h": "Ejari kaydı nasıl yapılır?",
+    "steps": [
+     "Dubai REST ya da DubaiNow uygulamasını indir, UAE PASS ile giriş yap.",
+     "RERA hizmetleri altından kira sözleşmesi kaydını seç.",
+     "İmzalı standart kira sözleşmesini (unified tenancy contract), Emirates ID'ni ve ev sahibinin tapu belgesini yükle.",
+     "Ücreti öde. Onaylanınca Ejari belgesi e-postana gelir.",
+     "İstersen işlemi yetkili bir Real Estate Trustee Centre'da da yaptırabilirsin."
+    ]
+   },
+   {
+    "h": "Ücretler",
+    "table": {
+     "head": [
+      "Kanal",
+      "Yaklaşık ücret"
+     ],
+     "rows": [
+      [
+       "Online (Dubai REST, DubaiNow)",
+       "177,75 AED"
+      ],
+      [
+       "Trustee Centre (yüz yüze)",
+       "220 AED civarı"
+      ]
+     ]
+    },
+    "p": [
+     "Ücretler merkezlere göre biraz değişebilir; ödeme ekranında çıkan tutar esastır."
+    ]
+   },
+   {
+    "h": "Yenileme ve çıkış",
+    "p": [
+     "Her yeni ya da yenilenen sözleşme için Ejari yeniden yapılır. Ev sahibinin sözleşme koşullarını değiştirmek istemesi halinde sana süresi bitmeden en az 90 gün önce haber vermesi gerekir.",
+     "Evden çıkarken Ejari'nin iptal edildiğinden ve DEWA hesabının kapatıldığından emin ol; aksi halde yeni evine kayıt yaparken sorun yaşayabilirsin."
+    ]
+   }
+  ],
+  "tips": [
+   "Kira artışlarında RERA kira endeksi esas alınır; ev sahibinin istediği artışı endeksten kontrol et.",
+   "Evi teslim alırken fotoğraf ve video çek, depozitonu geri alırken işine yarar.",
+   "Peşin ödenen tutarlar için mutlaka makbuz ya da banka kaydı iste."
+  ],
+  "sources": [
+   {
+    "name": "Dubai Land Department",
+    "url": "https://dubailand.gov.ae/"
+   },
+   {
+    "name": "Emirates 24|7",
+    "url": "https://emirates247.com/uae-guide/how-to-register-ejari-and-activate-dewa-on-dubainow-steps-documents-and-fees-for-2026/7448"
+   },
+   {
+    "name": "Bayut",
+    "url": "https://www.bayut.com/mybayut/how-to-register-ejari-complete-guide"
+   }
+  ]
+ },
+ {
+  "slug": "yeni-eve-tasinma-dewa-ve-internet",
+  "title": "Yeni eve taşınma: DEWA ve internet bağlatma",
+  "short": "DEWA ve internet",
+  "category": "Ev ve yaşam",
+  "description": "Dubai'de yeni eve taşınırken elektrik-su (DEWA) bağlatma, depozito tutarları ve ev interneti (du, e&) başvurusu adım adım.",
+  "updated": "2026-12-08",
+  "updatedLabel": "Aralık 2026",
+  "image": "https://d8j0ntlcm91z4.cloudfront.net/user_2wC5SBsajZjVfypT6j64QkMJsx4/hf_20261208_174031_e845983a-075b-44e3-a9c3-93164533fc23.png",
+  "intro": "Ejari'n hazırsa evi yaşanır hale getirmek için iki iş kalıyor: elektrik-su ve internet. İkisi de online yapılıyor ve doğru sırayla gidersen birkaç gün içinde biter.",
+  "sections": [
+   {
+    "h": "DEWA bağlantısı (Move-in)",
+    "p": [
+     "Ejari kaydın tamamlandığında DEWA çoğu zaman sana otomatik bir hoş geldin e-postası ve SMS gönderir. İçinde yeni hesap numaran, depozito tutarı ve ödeme linki olur. Bu gelmezse DEWA sitesi, DEWA uygulaması ya da DubaiNow üzerinden Move-in başvurusu yapabilirsin."
+    ],
+    "steps": [
+     "Ejari numaranı ve DEWA premise numaranı hazırla (Ejari belgesinde yazar).",
+     "DEWA uygulamasından ya da DubaiNow'dan Move-in başvurusunu seç.",
+     "Depozito ve bağlantı ücretini öde.",
+     "Elektrik ve su, ödemeden sonra 15 iş saati içinde açılır."
+    ]
+   },
+   {
+    "h": "Depozito ve ücretler",
+    "table": {
+     "head": [
+      "Ev tipi",
+      "İade edilen depozito"
+     ],
+     "rows": [
+      [
+       "Daire",
+       "2.000 AED"
+      ],
+      [
+       "Villa",
+       "4.000 AED"
+      ]
+     ]
+    },
+    "p": [
+     "Depozitoya ek olarak geri ödenmeyen küçük bir bağlantı ücreti alınır. Evden çıkarken hesabı kapattığında son fatura düşüldükten sonra depozito sana iade edilir. Dubai içinde taşınıyorsan Move-to hizmetiyle depoziton yeni evine aktarılır."
+    ]
+   },
+   {
+    "h": "Ev interneti",
+    "p": [
+     "Dubai'de iki büyük sağlayıcı var: e& (eski adıyla Etisalat) ve du. Çoğu binada sadece birinin fiber altyapısı bulunur, yani sağlayıcıyı aslında bina belirler. Başvurmadan önce sağlayıcıların sitesinde adresini sorgula.",
+     "Başvuru için Emirates ID ve Ejari ya da tapu gerekir; e& abonenin 21 yaşından büyük olmasını istiyor. Fiber yoksa du'nun SIM kartlı Home Wireless seçeneği ya da 5G ev internetleri pratik bir alternatif."
+    ]
+   }
+  ],
+  "tips": [
+   "Taşınma gününü DEWA'nın 15 iş saatini hesaba katarak planla; hafta sonu daha uzun sürebilir.",
+   "Eski evinden çıkarken önce DEWA Move-out yap, depozitonu geri al ya da yeni eve aktar.",
+   "İnterneti taşırken e& uygulamasındaki \"Home Move\" ya da du'nun taşınma hizmetiyle sıfırdan başvurmana gerek kalmaz."
+  ],
+  "sources": [
+   {
+    "name": "DEWA Move-in",
+    "url": "https://dewa.gov.ae/en/about-us/service-guide/consumer-services/move-in"
+   },
+   {
+    "name": "Emirates 24|7",
+    "url": "https://www.emirates247.com/uae-guide/uae-home-internet-and-landline-connection-how-to-apply-documents-required-and-costs/6694"
+   }
+  ]
+ },
+ {
+  "slug": "turk-ehliyetini-dubai-ehliyetine-cevirme",
+  "title": "Türk ehliyetini Dubai ehliyetine çevirme",
+  "short": "Ehliyet çevirme",
+  "description": "Türkiye ehliyeti Dubai'de sınavsız BAE ehliyetine çevrilebiliyor. Gerekli belgeler, konsolosluk yazısı, göz testi ve RTA başvuru adımları.",
+  "updated": "2026-12-08",
+  "updatedLabel": "Aralık 2026",
+  "image": "https://d8j0ntlcm91z4.cloudfront.net/user_2wC5SBsajZjVfypT6j64QkMJsx4/hf_20261208_172527_7316fb03-38ca-4fcd-a0cd-40ab8bd9e85d.png",
+  "intro": "İyi haber: Türkiye, Dubai'de ehliyeti doğrudan değiştirilebilen ülkeler listesinde. Yani sürücü kursuna gitmeden, sınava girmeden Türk ehliyetini BAE ehliyetine çevirebilirsin. RTA'ya göre Ocak 2026 itibarıyla bu listede 57 ülke var.",
+  "sections": [
+   {
+    "h": "Kimler çevirebilir?",
+    "p": [
+     "Dubai'de oturum vizesi ve Emirates ID'si olan, geçerli Türk ehliyeti taşıyan herkes başvurabilir. Oturum aldıktan sonra yabancı ehliyetle araç kullanmaya devam edemezsin, bu yüzden çevirmeyi geciktirme.",
+     "Turistler ise kısa süreli ziyaretlerde kendi ehliyetleriyle araç kiralayabiliyor; bu rehber Dubai'de yaşayanlar için."
+    ]
+   },
+   {
+    "h": "Gereken belgeler",
+    "p": [
+     "Türk ehliyetlerinde ek bir belge isteniyor: Türk konsolosluğundan ya da büyükelçiliğinden alınan ehliyet bilgi belgesi (Driving Licence Data Certificate). Bu belgenin BAE Dışişleri Bakanlığı tarafından onaylanmış olması gerekiyor."
+    ],
+    "steps": [
+     "Geçerli Türk ehliyeti (aslı)",
+     "Konsolosluktan ehliyet bilgi belgesi, BAE Dışişleri onaylı",
+     "Emirates ID",
+     "Göz testi sonucu (yetkili optik merkezlerinde yapılıyor, sistem RTA'ya otomatik iletiyor)"
+    ]
+   },
+   {
+    "h": "Başvuru adımları",
+    "p": [
+     "Başvuruyu RTA'nın internet sitesinden, RTA uygulamasından ya da RTA'ya bağlı sürücü kurslarından yapabilirsin. Bu kurslardan bazıları: Al Ahli, Belhasa, Dubai Driving Centre, Drive Dubai ve Galadari."
+    ],
+    "steps": [
+     "Önce göz testini yaptır.",
+     "RTA'da \"Exchange Licence\" ya da yeni ehliyet başvurusunu seç.",
+     "Belgeleri yükle veya kursa götür.",
+     "Ücreti öde. Belgeler tamamsa ehliyet çoğu zaman aynı gün çıkıyor."
+    ]
+   },
+   {
+    "h": "Ücret ve süre",
+    "p": [
+     "Toplam masraf göz testi ve dosya ücretleriyle birlikte 1.000 AED civarından başlıyor; kesin tutarı ödeme ekranında görürsün. Yeni ehliyet 21 yaş altına 1 yıllık, 21 yaş ve üstüne 2 yıllık veriliyor."
+    ]
+   }
+  ],
+  "tips": [
+   "Konsolosluk belgesi için Dubai Başkonsolosluğu'nun randevu sistemini önceden kontrol et.",
+   "Ehliyetin süresi dolmak üzereyse önce Türkiye'de yenile; süresi geçmiş ehliyet çevrilemez.",
+   "Başvuru sırasında Türk ehliyetinin aslını teslim etmen istenebilir."
+  ],
+  "sources": [
+   {
+    "name": "RTA",
+    "url": "https://www.rta.ae/wps/portal/rta/ae/home/news-and-media/all-news/NewsDetails/replacing-over-58000-driving-licences-from-57+countries-with-uae-ones"
+   },
+   {
+    "name": "WAM",
+    "url": "https://www.wam.ae/en/article/bybndlu-dubai-rta-replaces-over-58000-foreign-driving"
+   }
+  ],
+  "category": "Ulaşım"
+ },
+ {
+  "slug": "salik-ve-otopark-ucretleri",
+  "title": "Salik ve otopark: Dubai'de yol ve park ücretleri",
+  "short": "Salik ve otopark",
+  "category": "Ulaşım",
+  "description": "Dubai'de Salik geçiş ücretleri saatlere göre ne kadar, otopark hangi saatlerde ücretli, Pazar günleri ücretsiz mi? 2026 güncel tarifeler Türkçe.",
+  "updated": "2026-12-08",
+  "updatedLabel": "Aralık 2026",
+  "image": "https://d8j0ntlcm91z4.cloudfront.net/user_2wC5SBsajZjVfypT6j64QkMJsx4/hf_20261208_174051_93354c9a-7681-4df5-b5bc-912cd7478beb.png",
+  "intro": "Dubai'de araç kullanıyorsan iki masraf kalemi her gün karşına çıkar: Salik geçiş ücretleri ve otopark. İkisi de saate göre değişiyor; doğru saatte yola çıkmak ayda ciddi para kazandırabilir.",
+  "sections": [
+   {
+    "h": "Salik geçiş ücretleri",
+    "table": {
+     "head": [
+      "Saat (Pazartesi-Cumartesi)",
+      "Ücret",
+      "KDV dahil"
+     ],
+     "rows": [
+      [
+       "06:00-10:00 ve 16:00-20:00",
+       "6 AED",
+       "6,30 AED"
+      ],
+      [
+       "10:00-16:00 ve 20:00-01:00",
+       "4 AED",
+       "4,20 AED"
+      ],
+      [
+       "01:00-06:00",
+       "Ücretsiz",
+       "Ücretsiz"
+      ],
+      [
+       "Pazar (tüm gün)",
+       "4 AED",
+       "4,20 AED"
+      ]
+     ]
+    },
+    "p": [
+     "Şehirde 10 Salik kapısı var. Resmi tatillerde ve büyük etkinlik günlerinde Pazar da saatlik tarife uygulanabiliyor. Ramazan'da saatler değişiyor. Haziran 2026'dan beri tarifelere yüzde 5 KDV ekleniyor."
+    ]
+   },
+   {
+    "h": "Otopark",
+    "p": [
+     "Kamuya açık otoparklar Pazartesi-Cumartesi 08:00-22:00 arası ücretli. Pazar günleri ve resmi tatillerde çoğu bölgede ücretsiz; katlı otoparklar ise her gün ücretli.",
+     "08:00-10:00 ve 16:00-20:00 arası yoğun saatlerde premium bölgelerde saatlik ücret 6 AED, standart bölgelerde 4 AED. Diğer saatlerde fiyat daha düşük. Bu tutarlara da Haziran 2026'dan beri yüzde 5 KDV ekleniyor."
+    ]
+   },
+   {
+    "h": "Nasıl ödenir?",
+    "p": [
+     "Parkin uygulaması, RTA uygulaması, SMS, Nol kart ve park sayaçları kullanılabiliyor. Bazı cami çevresindeki bölgelerde namaz vakitlerinde park ücretsiz."
+    ]
+   }
+  ],
+  "tips": [
+   "Salik hesabına otomatik yükleme tanımla, bakiye bittiğinde ceza riskini önlersin.",
+   "Her gün aynı bölgeye park ediyorsan Parkin'in aylık aboneliklerine bak.",
+   "Yeni ücretli bölgeler sık açılıyor; tabelaları kontrol etmeden park etme."
+  ],
+  "sources": [
+   {
+    "name": "Salik",
+    "url": "https://www.salik.ae/"
+   },
+   {
+    "name": "Gulf News",
+    "url": "https://gulfnews.com/living-in-uae/transport/dubai-parking-and-salik-go-up-here-is-when-to-drive-and-park-for-free-1.500559586"
+   },
+   {
+    "name": "Parkin",
+    "url": "https://www.parkin.ae/"
+   }
+  ]
+ },
+ {
+  "slug": "dubai-metro-ve-nol-kart-rehberi",
+  "title": "Dubai Metro ve Nol kart rehberi: kartlar, ücretler, ipuçları",
+  "short": "Metro ve Nol kart",
+  "description": "Dubai'de metro, tramvay, otobüs ve su otobüsü için Nol kart türleri, bölge bazlı bilet ücretleri ve abonmanlar Türkçe anlatıldı.",
+  "updated": "2026-12-08",
+  "updatedLabel": "Aralık 2026",
+  "image": "https://d8j0ntlcm91z4.cloudfront.net/user_2wC5SBsajZjVfypT6j64QkMJsx4/hf_20261208_172520_a61947b7-153a-454a-ac49-399b5c3aa058.png",
+  "intro": "Dubai'de metro, tramvay, otobüs ve su otobüsünde tek bir kart kullanılıyor: Nol. Ücret mesafeye değil, geçtiğin bölge sayısına göre hesaplanıyor. Şehir 7 ulaşım bölgesine ayrılmış.",
+  "sections": [
+   {
+    "h": "Hangi kartı almalısın?",
+    "table": {
+     "head": [
+      "Kart",
+      "Kimin için",
+      "Fiyat"
+     ],
+     "rows": [
+      [
+       "Silver",
+       "Çoğu kişi için en mantıklısı, yeniden yüklenebilir",
+       "25 AED (19 AED bakiyeli)"
+      ],
+      [
+       "Gold",
+       "Metro ve tramvayda Gold Class vagonu için",
+       "25 AED, yolculuklar 2 kat"
+      ],
+      [
+       "Blue (kişisel)",
+       "İsme kayıtlı; öğrenci, 60+ ve engelli indirimleri",
+       "70 AED (20 AED bakiyeli)"
+      ],
+      [
+       "Red Ticket",
+       "Tek seferlik kısa ziyaretler",
+       "Yolculuk başına"
+      ]
+     ]
+    },
+    "p": [
+     "Silver, Gold ve Blue kartlar 5 yıl geçerli."
+    ]
+   },
+   {
+    "h": "Yolculuk ücretleri",
+    "table": {
+     "head": [
+      "Bölge",
+      "Silver / Blue",
+      "Gold",
+      "Red Ticket"
+     ],
+     "rows": [
+      [
+       "Tek bölge içinde",
+       "3 AED",
+       "6 AED",
+       "4 AED"
+      ],
+      [
+       "2 komşu bölge",
+       "5 AED",
+       "10 AED",
+       "6 AED"
+      ],
+      [
+       "2'den fazla bölge",
+       "7,50 AED",
+       "15 AED",
+       "8,50 AED"
+      ]
+     ]
+    },
+    "p": [
+     "Aynı yolculukta metro, otobüs ve tramvay arasında aktarma yaparsan ücret tek yolculuk gibi, toplam geçtiğin bölge sayısına göre alınır. Biniş ve inişte kartı okutmayı unutma."
+    ]
+   },
+   {
+    "h": "Abonmanlar",
+    "p": [
+     "İsme kayıtlı Silver ve Gold kartlara 7, 30, 90 ve 365 günlük sınırsız abonman yüklenebiliyor. Her gün aynı güzergahta işe gidip geliyorsan aylık abonman genelde tek tek ödemekten daha ucuza geliyor."
+    ]
+   },
+   {
+    "h": "Nereden alınır, nasıl yüklenir?",
+    "p": [
+     "Kartları metro istasyonlarındaki gişe ve makinelerden alabilirsin. Bakiye yüklemek için istasyon makineleri, RTA uygulaması ve nol Pay kullanılabiliyor."
+    ]
+   }
+  ],
+  "tips": [
+   "Metro ve otobüste yemek yemek, içecek içmek ve sakız çiğnemek yasak; cezası var.",
+   "Kadın ve çocuklara ayrılmış vagonlara erkekler binmemeli, bu da cezalı.",
+   "Bakiye yetersizse turnike açılmaz; yola çıkmadan önce RTA uygulamasından bakiyeni kontrol et."
+  ],
+  "sources": [
+   {
+    "name": "RTA Nol ücretleri",
+    "url": "https://rta.ae/wps/portal/rta/ae/public-transport/Nol-Fares?lang=en"
+   },
+   {
+    "name": "Visit Dubai",
+    "url": "https://www.visitdubai.com/en/plan-your-trip/getting-around-dubai"
+   }
+  ],
+  "category": "Ulaşım"
+ },
+ {
+  "slug": "dubaide-okul-secimi-khda",
+  "title": "Dubai'de okul seçimi: KHDA puanları, müfredatlar, ücretler",
+  "short": "Okul seçimi",
+  "category": "Aile ve sağlık",
+  "description": "Dubai'de çocuğun için okul seçerken KHDA puanlarını nasıl okursun, hangi müfredatlar var, ücretler ne kadar, kayıt ne zaman yapılır?",
+  "updated": "2026-12-08",
+  "updatedLabel": "Aralık 2026",
+  "image": "https://d8j0ntlcm91z4.cloudfront.net/user_2wC5SBsajZjVfypT6j64QkMJsx4/hf_20261208_174041_99ecbb5f-2473-4192-9c46-802494bee274.png",
+  "intro": "Dubai'deki Türk ailelerin büyük çoğunluğu çocuklarını özel uluslararası okullara gönderiyor. Seçenek çok, ücretler arasındaki fark da büyük. Bu rehber doğru soruları sormana yardım etmek için.",
+  "sections": [
+   {
+    "h": "KHDA nedir, puanlar ne anlama gelir?",
+    "p": [
+     "Dubai'deki özel okulları KHDA (Bilgi ve İnsani Gelişim Kurumu) denetler ve her yıl puanlar. Puanlar en iyiden en düşüğe şöyle: Outstanding, Very Good, Good, Acceptable, Weak ve Very Weak.",
+     "Puanlar akademik başarı, öğretmen kalitesi, öğrenci refahı ve tesisler gibi başlıklarda yapılan denetimlere dayanıyor. Okulun denetim raporunu KHDA'nın sitesinden ücretsiz okuyabilirsin."
+    ]
+   },
+   {
+    "h": "Hangi müfredatlar var?",
+    "list": [
+     [
+      "İngiliz",
+      "En yaygın seçenek. GCSE ve A-Level ile biter."
+     ],
+     [
+      "Amerikan",
+      "Not ortalaması ve AP derslerine dayalı sistem."
+     ],
+     [
+      "IB (Uluslararası Bakalorya)",
+      "Birçok okulda İngiliz ya da Amerikan sistemiyle birlikte sunuluyor."
+     ],
+     [
+      "Diğerleri",
+      "Hint, Fransız, Alman ve başka ülkelerin müfredatlarını uygulayan okullar da var."
+     ]
+    ]
+   },
+   {
+    "h": "Ücretler ve kayıt dönemi",
+    "p": [
+     "Yıllık okul ücretleri okula ve sınıfa göre birkaç bin AED'den 100 bin AED'nin üzerine kadar çıkabiliyor. Kayıt ücreti, kitap, servis ve üniforma genelde ayrıca ödeniyor.",
+     "Dubai'de çoğu okulda eğitim yılı Ağustos sonu ya da Eylül başında başlıyor. Popüler okullarda bekleme listeleri olduğu için başvuruyu birkaç ay önceden yapmak gerekiyor."
+    ]
+   },
+   {
+    "h": "Türkçe eğitim",
+    "p": [
+     "Dubai'de Türkiye müfredatıyla eğitim veren bir okul olduğuna dair güncel bir bilgimiz yok. Çocuğunun Türkçesini korumak için hafta sonu Türkçe dersleri ve etkinlikler için Başkonsolosluk duyurularını takip edebilirsin. Bildiğin bir okul ya da kurs varsa bize yaz, rehbere ekleyelim."
+    ]
+   }
+  ],
+  "tips": [
+   "Okul gezisinde öğretmen değişim oranını ve sınıf mevcudunu sor.",
+   "Evden okula servis süresini hesaba kat; trafik Dubai'de seçimini değiştirebilir.",
+   "Kardeş indirimi ve taksitli ödeme seçeneklerini mutlaka sor."
+  ],
+  "sources": [
+   {
+    "name": "KHDA",
+    "url": "https://web.khda.gov.ae/"
+   },
+   {
+    "name": "Bayut: KHDA rehberi",
+    "url": "https://www.bayut.com/mybayut/all-about-khda/"
+   }
+  ]
+ },
+ {
+  "slug": "dubaide-saglik-sigortasi",
+  "title": "Dubai'de sağlık sigortası: zorunluluklar ve seçenekler",
+  "short": "Sağlık sigortası",
+  "category": "Aile ve sağlık",
+  "description": "Dubai'de sağlık sigortası zorunlu mu, kim öder, en düşük plan (EBP) neleri kapsar, aile için nasıl sigorta yapılır? Türkçe rehber.",
+  "updated": "2026-12-08",
+  "updatedLabel": "Aralık 2026",
+  "image": "https://d8j0ntlcm91z4.cloudfront.net/user_2wC5SBsajZjVfypT6j64QkMJsx4/hf_20261208_174030_684fb3ab-e234-4e0e-909a-d1f51b92dbfe.png",
+  "intro": "Dubai'de yaşayan herkesin sağlık sigortası olmak zorunda. Bu kural 2013 tarihli Dubai yasasına dayanıyor ve vize işlemleri sigortaya bağlı. 2025'ten beri tüm BAE'de zorunlu.",
+  "sections": [
+   {
+    "h": "Kim öder?",
+    "p": [
+     "Çalışanların sigortasını işveren yaptırmak zorunda. Eşin, çocukların ya da ebeveynlerin için sigortayı ise onlara sponsor olan kişi, yani çoğu zaman sen yaptırıyorsun.",
+     "Kendi işini yapanlar, serbest çalışanlar ve Golden Visa sahipleri de muaf değil; kendi adlarına DHA onaylı bir plan almaları gerekiyor."
+    ]
+   },
+   {
+    "h": "En düşük plan: EBP",
+    "p": [
+     "Essential Benefits Plan (EBP), aylık geliri 4.000 AED ve altında olanlar için tasarlanmış temel paket. Yıllık teminat limiti 150.000 AED ve yıllık primi kabaca 550-750 AED arasında.",
+     "Ocak 2025'ten itibaren Dubai'deki planlara diş ve ruh sağlığı gibi yeni zorunlu teminatlar eklendi; bu yüzden primler bir miktar arttı."
+    ]
+   },
+   {
+    "h": "Plan seçerken bak",
+    "steps": [
+     "Hangi hastane ve kliniklerin ağda olduğunu kontrol et.",
+     "Muayene ve ilaçta katılım payı (co-pay) oranlarına bak.",
+     "Hamilelik, diş ve kronik hastalık kapsamını sor.",
+     "Türkiye'de ya da yurt dışında acil tedavi kapsamı olup olmadığını öğren."
+    ]
+   },
+   {
+    "h": "Acil durumda",
+    "p": [
+     "Acil durumda 998'i ara. Devlet hastanelerinin acil servisleri ve özel hastaneler acil hastayı sigortasından bağımsız olarak kabul eder; sonrasında sigorta onayı süreci işler."
+    ]
+   }
+  ],
+  "tips": [
+   "Sigorta kartını telefonundaki sigorta uygulamasına ekle, kliniklerde işini hızlandırır.",
+   "Aile planında her kişi için ayrı fiyat çıkar; çocukları tek tek eklemek yerine aile paketlerini karşılaştır.",
+   "Poliçeyi yenilemeden önce bir yıl içinde ne kadar kullandığını hesapla, gereksiz yüksek plan almaktan kaçın."
+  ],
+  "sources": [
+   {
+    "name": "Dubai Health Authority",
+    "url": "https://www.dha.gov.ae/"
+   },
+   {
+    "name": "Wego: Dubai sağlık sigortası",
+    "url": "https://blog.wego.com/dubai-health-insurance-expat-guide/"
+   }
+  ]
+ },
+ {
+  "slug": "dubai-ucretsiz-halk-plajlari",
+  "title": "Dubai'nin ücretsiz halk plajları",
+  "short": "Ücretsiz plajlar",
+  "description": "Dubai'de para ödemeden gidebileceğin halk plajları: Kite Beach, JBR, Sunset Beach, Jumeirah Public Beach ve daha fazlası. Gece yüzme ve güvenlik ipuçları.",
+  "updated": "2026-12-08",
+  "updatedLabel": "Aralık 2026",
+  "image": "https://d8j0ntlcm91z4.cloudfront.net/user_2wC5SBsajZjVfypT6j64QkMJsx4/hf_20261208_172524_944673a6-f5ff-48f3-8f7a-83a70a054e54.png",
+  "intro": "Dubai'de denize girmek için otel ya da beach club'a para vermen gerekmiyor. Şehrin halk plajlarının çoğu ücretsiz; duş, tuvalet, soyunma kabini ve cankurtaran bulunuyor. Sadece otopark ücretli olabiliyor.",
+  "sections": [
+   {
+    "h": "En sevilen ücretsiz plajlar",
+    "list": [
+     [
+      "Kite Beach (Umm Suqeim)",
+      "Uzun, temiz kumsal, Burj Al Arab manzarası, bol kafe ve spor alanı. Işıklandırılmış resmi gece yüzme plajlarından biri."
+     ],
+     [
+      "JBR Beach",
+      "Dubai Marina'nın dibinde, yürüyüş yolu, restoranlar ve metroya yakın. Hafta sonu kalabalık olur."
+     ],
+     [
+      "Sunset Beach",
+      "Burj Al Arab'ı en iyi gören plajlardan. Gün batımı fotoğrafı ve sörf için sevilir."
+     ],
+     [
+      "Jumeirah Public Beach",
+      "Şehir merkezine yakın, aileler için sakin ve geniş."
+     ],
+     [
+      "Jebel Ali Public Beach",
+      "Şehrin güneyinde, en sakin ve kalabalıktan uzak plajlardan biri."
+     ],
+     [
+      "Al Mamzar Beach Park",
+      "Plaj değil park, girişte küçük bir ücret var. Karşılığında çimenlik, mangal alanı ve sakin koylar."
+     ]
+    ]
+   },
+   {
+    "h": "Güvenlik ve kurallar",
+    "p": [
+     "Plajlarda bayrak sistemine uy: yeşil denize girilebilir, sarı dikkat, kırmızı yasak demek. Cankurtaran sadece belirli saatlerde ve işaretli alanlarda görev yapıyor.",
+     "Gece denize girmek sadece ışıklandırılmış resmi gece yüzme alanlarında serbest; Kite Beach bunlardan biri. Plajlarda kıyafet konusunda genel kural saygılı olmak: mayo kumsalda sorun değil, plajdan çıkınca üstüne bir şey giy."
+    ]
+   },
+   {
+    "h": "Ne zaman gidilir?",
+    "p": [
+     "Ekim'den Nisan'a kadar hava ideal. Yazın öğle saatleri çok sıcak oluyor, sabah erken ya da gün batımına yakın git. Cuma ve hafta sonu sabahları otoparklar erken doluyor."
+    ]
+   }
+  ],
+  "tips": [
+   "Yanına şemsiye ve bol su al; halk plajlarında gölgelik sınırlı.",
+   "Plajlarda mangal sadece izin verilen alanlarda yakılabiliyor.",
+   "Drone uçurmak izne tabi, plajda izinsiz kullanma."
+  ],
+  "sources": [
+   {
+    "name": "Visit Dubai",
+    "url": "https://www.visitdubai.com/en/articles/best-beaches"
+   },
+   {
+    "name": "Dubai Belediyesi",
+    "url": "https://www.dm.gov.ae/"
+   }
+  ],
+  "category": "Gezi ve keyif"
+ },
+ {
+  "slug": "cocuklarla-dubai-parklar-ve-hafta-sonu",
+  "title": "Çocuklarla Dubai: parklar ve ucuz hafta sonu aktiviteleri",
+  "short": "Çocuklarla hafta sonu",
+  "category": "Gezi ve keyif",
+  "description": "Dubai'de çocuklarla gidilecek parklar, giriş ücretleri ve ücretsiz aktiviteler: Zabeel Park, Creek Park, Mushrif Park, Al Mamzar, Burj Park ve daha fazlası.",
+  "updated": "2026-12-08",
+  "updatedLabel": "Aralık 2026",
+  "image": "https://d8j0ntlcm91z4.cloudfront.net/user_2wC5SBsajZjVfypT6j64QkMJsx4/hf_20261208_175108_c4cb47bb-5107-401b-9122-4516cdb955c8.png",
+  "intro": "Kış ayları Dubai'de parkların en güzel zamanı. Belediye parklarının çoğu birkaç dirhem, bazıları tamamen ücretsiz. Mangal, oyun alanı, bisiklet yolu ve geniş çimenler çocuklu aileler için ideal.",
+  "sections": [
+   {
+    "h": "Büyük belediye parkları",
+    "list": [
+     [
+      "Zabeel Park",
+      "Dubai Frame'in bulunduğu dev park. Kişi başı 5 AED. En yakın metro: Max (Kırmızı hat)."
+     ],
+     [
+      "Creek Park",
+      "Dubai Creek kıyısında, abraları izleyerek piknik ve mangal. Kişi başı 5 AED."
+     ],
+     [
+      "Mushrif National Park",
+      "Şehrin en eski parklarından, ağaçlık alanları ve mangal yerleriyle ormanda piknik havası. Kişi başı 3 AED, araçla girişte araç başı 10 AED."
+     ],
+     [
+      "Al Mamzar Beach Park",
+      "Plaj, havuz ve çimenler bir arada. Kişi başı 5 AED ya da araç başı 30 AED."
+     ],
+     [
+      "Burj Park",
+      "Downtown'da, Burj Khalifa'nın dibinde. Ücretsiz."
+     ]
+    ],
+    "p": [
+     "2 yaş altı çocuklar ve engelli ziyaretçiler belediye parklarına ücretsiz giriyor. Parkların çoğu 08:00'de açılıyor ve hafta sonları 23:00'e kadar açık. Girişte Nol kart ya da telefonla ödeme kullanılıyor."
+    ]
+   },
+   {
+    "h": "Ücretsiz ya da ucuz fikirler",
+    "list": [
+     [
+      "Al Seef",
+      "Creek kıyısında eski Dubai havasında ücretsiz yürüyüş."
+     ],
+     [
+      "Halk plajları",
+      "Kite Beach, JBR ve Jumeirah Public Beach ücretsiz; oyun alanları ve duşlar var."
+     ],
+     [
+      "Mahalle havuz parkları",
+      "Al Barsha Pond Park gibi birçok mahalle parkı ücretsiz, koşu parkurlu."
+     ],
+     [
+      "Abra turu",
+      "Deira ile Bur Dubai arasında geleneksel abrayla birkaç dirheme kısa tekne yolculuğu."
+     ]
+    ]
+   }
+  ],
+  "tips": [
+   "Mangal yapacaksan sadece işaretli mangal alanlarını kullan.",
+   "Hafta sonu öğleden sonra parklar kalabalıklaşıyor; sabah erken git, otopark derdin olmasın.",
+   "Yaz aylarında açık hava yerine parkların kapalı oyun alanlarını ve havuzlarını tercih et."
+  ],
+  "sources": [
+   {
+    "name": "Gulf News: Dubai parkları",
+    "url": "https://gulfnews.com/lifestyle/park-season-is-here-dubais-outdoor-parks-for-kids-area-by-area-with-entry-prices-1.500699977"
+   },
+   {
+    "name": "Dubai Belediyesi",
+    "url": "https://www.dm.gov.ae/"
+   }
+  ]
+ },
+ {
+  "slug": "dubaiden-hafta-sonu-kacamaklari",
+  "title": "Dubai'den hafta sonu kaçamakları: Hatta, Abu Dhabi, Ras Al Khaimah, Fujairah",
+  "short": "Hafta sonu kaçamakları",
+  "category": "Gezi ve keyif",
+  "description": "Dubai'den arabayla 1,5-2 saatte gidilebilecek hafta sonu rotaları: Hatta, Abu Dhabi, Jebel Jais, Fujairah ve Al Ain. Ne yapılır, nasıl gidilir?",
+  "updated": "2026-12-08",
+  "updatedLabel": "Aralık 2026",
+  "image": "https://d8j0ntlcm91z4.cloudfront.net/user_2wC5SBsajZjVfypT6j64QkMJsx4/hf_20261208_175110_e05bc2e5-2d0b-4a0b-901e-489ee5ac69cd.png",
+  "intro": "Dubai'nin kalabalığından kaçmak için uzağa gitmene gerek yok. Arabayla 1,5-2 saat içinde dağlara, sakin plajlara ve kültür merkezlerine ulaşabilirsin. Kış ayları bu rotalar için en iyi zaman.",
+  "sections": [
+   {
+    "h": "Rotalar",
+    "list": [
+     [
+      "Hatta (yaklaşık 1,5 saat)",
+      "Hajar dağlarının arasında, turkuaz baraj gölünde kano, yürüyüş ve bisiklet. Araban yoksa Dubai Mall'dan kalkan RTA H02 otobüsüyle de gidebilirsin."
+     ],
+     [
+      "Abu Dhabi (yaklaşık 1,5 saat)",
+      "Şeyh Zayed Camii, Louvre Abu Dhabi, Saadiyat plajları ve Yas Island eğlence parkları."
+     ],
+     [
+      "Jebel Jais, Ras Al Khaimah (yaklaşık 2 saat)",
+      "BAE'nin en yüksek dağı, 1.934 metre. Manzaralı dağ yolu, serin hava ve dünyanın en uzun zipline'larından biri."
+     ],
+     [
+      "Fujairah (yaklaşık 1,5-2 saat)",
+      "Umman Denizi kıyısında sakin plajlar, şnorkel ve dalış. Dubai'den RTA otobüsü de var."
+     ],
+     [
+      "Al Ain ve Jebel Hafeet (yaklaşık 1,5-2 saat)",
+      "Hurma vahaları, tarihi kale ve zirveye kıvrılan ünlü dağ yolu."
+     ]
+    ]
+   },
+   {
+    "h": "Yola çıkmadan",
+    "steps": [
+     "Dağ yollarında yakıtını Dubai'den çıkmadan doldur.",
+     "Kışın dağlarda hava Dubai'den yaklaşık 10 derece daha serin olabilir, kat kat giyin.",
+     "Yağmur sonrası vadilerde (wadi) sel riski olabilir; hava uyarılarını kontrol et.",
+     "Umman'a geçen rotalarda (Musandam gibi) pasaport ve vize gerekir."
+    ]
+   }
+  ],
+  "tips": [
+   "Hatta ve Jebel Jais'te hafta sonu sabah erken git, öğleden sonra kalabalıklaşıyor.",
+   "Kiralık araçla gidiyorsan sigortanın dağ yollarını ve diğer emirlikleri kapsadığından emin ol.",
+   "Konaklama yapacaksan uzun hafta sonları için erken rezervasyon yap."
+  ],
+  "sources": [
+   {
+    "name": "Gulf News: BAE yol gezileri",
+    "url": "https://gulfnews.com/uae/eid-al-adha-2026-uae-road-trips-best-holiday-escapes-from-hatta-to-liwa-1.500550828"
+   },
+   {
+    "name": "Visit Dubai: Hatta",
+    "url": "https://www.visitdubai.com/en/places-to-visit/hatta"
+   }
+  ]
+ }
 ]
