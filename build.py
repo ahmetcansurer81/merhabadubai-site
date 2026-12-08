@@ -116,6 +116,7 @@ def layout(*, title, desc, path, body, og_img=None, jsonld=None, nav="", extra_h
     <p class="not">Bilgiler resmi kurumlardan ve güvenilir kaynaklardan derlenir, her içerikte kaynağı yazılıdır. Önemli bir karar vermeden önce ilgili kurumun güncel duyurusunu kontrol et.</p>
     <a href="mailto:info@merhabadubai.com">info@merhabadubai.com</a>
     <p class="kucuk">Hava durumu: Open-Meteo · Döviz kuru: <a href="https://www.exchangerate-api.com" rel="noopener">Rates by Exchange Rate API</a></p>
+    <p class="kucuk">Merhaba Dubai, ACS Creative FZE LLC'nin bir markasıdır. Ajman NuVentures Centre Free Zone, lisans no. 2628915640888.</p>
   </div>
 </footer>
 <script src="/panel.js?v={VERSION}" defer></script>
@@ -124,7 +125,7 @@ def layout(*, title, desc, path, body, og_img=None, jsonld=None, nav="", extra_h
 """
 
 
-ORG = {"@type": "Organization", "name": "Merhaba Dubai", "url": SITE + "/", "logo": SITE + "/logo.png", "sameAs": [IG]}
+ORG = {"@type": "Organization", "name": "Merhaba Dubai", "url": SITE + "/", "logo": SITE + "/logo.png", "email": "info@merhabadubai.com", "sameAs": [IG], "parentOrganization": {"@type": "Organization", "name": "ACS Creative FZE LLC", "address": {"@type": "PostalAddress", "addressLocality": "Ajman", "addressCountry": "AE"}}}
 
 
 def serit(day):
