@@ -200,4 +200,66 @@ footer .kucuk a{color:#8D7FA6}
   .icerik table{font-size:15px}
   .sayfabas{padding:52px 0 44px}
 }
+
+/* single column pages */
+.tekkolon{max-width:860px;padding-top:56px}
+.grup{margin-bottom:56px}
+.grup .bolum{margin-bottom:24px}
+.liste .grup .izgara{grid-template-columns:repeat(2,minmax(0,1fr));gap:40px 32px}
+.etk{display:grid;grid-template-columns:150px minmax(0,1fr);gap:28px;padding:28px 0;border-bottom:1px solid var(--cizgi)}
+.etk:first-child{border-top:3px solid var(--mor)}
+.etk-tarih{font-family:var(--display);font-weight:800;font-size:26px;line-height:1.05;color:var(--mor)}
+.etk h3,.mekan h3{font-family:var(--display);font-weight:800;font-size:30px;line-height:1.05;margin:4px 0 6px}
+.etk .kat{color:var(--mor);font-size:18px}
+.yer{color:var(--gri);font-size:16px;margin-bottom:6px}
+.mekanlar{list-style:none;border-top:3px solid var(--mor)}
+.mekan{display:flex;justify-content:space-between;align-items:center;gap:24px;padding:22px 0;border-bottom:1px solid var(--cizgi)}
+.mekan h3{font-size:27px}
+.harita{flex:none;font-weight:600;font-size:16px;text-decoration:none;border:1.5px solid var(--mor);border-radius:4px;padding:10px 16px}
+.harita:hover{background:var(--lila)}
+.ipucu p a{font-weight:600}
+
+/* imsakiye */
+.imsakiye{background:var(--gece);color:#fff;border-radius:4px;padding:28px 28px 20px;margin:8px 0 36px}
+.imsakiye h2{color:#fff;margin:0 0 6px}
+.imsakiye .not{color:var(--sis);font-size:14px;margin-bottom:14px}
+.imsakiye .tablo{max-height:520px;overflow:auto}
+.imsakiye table{width:100%;border-collapse:collapse;font-size:16px;margin:0}
+.imsakiye th{color:var(--sis);border-bottom:1px solid rgba(188,169,216,.4);position:sticky;top:0;background:var(--gece)}
+.imsakiye td{border-bottom:1px solid rgba(188,169,216,.18);color:#EAE3F4;padding:9px 10px 9px 0}
+.imsakiye td:first-child{font-weight:600;color:#fff}
+.imsakiye tr.bugun td{color:#fff;background:rgba(188,169,216,.16)}
+
+/* form */
+.form{display:flex;flex-direction:column;gap:20px;border-top:3px solid var(--mor);padding-top:28px}
+.form label{display:flex;flex-direction:column;gap:8px;font-weight:600;font-size:17px}
+.form label span{font-weight:400;color:var(--gri)}
+.form input,.form select,.form textarea{font:inherit;font-weight:400;color:var(--murekkep);border:1.5px solid var(--cizgi);border-radius:4px;padding:13px 14px;background:#fff;width:100%}
+.form input:focus,.form select:focus,.form textarea:focus{outline:none;border-color:var(--mor);box-shadow:0 0 0 3px var(--lila)}
+.form .ikili{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.form .gizli{position:absolute;left:-9999px}
+.form .not{font-size:14px;color:var(--gri)}
+.durum{font-weight:600;color:var(--mor);min-height:1.4em}
+.btn.koyu{background:var(--mor);color:#fff;border:0;cursor:pointer;align-self:flex-start}
+.btn.koyu:hover{background:var(--gece)}
+.btn.koyu:disabled{opacity:.6;cursor:wait}
+
+@media (max-width:960px){
+  .nav{gap:20px}
+  .nav a{font-size:19px}
+}
+@media (max-width:760px){
+  .top .wrap{height:auto;flex-wrap:wrap;padding-top:12px;padding-bottom:0;gap:6px}
+  .nav{width:100%;overflow-x:auto;gap:20px;padding-bottom:6px;scrollbar-width:none}
+  .nav::-webkit-scrollbar{display:none}
+  .nav a{white-space:nowrap;font-size:18px}
+}
+@media (max-width:620px){
+  .etk{grid-template-columns:1fr;gap:6px}
+  .etk-tarih{font-size:22px}
+  .mekan{flex-direction:column;align-items:flex-start;gap:12px}
+  .form .ikili{grid-template-columns:1fr}
+  .liste .grup .izgara{grid-template-columns:1fr}
+  .tekkolon{padding-top:40px}
+}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto}}

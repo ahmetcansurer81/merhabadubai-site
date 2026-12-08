@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Soru sor · Merhaba Dubai</title>
+<meta name="description" content="Dubai&#x27;de yaşamla ilgili sorunu Merhaba Dubai&#x27;ye sor, rehber ya da mekân önerisi gönder.">
+<link rel="canonical" href="https://merhabadubai.com/soru/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Merhaba Dubai">
+<meta property="og:locale" content="tr_TR">
+<meta property="og:title" content="Soru sor · Merhaba Dubai">
+<meta property="og:description" content="Dubai&#x27;de yaşamla ilgili sorunu Merhaba Dubai&#x27;ye sor, rehber ya da mekân önerisi gönder.">
+<meta property="og:url" content="https://merhabadubai.com/soru/">
+<meta property="og:image" content="https://merhabadubai.com/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#3B1460">
+<link rel="icon" href="/favicon.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preload" href="/barlow-condensed-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/barlow-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/style.css?v=20261208b">
+
+</head>
+<body>
+<a class="skip" href="#icerik">İçeriğe geç</a>
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="/" aria-label="Merhaba Dubai ana sayfa"><img src="/logo-white.png" alt="Merhaba Dubai" width="66" height="50"></a>
+    <nav class="nav" aria-label="Ana menü"><a href="/">Bugün</a><a href="/rehber/">Rehberler</a><a href="/etkinlikler/">Etkinlikler</a><a href="/mekanlar/">Mekânlar</a><a href="/soru/" aria-current="page">Soru sor</a></nav>
+  </div>
+</header>
+<section class="sayfabas"><div class="wrap"><h1>Soru sor</h1><p>Dubai'deki işlerinle ilgili bir sorun mu var, bir rehber mi istiyorsun, bildiğin bir Türk mekânını mı eklemek istiyorsun? Yaz, en çok sorulanları rehbere dönüştürüyoruz.</p></div></section>
+<main class="wrap tekkolon" id="icerik">
+  <form class="form" id="soru-form" action="/api/soru" method="post" novalidate>
+    <label>Konu
+      <select name="konu">
+        <option>Soru</option><option>Rehber önerisi</option><option>Mekân / usta önerisi</option><option>Hata bildirimi</option><option>Diğer</option>
+      </select>
+    </label>
+    <label>Mesajın
+      <textarea name="mesaj" rows="6" required minlength="10" maxlength="2000" placeholder="Örneğin: Dubai'de Türk ehliyetimi çevirmek için konsolosluk belgesini nasıl alırım?"></textarea>
+    </label>
+    <div class="ikili">
+      <label>Adın <span>(isteğe bağlı)</span><input name="ad" maxlength="80" autocomplete="name"></label>
+      <label>E-posta ya da Instagram <span>(cevap istiyorsan)</span><input name="iletisim" maxlength="120" autocomplete="email"></label>
+    </div>
+    <label class="gizli" aria-hidden="true">Web sitesi<input name="web" tabindex="-1" autocomplete="off"></label>
+    <button class="btn koyu" type="submit">Gönder</button>
+    <p class="durum" id="soru-durum" role="status" aria-live="polite"></p>
+    <p class="not">Kişisel bilgilerini sadece sana cevap vermek için kullanırız, kimseyle paylaşmayız. Kimlik ya da kart numarası gibi hassas bilgileri yazma. Acil durumlar için 999'u ara.</p>
+  </form>
+</main>
+<script>
+document.getElementById("soru-form").addEventListener("submit", async ev => {
+  ev.preventDefault();
+  const f = ev.target, d = document.getElementById("soru-durum"), b = f.querySelector("button");
+  const data = Object.fromEntries(new FormData(f));
+  if ((data.mesaj || "").trim().length < 10) { d.textContent = "Mesajın en az 10 karakter olmalı."; return; }
+  b.disabled = true; d.textContent = "Gönderiliyor...";
+  try {
+    const r = await fetch("/api/soru", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify(data) });
+    const j = await r.json();
+    if (j.ok) { f.reset(); d.textContent = "Mesajın bize ulaştı, teşekkürler!"; }
+    else d.textContent = j.error || "Gönderilemedi, tekrar dene.";
+  } catch (e) { d.textContent = "Bağlantı hatası. İnternetini kontrol edip tekrar dene."; }
+  b.disabled = false;
+});
+</script>
+<section class="takip">
+  <div class="wrap">
+    <div>
+      <strong>Her sabah Instagram'da</strong>
+      <p>Günün bilgisini story ve post olarak paylaşıyoruz.</p>
+    </div>
+    <a class="btn" href="https://instagram.com/merhabadubai" target="_blank" rel="noopener">Instagram'da takip et</a>
+  </div>
+</section>
+<footer>
+  <div class="wrap">
+    <img src="/logo-white.png" alt="Merhaba Dubai" width="58" height="44">
+    <p class="not">Bilgiler resmi kurumlardan ve haber kaynaklarından derlenir, her içerikte kaynağı yazılıdır. Önemli bir karar vermeden önce ilgili kurumun güncel duyurusunu kontrol et.</p>
+    <a href="mailto:info@merhabadubai.com">info@merhabadubai.com</a>
+    <p class="kucuk">Hava durumu: Open-Meteo · Döviz kuru: <a href="https://www.exchangerate-api.com" rel="noopener">Rates by Exchange Rate API</a> · Namaz vakitleri: AlAdhan, yaklaşık değerlerdir.</p>
+  </div>
+</footer>
+<script src="/panel.js?v=20261208b" defer></script>
+</body>
+</html>

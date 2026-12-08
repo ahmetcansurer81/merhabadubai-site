@@ -56,4 +56,24 @@
       const p = $("p-vakit"); if (p) p.hidden = true;
       const el = $("s-vakit"); if (el) el.hidden = true;
     });
+
+  // Imsakiye (Ramadan timetable) for pages that include #imsakiye
+  const im = $("imsakiye");
+  if (im) {
+    const y = im.dataset.yil, a = im.dataset.ay;
+    getJSON(`md_imsak_${y}_${a}`, `https://api.aladhan.com/v1/hijriCalendarByCity/${y}/${a}?city=Dubai&country=AE&method=16`, 1440)
+      .then(d => {
+        const bugun = new Date(Date.now() + 4 * 3600000).toISOString().slice(0, 10).split("-").reverse().join("-");
+        const gunler = ["Paz","Pzt","Sal","Çar","Per","Cum","Cmt"];
+        const aylar = ["Oca","Şub","Mar","Nis","May","Haz","Tem","Ağu","Eyl","Eki","Kas","Ara"];
+        const rows = d.data.map((g, i) => {
+          const [dd, mm, yy] = g.date.gregorian.date.split("-").map(Number);
+          const wd = gunler[new Date(Date.UTC(yy, mm - 1, dd)).getUTCDay()];
+          const t = k => g.timings[k].slice(0, 5);
+          return `<tr${g.date.gregorian.date === bugun ? ' class="bugun"' : ""}><td>${i + 1}</td><td>${dd} ${aylar[mm - 1]} ${wd}</td><td>${t("Fajr")}</td><td>${t("Sunrise")}</td><td>${t("Maghrib")}</td><td>${t("Isha")}</td></tr>`;
+        }).join("");
+        $("imsakiye-tablo").innerHTML = `<table><thead><tr><th>Gün</th><th>Tarih</th><th>İmsak</th><th>Güneş</th><th>İftar</th><th>Yatsı</th></tr></thead><tbody>${rows}</tbody></table>`;
+        im.querySelector(".not").textContent = "Dubai için hesaplanan vakitler (AlAdhan). Takvim hilalin görülmesine göre bir gün kayabilir; resmi takvimle birkaç dakika fark olabilir.";
+      }).catch(() => { im.querySelector(".not").textContent = "İmsakiye şu an yüklenemedi, sayfayı yenileyip tekrar dene."; });
+  }
 })();

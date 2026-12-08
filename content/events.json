@@ -1,0 +1,47 @@
+{
+  "updated": "2026-12-08",
+  "intro": "Bu hafta ve önümüzdeki günlerde Dubai'de neler var? Takvimi her gün güncelliyoruz. Bilet ve saat değişiklikleri için etkinliğin resmi sayfasını kontrol et.",
+  "events": [
+    {
+      "start": "2026-12-04",
+      "end": "2027-01-17",
+      "dateLabel": "17 Ocak'a kadar",
+      "title": "Dubai Shopping Festival",
+      "place": "Şehrin genelinde",
+      "text": "İndirimler, çekilişler, her gece iki drone gösterisi ve Nessnass Beach'te ücretsiz yemek festivali.",
+      "tag": "Festival",
+      "url": "https://www.khaleejtimes.com/dubai-shopping-festival-2026-dates-events-guide"
+    },
+    {
+      "start": "2026-12-11",
+      "end": "2026-12-13",
+      "dateLabel": "11-13 Aralık",
+      "title": "Sole DXB",
+      "place": "Dubai Design District (d3)",
+      "text": "Müzik, sanat, moda, spor ve sokak kültürünü bir araya getiren üç günlük festival.",
+      "tag": "Kültür",
+      "url": "https://www.visitdubai.com/cs/festivals-and-events/dubai-events-calendar/sole-dxb"
+    },
+    {
+      "start": "2026-12-18",
+      "end": "2026-12-18",
+      "dateLabel": "18 Aralık",
+      "title": "Dubai Racing Carnival: Festive Friday",
+      "place": "Meydan Racecourse",
+      "text": "Dubai Racing Carnival kapsamında yılbaşı temalı at yarışı gecesi.",
+      "tag": "Spor",
+      "url": "https://www.visitdubai.com/en/festivals-and-events/dubai-events-calendar/dubai-racing-carnival-festive-friday"
+    },
+    {
+      "start": "2026-12-31",
+      "end": "2026-12-31",
+      "dateLabel": "31 Aralık",
+      "title": "Yılbaşı gecesi",
+      "place": "Downtown, Dubai Marina, Palm ve sahil bölgeleri",
+      "text": "Şehrin birçok noktasında havai fişek gösterileri. Downtown'a gidecekler için yollar erken kapanıyor, metroyla gitmeyi planla.",
+      "tag": "Kutlama",
+      "url": "https://www.visitdubai.com/en/festivals-and-events"
+    }
+  ],
+  "image": "https://d8j0ntlcm91z4.cloudfront.net/user_2wC5SBsajZjVfypT6j64QkMJsx4/hf_20261208_174035_824964e1-a84b-4865-95cf-4079895fdb0e.png"
+}

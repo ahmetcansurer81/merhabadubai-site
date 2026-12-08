@@ -90,7 +90,7 @@ def layout(*, title, desc, path, body, og_img=None, jsonld=None, nav="", extra_h
 <header class="top">
   <div class="wrap">
     <a class="logo" href="/" aria-label="Merhaba Dubai ana sayfa"><img src="/logo-white.png" alt="Merhaba Dubai" width="66" height="50"></a>
-    <nav class="nav" aria-label="Ana menü"><a href="/"{cur("bugun")}>Bugün</a><a href="/rehber/"{cur("rehber")}>Rehberler</a></nav>
+    <nav class="nav" aria-label="Ana menü"><a href="/"{cur("bugun")}>Bugün</a><a href="/rehber/"{cur("rehber")}>Rehberler</a><a href="/etkinlikler/"{cur("etkinlik")}>Etkinlikler</a><a href="/mekanlar/"{cur("mekan")}>Mekânlar</a><a href="/soru/"{cur("soru")}>Soru sor</a></nav>
   </div>
 </header>
 {body}
@@ -132,6 +132,11 @@ def serit(day):
 
 
 def sidebar(day, guides):
+    ev = upcoming_events()[:3]
+    evp = ""
+    if ev:
+        evp = '<div class="panel acik"><h2>Bu hafta</h2><ul>' + "".join(
+            f'<li><span><a href="/etkinlikler/">{e(x["title"])}</a></span><span>{e(x["dateLabel"])}</span></li>' for x in ev) + '</ul><p class="not"><a href="/etkinlikler/">Tüm etkinlikler</a></p></div>'
     up = "".join(f"<li><span>{e(u['title'])}</span><span>{e(u['date'])}</span></li>" for u in day.get("upcoming", []))
     return f"""<aside>
     <div class="panel" id="p-vakit">
@@ -139,6 +144,7 @@ def sidebar(day, guides):
       <ul id="vakitler"><li><span>Yükleniyor</span><span></span></li></ul>
       <p class="not">Dubai için yaklaşık vakitler.</p>
     </div>
+    {evp}
     <div class="panel">
       <h2>Yaklaşan tarihler</h2>
       <ul>{up}</ul>
@@ -159,8 +165,8 @@ def sidebar(day, guides):
 def rehber_kart(g, sizes="(max-width:620px) 100vw, 270px"):
     return f"""<a class="rkart" href="/rehber/{g['slug']}/">
       <div class="foto">{picture(g.get('image'), g['title'], [320, 480, 720], sizes, ratio=4/3)}</div>
-      <div class="kat">Rehber</div>
-      <h3>{e(g['title'])}</h3>
+      <div class="kat">{e(g.get('category', 'Rehber'))}</div>
+      <h3>{e(g.get('short') or g['title'])}</h3>
     </a>"""
 
 
@@ -207,9 +213,13 @@ def day_page(day, all_days, guides, is_home):
   </section>
   {sidebar(day, guides)}
 </main>
+<section class="wrap rehberler" aria-labelledby="tr">
+  <div class="ust"><h2 class="bolum" id="tr">Türklere özel</h2><a href="/rehber/">Tüm rehberler</a></div>
+  <div class="izgara">{''.join(rehber_kart(g) for g in by_slugs(guides, TURK))}{mekan_kart()}</div>
+</section>
 <section class="wrap rehberler" aria-labelledby="rh">
   <div class="ust"><h2 class="bolum" id="rh">Dubai rehberi</h2><a href="/rehber/">Tüm rehberler</a></div>
-  <div class="izgara">{''.join(rehber_kart(g) for g in guides[:4])}</div>
+  <div class="izgara">{''.join(rehber_kart(g) for g in by_slugs(guides, FEATURED))}</div>
 </section>"""
     path = "/" if is_home else f"/gun/{day['date']}/"
     title = ("Merhaba Dubai · Dubai'de bugün bilmen gerekenler" if is_home
@@ -250,7 +260,7 @@ def article_page(a, day, guides):
   </section>
   <section class="wrap rehberler" aria-labelledby="rh">
     <div class="ust"><h2 class="bolum" id="rh">Dubai rehberi</h2><a href="/rehber/">Tüm rehberler</a></div>
-    <div class="izgara">{''.join(rehber_kart(g) for g in guides[:4])}</div>
+    <div class="izgara">{''.join(rehber_kart(g) for g in by_slugs(guides, FEATURED))}</div>
   </section>
 </main>"""
     ld = [{"@context": "https://schema.org", "@type": "NewsArticle", "headline": a["title"], "description": a["text"],
@@ -292,7 +302,7 @@ def guide_page(g, guides):
   <article>
     <div class="makale">
       <header>
-        <div class="kat">Rehber</div>
+        <div class="kat">{e(g.get('category', 'Rehber'))}</div>
         <h1>{e(g['title'])}</h1>
         <p class="ozet">{e(g['intro'])}</p>
         <p class="meta">Son kontrol: <time datetime="{g['updated']}">{e(g['updatedLabel'])}</time></p>
@@ -300,6 +310,7 @@ def guide_page(g, guides):
     </div>
     <figure class="kapak">{picture(g.get('image'), g['title'], [800, 1200, 1800], "(max-width:1100px) 100vw, 1044px", ratio=16/9, eager=True)}</figure>
     <div class="makale icerik">
+      {IMSAKIYE if g.get('widget') == 'imsakiye' else ''}
       {''.join(guide_section(s) for s in g['sections'])}
       <div class="ipucu"><h2>İşine yarayacak ipuçları</h2><ul>{''.join(f'<li>{e(t)}</li>' for t in g.get('tips', []))}</ul></div>
       <p class="kaynakkutu">Kaynaklar: {', '.join(f'<a href="{e(s["url"])}" target="_blank" rel="noopener">{e(s["name"])}</a>' for s in g.get('sources', []))}. Ücret ve kurallar değişebilir; işlem yapmadan önce ilgili kurumun sitesinden kontrol et.</p>
@@ -322,16 +333,24 @@ def guide_page(g, guides):
 
 
 def guides_index(guides):
-    cards = "".join(f"""<a class="rkart" href="/rehber/{g['slug']}/">
+    cats = []
+    for g in guides:
+        c = g.get("category", "Rehber")
+        if c not in cats:
+            cats.append(c)
+    blocks = []
+    for c in cats:
+        cards = "".join(f"""<a class="rkart" href="/rehber/{g['slug']}/">
       <div class="foto">{picture(g.get('image'), g['title'], [480, 720, 1000], "(max-width:620px) 100vw, 540px", ratio=4/3)}</div>
       <div class="kat">Son kontrol: {e(g['updatedLabel'])}</div>
       <h3>{e(g['title'])}</h3>
       <p>{e(g['description'])}</p>
-    </a>""" for g in guides)
+    </a>""" for g in guides if g.get("category", "Rehber") == c)
+        blocks.append(f'<section class="grup"><h2 class="bolum">{e(c)}</h2><div class="izgara">{cards}</div></section>')
     body = f"""<section class="sayfabas"><div class="wrap"><h1>Dubai rehberi</h1><p>Dubai'de yaşarken en çok sorulan işlerin Türkçe, adım adım anlatımı. Her rehberi düzenli olarak resmi kaynaklardan kontrol ediyoruz.</p></div></section>
-<main class="wrap liste" id="icerik"><div class="izgara">{cards}</div></main>"""
-    return layout(title="Dubai rehberi: Emirates ID, ehliyet, metro, plajlar · Merhaba Dubai",
-                  desc="Dubai'de yaşayan Türkler için Türkçe rehberler: Emirates ID, Türk ehliyetini çevirme, Dubai Metro ve Nol kart, ücretsiz plajlar.",
+<main class="wrap liste" id="icerik">{''.join(blocks)}</main>"""
+    return layout(title="Dubai rehberi: vize, ev, ulaşım, sağlık, konsolosluk · Merhaba Dubai",
+                  desc="Dubai'de yaşayan Türkler için Türkçe rehberler: Emirates ID, ehliyet, ev kiralama ve Ejari, Golden Visa, sağlık sigortası, Salik, konsolosluk, Ramazan.",
                   path="/rehber/", body=body, nav="rehber",
                   jsonld=[{"@context": "https://schema.org", "@type": "CollectionPage", "name": "Dubai rehberi", "url": SITE + "/rehber/", "inLanguage": "tr", "publisher": ORG}])
 
@@ -342,15 +361,144 @@ def write(rel, text):
     p.write_text(text, encoding="utf-8")
 
 
+FEATURED = ["dubaide-ev-kiralama-ve-ejari", "emirates-id-basvuru-ve-yenileme", "turk-ehliyetini-dubai-ehliyetine-cevirme", "salik-ve-otopark-ucretleri"]
+TURK = ["dubai-baskonsoloslugu-islemleri", "ramazan-2027-dubai-imsakiye", "dubai-istanbul-ucus-ve-seyahat-rehberi"]
+EVENTS = {"events": []}
+PLACES = {"categories": []}
+TODAY = "2026-01-01"
+MEKAN_IMG = ""
+ETKINLIK_IMG = ""
+
+IMSAKIYE = """<div class="imsakiye" id="imsakiye" data-yil="1448" data-ay="9">
+  <h2>Dubai imsakiyesi</h2>
+  <p class="not">Yükleniyor. Vakitler AlAdhan hesaplamasıdır; resmi takvimle birkaç dakika fark olabilir.</p>
+  <div class="tablo" id="imsakiye-tablo"></div>
+</div>"""
+
+
+def by_slugs(guides, slugs):
+    m = {g["slug"]: g for g in guides}
+    return [m[s] for s in slugs if s in m]
+
+
+def upcoming_events():
+    return [x for x in EVENTS.get("events", []) if x.get("end", x.get("start", "")) >= TODAY]
+
+
+def gmaps(q):
+    from urllib.parse import quote
+    return "https://www.google.com/maps/search/?api=1&query=" + quote(q)
+
+
+def mekan_kart():
+    return f"""<a class="rkart" href="/mekanlar/">
+      <div class="foto">{picture(MEKAN_IMG, "Türk mekânları", [320, 480, 720], "(max-width:620px) 100vw, 270px", ratio=4/3)}</div>
+      <div class="kat">Türklere özel</div>
+      <h3>Dubai'de Türk mekânları</h3>
+    </a>"""
+
+
+def events_page():
+    evs = upcoming_events()
+    rows = "".join(f"""<article class="etk">
+      <div class="etk-tarih">{e(x['dateLabel'])}</div>
+      <div>
+        <div class="kat">{e(x.get('tag'))}</div>
+        <h3>{e(x['title'])}</h3>
+        <p class="yer">{e(x.get('place'))}</p>
+        <p>{e(x.get('text'))}</p>
+        <p class="kaynak"><a href="{e(x.get('url'))}" target="_blank" rel="noopener">Ayrıntılar</a></p>
+      </div>
+    </article>""" for x in evs) or '<p class="selam">Şu an listede yaklaşan etkinlik yok. Yarın tekrar bak.</p>'
+    body = f"""<section class="sayfabas"><div class="wrap"><h1>Dubai'de bu hafta</h1><p>{e(EVENTS.get('intro'))}</p></div></section>
+<main class="wrap tekkolon" id="icerik">{rows}
+  <p class="arsiv">Son güncelleme: {e(tarih_label(EVENTS.get('updated', TODAY)))}. Etkinliğini eklemek ister misin? <a href="/soru/">Bize yaz</a>.</p>
+</main>"""
+    ld = [{"@context": "https://schema.org", "@type": "Event", "name": x["title"], "startDate": x["start"], "endDate": x.get("end", x["start"]),
+           "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "eventStatus": "https://schema.org/EventScheduled",
+           "location": {"@type": "Place", "name": x.get("place", "Dubai"), "address": {"@type": "PostalAddress", "addressLocality": "Dubai", "addressCountry": "AE"}},
+           "description": x.get("text", ""), "url": x.get("url")} for x in evs]
+    return layout(title="Dubai'de bu hafta: etkinlik takvimi · Merhaba Dubai",
+                  desc="Dubai'de bu hafta ne yapılır? Festivaller, konserler, spor ve aile etkinlikleri Türkçe, her gün güncel.",
+                  path="/etkinlikler/", body=body, nav="etkinlik", og_img=ETKINLIK_IMG, jsonld=ld)
+
+
+def places_page():
+    blocks = []
+    for c in PLACES.get("categories", []):
+        items = "".join(f"""<li class="mekan">
+          <div><h3>{e(x['name'])}</h3><p class="yer">{e(x.get('area'))}</p><p>{e(x.get('text'))}</p></div>
+          <a class="harita" href="{gmaps(x.get('q') or x['name'] + ' Dubai')}" target="_blank" rel="noopener">Haritada aç</a>
+        </li>""" for x in c.get("places", []))
+        blocks.append(f'<section class="grup"><h2 class="bolum">{e(c["name"])}</h2><ul class="mekanlar">{items}</ul></section>')
+    body = f"""<section class="sayfabas"><div class="wrap"><h1>Dubai'de Türk mekânları</h1><p>{e(PLACES.get('intro'))}</p></div></section>
+<main class="wrap tekkolon" id="icerik">{''.join(blocks)}
+  <div class="ipucu"><h2>Listede olmayan bir yer mi biliyorsun?</h2><p>Türk restoranı, kasap, market, fırın, berber, oto yıkama, çilingir ya da usta... <a href="/soru/">Bize yaz</a>, kontrol edip ekleyelim.</p></div>
+</main>"""
+    return layout(title="Dubai'de Türk restoranları ve mekânları · Merhaba Dubai",
+                  desc="Dubai'de Türk restoranları, kahvaltı yerleri ve Türk işletmeleri: bölgeleri ve harita linkleriyle Türkçe liste.",
+                  path="/mekanlar/", body=body, nav="mekan", og_img=MEKAN_IMG,
+                  jsonld=[{"@context": "https://schema.org", "@type": "ItemList", "name": "Dubai'de Türk mekânları",
+                           "itemListElement": [{"@type": "ListItem", "position": i + 1, "name": x["name"]}
+                                               for i, x in enumerate(p for c in PLACES.get("categories", []) for p in c.get("places", []))]}])
+
+
+def soru_page():
+    body = """<section class="sayfabas"><div class="wrap"><h1>Soru sor</h1><p>Dubai'deki işlerinle ilgili bir sorun mu var, bir rehber mi istiyorsun, bildiğin bir Türk mekânını mı eklemek istiyorsun? Yaz, en çok sorulanları rehbere dönüştürüyoruz.</p></div></section>
+<main class="wrap tekkolon" id="icerik">
+  <form class="form" id="soru-form" action="/api/soru" method="post" novalidate>
+    <label>Konu
+      <select name="konu">
+        <option>Soru</option><option>Rehber önerisi</option><option>Mekân / usta önerisi</option><option>Hata bildirimi</option><option>Diğer</option>
+      </select>
+    </label>
+    <label>Mesajın
+      <textarea name="mesaj" rows="6" required minlength="10" maxlength="2000" placeholder="Örneğin: Dubai'de Türk ehliyetimi çevirmek için konsolosluk belgesini nasıl alırım?"></textarea>
+    </label>
+    <div class="ikili">
+      <label>Adın <span>(isteğe bağlı)</span><input name="ad" maxlength="80" autocomplete="name"></label>
+      <label>E-posta ya da Instagram <span>(cevap istiyorsan)</span><input name="iletisim" maxlength="120" autocomplete="email"></label>
+    </div>
+    <label class="gizli" aria-hidden="true">Web sitesi<input name="web" tabindex="-1" autocomplete="off"></label>
+    <button class="btn koyu" type="submit">Gönder</button>
+    <p class="durum" id="soru-durum" role="status" aria-live="polite"></p>
+    <p class="not">Kişisel bilgilerini sadece sana cevap vermek için kullanırız, kimseyle paylaşmayız. Kimlik ya da kart numarası gibi hassas bilgileri yazma. Acil durumlar için 999'u ara.</p>
+  </form>
+</main>
+<script>
+document.getElementById("soru-form").addEventListener("submit", async ev => {
+  ev.preventDefault();
+  const f = ev.target, d = document.getElementById("soru-durum"), b = f.querySelector("button");
+  const data = Object.fromEntries(new FormData(f));
+  if ((data.mesaj || "").trim().length < 10) { d.textContent = "Mesajın en az 10 karakter olmalı."; return; }
+  b.disabled = true; d.textContent = "Gönderiliyor...";
+  try {
+    const r = await fetch("/api/soru", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify(data) });
+    const j = await r.json();
+    if (j.ok) { f.reset(); d.textContent = "Mesajın bize ulaştı, teşekkürler!"; }
+    else d.textContent = j.error || "Gönderilemedi, tekrar dene.";
+  } catch (e) { d.textContent = "Bağlantı hatası. İnternetini kontrol edip tekrar dene."; }
+  b.disabled = false;
+});
+</script>"""
+    return layout(title="Soru sor · Merhaba Dubai", desc="Dubai'de yaşamla ilgili sorunu Merhaba Dubai'ye sor, rehber ya da mekân önerisi gönder.",
+                  path="/soru/", body=body, nav="soru")
+
+
 VERSION = "1"
 
 
 def main():
-    global VERSION
+    global VERSION, EVENTS, PLACES, TODAY, MEKAN_IMG, ETKINLIK_IMG
     days = [json.loads(p.read_text(encoding="utf-8")) for p in sorted((ROOT / "content/days").glob("*.json"), reverse=True)]
     guides = json.loads((ROOT / "content/guides.json").read_text(encoding="utf-8"))
-    VERSION = days[0]["date"].replace("-", "")
-    for d in ("gun", "haber", "rehber"):
+    VERSION = days[0]["date"].replace("-", "") + "b"
+    TODAY = days[0]["date"]
+    EVENTS = json.loads((ROOT / "content/events.json").read_text(encoding="utf-8"))
+    PLACES = json.loads((ROOT / "content/places.json").read_text(encoding="utf-8"))
+    MEKAN_IMG = PLACES.get("image", "")
+    ETKINLIK_IMG = EVENTS.get("image", "")
+    for d in ("gun", "haber", "rehber", "etkinlikler", "mekanlar", "soru"):
         shutil.rmtree(ROOT / d, ignore_errors=True)
 
     seen = set()
@@ -369,6 +517,13 @@ def main():
     for g in guides:
         write(f"rehber/{g['slug']}/index.html", guide_page(g, guides))
         urls.append((f"{SITE}/rehber/{g['slug']}/", g["updated"], "monthly", "0.9"))
+
+    write("etkinlikler/index.html", events_page())
+    write("mekanlar/index.html", places_page())
+    write("soru/index.html", soru_page())
+    urls += [(SITE + "/etkinlikler/", EVENTS.get("updated", TODAY), "daily", "0.8"),
+             (SITE + "/mekanlar/", PLACES.get("updated", TODAY), "weekly", "0.7"),
+             (SITE + "/soru/", TODAY, "yearly", "0.3")]
 
     sm = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
     sm += [f"<url><loc>{u}</loc><lastmod>{m}</lastmod><changefreq>{c}</changefreq><priority>{p}</priority></url>" for u, m, c, p in urls]

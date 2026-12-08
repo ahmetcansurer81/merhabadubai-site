@@ -1,0 +1,60 @@
+{
+  "updated": "2026-12-08",
+  "intro": "Dubai'de Türk mutfağı ve Türk işletmeleri. Liste yeni başlıyor: bildiğin bir restoran, kasap, market, fırın, berber ya da usta varsa bize yaz, kontrol edip ekleyelim. Bu listede yer almak ücretsizdir.",
+  "categories": [
+    {
+      "name": "Restoranlar",
+      "places": [
+        {
+          "name": "Nusr-Et Steakhouse",
+          "area": "Four Seasons Resort, Jumeirah 2",
+          "text": "Nusret Gökçe'nin ünlü et restoranı. Lüks segment, rezervasyon önerilir.",
+          "q": "Nusr-Et Steakhouse Dubai Four Seasons"
+        },
+        {
+          "name": "Sirali",
+          "area": "Business Bay",
+          "text": "Modern Türk mutfağı ve kahvaltı; ödüllü menüsüyle biliniyor.",
+          "q": "Sirali Dubai Business Bay"
+        },
+        {
+          "name": "Pera Palace Dubai",
+          "area": "The Village Mall, Jumeirah 1",
+          "text": "Osmanlı ve Türk mutfağı, Jumeirah'da.",
+          "q": "Pera Palace Dubai The Village Mall"
+        },
+        {
+          "name": "Bebek Restaurant & Lounge",
+          "area": "Jumeirah Beach Road, Jumeirah 3",
+          "text": "İstanbul'un Bebek semtinden ilham alan modern Türk restoranı; kahvaltıdan ızgaraya.",
+          "q": "Bebek Restaurant Lounge Dubai Jumeirah"
+        },
+        {
+          "name": "BESH Turkish Kitchen",
+          "area": "Al Barsha 1",
+          "text": "Taş fırında pide ve lahmacun, güveç; geniş terası var.",
+          "q": "BESH Turkish Kitchen Al Barsha Dubai"
+        },
+        {
+          "name": "Doors Freestyle Grill",
+          "area": "Al Seef, Dubai Creek",
+          "text": "Şef Kemal Çeylan'ın Creek kenarındaki et ve ızgara restoranı.",
+          "q": "Doors Freestyle Grill Al Seef Dubai"
+        },
+        {
+          "name": "Bosporus",
+          "area": "Downtown Dubai",
+          "text": "Downtown'da uygun fiyatlı, gündelik Türk restoranı.",
+          "q": "Bosporus Turkish restaurant Downtown Dubai"
+        },
+        {
+          "name": "Mado",
+          "area": "BAE'de birden fazla şube",
+          "text": "Dondurma, kahvaltı ve tatlıyla bilinen Türk zinciri.",
+          "q": "Mado Dubai"
+        }
+      ]
+    }
+  ],
+  "image": "https://d8j0ntlcm91z4.cloudfront.net/user_2wC5SBsajZjVfypT6j64QkMJsx4/hf_20261208_174043_ba490cbc-03d9-462b-af2b-c5f6a7e8656d.png"
+}
