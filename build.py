@@ -183,8 +183,8 @@ def day_page(day, all_days, guides, is_home):
     rows = []
     for n, i in enumerate(items):
         one = n == 0
-        pic = picture(i.get("image"), i["title"], [480, 800, 1200] if one else [240, 360, 480],
-                      "(max-width:960px) 100vw, 740px" if one else "(max-width:620px) 112px, 232px",
+        pic = picture(i.get("image"), i["title"], [480, 800, 1200] if one else [240, 480, 800],
+                      "(max-width:620px) 84vw, (max-width:960px) 100vw, 740px" if one else "(max-width:620px) 84vw, 232px",
                       ratio=16/9 if one else 3/2)
         rows.append(f"""<article class="haber{' one' if one else ''}">
       <a class="foto" href="/bilgi/{i['slug']}/" tabindex="-1" aria-hidden="true">{pic}</a>
@@ -215,7 +215,8 @@ def day_page(day, all_days, guides, is_home):
   <section>
     <p class="selam">{e(day.get('greeting'))}</p>
     <h2 class="bolum">Bugün Dubai'de</h2>
-    {''.join(rows)}
+    <div class="akis" id="akis">{''.join(rows)}</div>
+    <div class="akis-nokta" id="akis-nokta" aria-hidden="true"></div>
     {arsiv}
   </section>
   {sidebar(day, guides)}

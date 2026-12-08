@@ -85,3 +85,9 @@
       }).catch(() => { im.querySelector(".not").textContent = "İmsakiye şu an yüklenemedi, sayfayı yenileyip tekrar dene."; });
   }
 })();
+
+/* Mobil bilgi kartları: nokta göstergesi */
+(function(){var a=document.getElementById('akis'),n=document.getElementById('akis-nokta');if(!a||!n)return;var k=a.children;if(k.length<2)return;
+for(var i=0;i<k.length;i++)n.appendChild(document.createElement('i'));
+function g(){var w=k[0].offsetWidth+14,x=Math.round(a.scrollLeft/w);if(a.scrollLeft+a.clientWidth>=a.scrollWidth-4)x=k.length-1;for(var j=0;j<n.children.length;j++)n.children[j].className=j===x?'on':'';}
+a.addEventListener('scroll',function(){requestAnimationFrame(g)},{passive:true});g();})();

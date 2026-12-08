@@ -305,3 +305,21 @@ footer .kucuk a{color:#8D7FA6}
   .satir b{text-align:left}
 }
 @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto}}
+
+/* Mobil: günün bilgileri yana kaydırılan kartlar */
+.akis-nokta{display:none}
+@media (max-width:620px){
+  .akis{display:flex;overflow-x:auto;gap:14px;margin:18px -20px 0;padding:4px 20px 8px;scroll-snap-type:x mandatory;scroll-padding:0 20px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+  .akis::-webkit-scrollbar{display:none}
+  .akis .haber,.akis .haber.one{flex:0 0 84%;display:flex;flex-direction:column;gap:0;padding:0;border:1px solid var(--cizgi);border-radius:14px;overflow:hidden;background:#fff;scroll-snap-align:start}
+  .akis .haber .foto,.akis .haber.one .foto{order:0;aspect-ratio:16/9;border-radius:0}
+  .akis .haber>div{padding:14px 16px 16px;display:flex;flex-direction:column;flex:1}
+  .akis .haber .kat{font-size:15px}
+  .akis .haber h3,.akis .haber.one h3{font-size:23px;margin:4px 0 8px}
+  .akis .haber p,.akis .haber.one p{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;font-size:16px;margin:0 0 10px}
+  .akis .haber .kaynak{margin-top:auto;font-size:13px}
+  .akis-nokta{display:flex;justify-content:center;gap:7px;padding:12px 0 4px}
+  .akis-nokta i{width:7px;height:7px;border-radius:50%;background:var(--cizgi);transition:background .2s,width .2s}
+  .akis-nokta i.on{width:20px;border-radius:4px;background:var(--mor)}
+}
+.ana>section{min-width:0}
