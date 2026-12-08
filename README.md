@@ -20,6 +20,14 @@ Day file:
 - `image`: a 16:9 Higgsfield image URL; only the `/user_2wC5SBsajZjVfypT6j64QkMJsx4/` path is allowed by the transformation settings.
 - `body`: 2-4 short paragraphs in your own words. No copied article text.
 
+### Sosyal medya planı (Instagram + Facebook, Ahmetcan'ın kararı, 8 Aralık 2026)
+- Story, her sabah: Günaydın Dubai (sandbox `md/gd4_story.html`, veriler `data2.py` ile canlı).
+  Günaydın POST olarak paylaşılmaz, yalnızca story.
+- Story, gün içinde: günün her haberi/yeni bilgisi ayrı bir story (`md/v4_story_haber.html`,
+  sağ üstte "HABER n / toplam"). Story'ye siteye giden link etiketi eklenir.
+- Post, günde 2: günün en önemli iki haberi, biri sabah biri akşam (`md/v2_post_haber.html`, 1080×1350).
+- Tasarım kuralları: gerçek fotoğraf (aşağıdaki kural), mor ton hafif (tint .10), parlayan nokta yok.
+
 ### Haber görselleri: gerçek fotoğraf kuralı (Ahmetcan'ın kararı, 8 Aralık 2026)
 Gerçek bir olayı (DSF, festival, açılış, resmi duyuru) anlatan haberlerde AI görsel kullanma.
 Resmi basın fotoğrafı kullan:
