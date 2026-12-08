@@ -24,13 +24,31 @@
 
   const hava = {0:"açık",1:"az bulutlu",2:"parçalı bulutlu",3:"bulutlu",45:"sisli",48:"sisli",51:"çisenti",53:"çisenti",55:"çisenti",61:"hafif yağmur",63:"yağmurlu",65:"sağanak",80:"sağanak",81:"sağanak",82:"kuvvetli sağanak",95:"gök gürültülü",96:"gök gürültülü",99:"gök gürültülü"};
 
-  getJSON("md_hava", "https://api.open-meteo.com/v1/forecast?latitude=25.2048&longitude=55.2708&current=temperature_2m,weather_code&daily=temperature_2m_max,temperature_2m_min&timezone=Asia%2FDubai&forecast_days=1", 30)
+  getJSON("md_hava2", "https://api.open-meteo.com/v1/forecast?latitude=25.2048&longitude=55.2708&current=temperature_2m,weather_code&daily=temperature_2m_max,temperature_2m_min,precipitation_probability_max,wind_gusts_10m_max&hourly=visibility&timezone=Asia%2FDubai&forecast_days=1", 30)
     .then(d => {
-      const el = $("s-hava"); if (!el) return;
+      const el = $("s-hava");
       const t = Math.round(d.current.temperature_2m);
       const hi = Math.round(d.daily.temperature_2m_max[0]), lo = Math.round(d.daily.temperature_2m_min[0]);
-      el.innerHTML = `<b>${t}°</b><span class="t">${hava[d.current.weather_code] || ""} · ${lo}°/${hi}°</span>`;
+      if (el) el.innerHTML = `<b>${t}°</b><span class="t">${hava[d.current.weather_code] || ""} · ${lo}°/${hi}°</span>`;
+      // Automatic weather alert (only if no manual alert is shown)
+      const u = $("uyari");
+      if (!u || !u.hidden) return;
+      const yagis = d.daily.precipitation_probability_max[0] || 0, ruzgar = d.daily.wind_gusts_10m_max[0] || 0;
+      const sabahGorus = (d.hourly.visibility || []).slice(0, 10).filter(x => x != null);
+      const sis = sabahGorus.length && Math.min(...sabahGorus) < 1000;
+      const msj = [];
+      if (yagis >= 60) msj.push("Bugün yağmur bekleniyor. Yollar kayganlaşabilir, vadilerden ve su birikintilerinden uzak dur.");
+      if (ruzgar >= 50) msj.push("Kuvvetli rüzgar ve toz bekleniyor. Görüş mesafesine dikkat et, denize girme.");
+      if (sis) msj.push("Sabah saatlerinde sis bekleniyor. Takip mesafesini artır, farlarını yak.");
+      if (hi >= 45) msj.push("Aşırı sıcak bekleniyor. Öğle saatlerinde dışarıda kalma, bol su iç.");
+      if (msj.length) { $("uyari-metin").textContent = msj.join(" "); u.hidden = false; }
     }).catch(() => { const el = $("s-hava"); if (el) el.hidden = true; });
+
+  Promise.all([getJSON("md_altin", "https://api.gold-api.com/price/XAU", 30)])
+    .then(([g]) => {
+      const el = $("s-altin"); if (!el || !g.price) return;
+      el.innerHTML = `<span class="t">Altın 22K</span><b>${fmt(g.price / 31.1034768 * 3.6725 * 22 / 24)} AED</b>`;
+    }).catch(() => { const el = $("s-altin"); if (el) el.hidden = true; });
 
   getJSON("md_kur", "https://open.er-api.com/v6/latest/AED", 180)
     .then(d => {

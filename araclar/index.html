@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dubai hesaplayıcıları: taşınma maliyeti, Salik, otopark, bütçe · Merhaba Dubai</title>
+<meta name="description" content="Dubai&#x27;de eve taşınırken ne kadar nakit gerekir? Aylık Salik ve park gideri ne kadar? Ev bütçeni AED ve TL olarak hesapla.">
+<link rel="canonical" href="https://merhabadubai.com/araclar/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Merhaba Dubai">
+<meta property="og:locale" content="tr_TR">
+<meta property="og:title" content="Dubai hesaplayıcıları: taşınma maliyeti, Salik, otopark, bütçe · Merhaba Dubai">
+<meta property="og:description" content="Dubai&#x27;de eve taşınırken ne kadar nakit gerekir? Aylık Salik ve park gideri ne kadar? Ev bütçeni AED ve TL olarak hesapla.">
+<meta property="og:url" content="https://merhabadubai.com/araclar/">
+<meta property="og:image" content="https://merhabadubai.com/cdn-cgi/image/width=1200,quality=78,format=auto,height=630,fit=cover/https://d8j0ntlcm91z4.cloudfront.net/user_2wC5SBsajZjVfypT6j64QkMJsx4/hf_20261208_175111_480c37b3-8bc1-4aa2-a421-7b113f44f45a.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#3B1460">
+<link rel="icon" href="/favicon.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preload" href="/barlow-condensed-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/barlow-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/style.css?v=20261208d">
+
+</head>
+<body>
+<a class="skip" href="#icerik">İçeriğe geç</a>
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="/" aria-label="Merhaba Dubai ana sayfa"><img src="/logo-white.png" alt="Merhaba Dubai" width="66" height="50"></a>
+    <nav class="nav" aria-label="Ana menü"><a href="/">Bugün</a><a href="/rehber/">Rehberler</a><a href="/etkinlikler/">Etkinlikler</a><a href="/mekanlar/">Mekânlar</a><a href="/piyasa/">Altın ve döviz</a><a href="/araclar/" aria-current="page">Hesapla</a><a href="/soru/">Soru sor</a></nav>
+  </div>
+</header>
+<section class="sayfabas"><div class="wrap"><h1>Hesapla</h1><p>Dubai'de taşınma masrafını, aylık yol ve park giderini ve ev bütçeni birkaç rakamla hesapla. Hesaplamalar tahminidir; resmi ücretler değişebilir.</p></div></section>
+<main class="wrap tekkolon" id="icerik">
+  <section class="grup hesap" id="tasinma">
+    <h2 class="bolum">Taşınma maliyeti</h2>
+    <div class="ikili">
+      <label>Yıllık kira (AED)<input type="number" id="t-kira" min="0" step="1000" placeholder="Örn. 80000"></label>
+      <label>Çek sayısı<select id="t-cek"><option>1</option><option>2</option><option selected>4</option><option>6</option><option>12</option></select></label>
+      <label>Ev tipi<select id="t-tip"><option value="d">Daire</option><option value="v">Villa</option></select></label>
+      <label>Eşya<select id="t-esya"><option value="0.05">Eşyasız</option><option value="0.10">Eşyalı</option></select></label>
+    </div>
+    <label class="kutu"><input type="checkbox" id="t-emlak" checked> Emlakçı ile kiralıyorum (yüzde 5 komisyon + KDV)</label>
+    <div class="sonuc" id="t-sonuc"></div>
+  </section>
+
+  <section class="grup hesap" id="yol">
+    <h2 class="bolum">Aylık Salik ve otopark</h2>
+    <div class="ikili">
+      <label>Yoğun saatte Salik geçişi (günde)<input type="number" id="y-pik" min="0" value="2"></label>
+      <label>Normal saatte Salik geçişi (günde)<input type="number" id="y-normal" min="0" value="0"></label>
+      <label>Ayda kaç gün araç kullanıyorsun? (Pzt-Cmt)<input type="number" id="y-gun" min="0" max="27" value="22"></label>
+      <label>Pazar günleri ayda toplam geçiş<input type="number" id="y-pazar" min="0" value="0"></label>
+      <label>Günde ücretli park, yoğun saat (saat)<input type="number" id="y-ppik" min="0" step="0.5" value="0"></label>
+      <label>Günde ücretli park, normal saat (saat)<input type="number" id="y-pnormal" min="0" step="0.5" value="0"></label>
+      <label>Bölge<select id="y-bolge"><option value="6.30">Premium (yoğun saat 6,30 AED)</option><option value="4.20" selected>Standart (yoğun saat 4,20 AED)</option></select></label>
+      <label>Normal saat park ücreti (AED/saat)<input type="number" id="y-ntarife" min="0" step="0.05" value="2.10"></label>
+    </div>
+    <div class="sonuc" id="y-sonuc"></div>
+    <p class="not">Ücretler yüzde 5 KDV dahil. Salik: yoğun saat 6,30, normal saat 4,20, Pazar 4,20 AED. Normal saat park ücreti bölgeye göre değişir, tabelaya bakıp düzelt.</p>
+  </section>
+
+  <section class="grup hesap" id="butce">
+    <h2 class="bolum">Aylık ev bütçesi</h2>
+    <div class="ikili">
+      <label>Kira (yıllık, AED)<input type="number" class="b" data-yil="1" min="0" placeholder="0"></label>
+      <label>DEWA ve faturalar (aylık)<input type="number" class="b" min="0" placeholder="0"></label>
+      <label>İnternet ve telefon (aylık)<input type="number" class="b" min="0" placeholder="0"></label>
+      <label>Market ve mutfak (aylık)<input type="number" class="b" min="0" placeholder="0"></label>
+      <label>Ulaşım ve yakıt (aylık)<input type="number" class="b" min="0" placeholder="0"></label>
+      <label>Okul (yıllık)<input type="number" class="b" data-yil="1" min="0" placeholder="0"></label>
+      <label>Sağlık sigortası (yıllık)<input type="number" class="b" data-yil="1" min="0" placeholder="0"></label>
+      <label>Diğer (aylık)<input type="number" class="b" min="0" placeholder="0"></label>
+    </div>
+    <label class="kutu"><input type="checkbox" id="b-konut" checked> Belediye konut ücretini ekle (yıllık kiranın yüzde 5'i, DEWA faturasında)</label>
+    <div class="sonuc" id="b-sonuc"></div>
+  </section>
+</main>
+<script>
+(() => {
+  const $ = id => document.getElementById(id), v = id => parseFloat($(id).value) || 0;
+  const f = n => n.toLocaleString("tr-TR", { maximumFractionDigits: 0 }) + " AED";
+  let TRY = 0;
+  fetch("https://open.er-api.com/v6/latest/AED").then(r => r.json()).then(d => { TRY = d.rates.TRY; butce(); tasinma(); }).catch(() => {});
+  const tl = n => TRY ? ` <span>(${(n * TRY).toLocaleString("tr-TR", { maximumFractionDigits: 0 })} TL)</span>` : "";
+  const satir = (a, b, vurgu) => `<div class="satir${vurgu ? " toplam" : ""}"><span>${a}</span><b>${b}</b></div>`;
+
+  function tasinma() {
+    const kira = v("t-kira"); if (!kira) { $("t-sonuc").innerHTML = '<p class="not">Yıllık kirayı yaz, ilk ödemede ne kadar nakit gerektiğini görelim.</p>'; return; }
+    const cek = v("t-cek"), dep = kira * parseFloat($("t-esya").value), kom = $("t-emlak").checked ? kira * 0.05 : 0;
+    const kdv = kom * 0.05, ejari = 177.75, dewa = $("t-tip").value === "v" ? 4000 : 2000, bag = 110, ilk = kira / cek;
+    const top = ilk + dep + kom + kdv + ejari + dewa + bag;
+    $("t-sonuc").innerHTML = satir("İlk kira çeki", f(ilk)) + satir("Kira depozitosu (iade edilir)", f(dep)) +
+      (kom ? satir("Emlakçı komisyonu + KDV", f(kom + kdv)) : "") + satir("Ejari (online, yaklaşık)", f(ejari)) +
+      satir("DEWA depozitosu (iade edilir)", f(dewa)) + satir("DEWA bağlantı ücreti (yaklaşık)", f(bag)) +
+      satir("Taşınırken gereken toplam", f(top) + tl(top), true) +
+      satir("Ayrıca her ay DEWA faturasına eklenen konut ücreti", f(kira * 0.05 / 12));
+  }
+  function yol() {
+    const g = v("y-gun");
+    const salik = (v("y-pik") * 6.3 + v("y-normal") * 4.2) * g + v("y-pazar") * 4.2;
+    const park = (v("y-ppik") * parseFloat($("y-bolge").value) + v("y-pnormal") * v("y-ntarife")) * g;
+    $("y-sonuc").innerHTML = satir("Salik (aylık)", f(salik)) + satir("Otopark (aylık)", f(park)) + satir("Toplam (aylık)", f(salik + park) + tl(salik + park), true) + satir("Yıllık", f((salik + park) * 12));
+  }
+  function butce() {
+    let ay = 0, kiraY = 0;
+    document.querySelectorAll(".b").forEach((i, n) => { const x = parseFloat(i.value) || 0; if (n === 0) kiraY = x; ay += i.dataset.yil ? x / 12 : x; });
+    if ($("b-konut").checked) ay += kiraY * 0.05 / 12;
+    $("b-sonuc").innerHTML = satir("Aylık toplam", f(ay) + tl(ay), true) + satir("Yıllık toplam", f(ay * 12) + tl(ay * 12));
+  }
+  ["t-kira","t-cek","t-tip","t-esya","t-emlak"].forEach(i => $(i).addEventListener("input", tasinma));
+  document.querySelectorAll("#yol input, #yol select").forEach(i => i.addEventListener("input", yol));
+  document.querySelectorAll("#butce input").forEach(i => i.addEventListener("input", butce));
+  tasinma(); yol(); butce();
+})();
+</script>
+<section class="takip">
+  <div class="wrap">
+    <div>
+      <strong>Her sabah Instagram'da</strong>
+      <p>Günün bilgisini story ve post olarak paylaşıyoruz.</p>
+    </div>
+    <a class="btn" href="https://instagram.com/merhabadubai" target="_blank" rel="noopener">Instagram'da takip et</a>
+  </div>
+</section>
+<footer>
+  <div class="wrap">
+    <img src="/logo-white.png" alt="Merhaba Dubai" width="58" height="44">
+    <p class="not">Bilgiler resmi kurumlardan ve haber kaynaklarından derlenir, her içerikte kaynağı yazılıdır. Önemli bir karar vermeden önce ilgili kurumun güncel duyurusunu kontrol et.</p>
+    <a href="mailto:info@merhabadubai.com">info@merhabadubai.com</a>
+    <p class="kucuk">Hava durumu: Open-Meteo · Döviz kuru: <a href="https://www.exchangerate-api.com" rel="noopener">Rates by Exchange Rate API</a> · Namaz vakitleri: AlAdhan, yaklaşık değerlerdir.</p>
+  </div>
+</footer>
+<script src="/panel.js?v=20261208d" defer></script>
+</body>
+</html>

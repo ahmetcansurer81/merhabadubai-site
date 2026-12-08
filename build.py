@@ -90,7 +90,7 @@ def layout(*, title, desc, path, body, og_img=None, jsonld=None, nav="", extra_h
 <header class="top">
   <div class="wrap">
     <a class="logo" href="/" aria-label="Merhaba Dubai ana sayfa"><img src="/logo-white.png" alt="Merhaba Dubai" width="66" height="50"></a>
-    <nav class="nav" aria-label="Ana menü"><a href="/"{cur("bugun")}>Bugün</a><a href="/rehber/"{cur("rehber")}>Rehberler</a><a href="/etkinlikler/"{cur("etkinlik")}>Etkinlikler</a><a href="/mekanlar/"{cur("mekan")}>Mekânlar</a><a href="/soru/"{cur("soru")}>Soru sor</a></nav>
+    <nav class="nav" aria-label="Ana menü"><a href="/"{cur("bugun")}>Bugün</a><a href="/rehber/"{cur("rehber")}>Rehberler</a><a href="/etkinlikler/"{cur("etkinlik")}>Etkinlikler</a><a href="/mekanlar/"{cur("mekan")}>Mekânlar</a><a href="/piyasa/"{cur("piyasa")}>Altın ve döviz</a><a href="/araclar/"{cur("araclar")}>Hesapla</a><a href="/soru/"{cur("soru")}>Soru sor</a></nav>
   </div>
 </header>
 {body}
@@ -127,8 +127,10 @@ def serit(day):
     <div class="h" id="s-hava"><span class="t">Hava</span><b>–</b></div>
     <div class="h" id="s-vakit"><span class="t">Ezan</span><b>–</b></div>
     <div class="h" id="s-kur"><span class="t">1 AED</span><b>–</b></div>
+    <a class="h" id="s-altin" href="/piyasa/"><span class="t">Altın 22K</span><b>–</b></a>
   </div>
-</div>"""
+</div>
+<div class="uyari" id="uyari"{"" if day.get("alert") else " hidden"}><div class="wrap"><b>{e((day.get("alert") or {}).get("title", "Hava uyarısı"))}</b> <span id="uyari-metin">{e((day.get("alert") or {}).get("text", ""))}</span></div></div>"""
 
 
 def sidebar(day, guides):
@@ -286,6 +288,8 @@ def guide_section(s):
         t = s["table"]
         out.append("<table><thead><tr>" + "".join(f"<th>{e(h)}</th>" for h in t["head"]) + "</tr></thead><tbody>" +
                    "".join("<tr>" + "".join(f"<td>{e(c)}</td>" for c in r) + "</tr>" for r in t["rows"]) + "</tbody></table>")
+    if s.get("links"):
+        out.append('<p class="baglantilar">' + " ".join(f'<a href="{e(u)}">{e(t)}</a>' for t, u in s["links"]) + "</p>")
     if s.get("list"):
         out.append("<dl>" + "".join(f"<dt>{e(a)}</dt><dd>{e(b)}</dd>" for a, b in s["list"]) + "</dl>")
     # put paragraphs after tables if both exist (paragraph is a note)
@@ -362,7 +366,8 @@ def write(rel, text):
 
 
 FEATURED = ["dubaide-ev-kiralama-ve-ejari", "emirates-id-basvuru-ve-yenileme", "turk-ehliyetini-dubai-ehliyetine-cevirme", "salik-ve-otopark-ucretleri"]
-TURK = ["dubai-baskonsoloslugu-islemleri", "ramazan-2027-dubai-imsakiye", "dubai-istanbul-ucus-ve-seyahat-rehberi"]
+TURK = ["dubaiye-yeni-geldim-ilk-30-gun", "dubai-baskonsoloslugu-islemleri", "ramazan-2027-dubai-imsakiye"]
+FUEL = {}
 EVENTS = {"events": []}
 PLACES = {"categories": []}
 TODAY = "2026-01-01"
@@ -485,20 +490,168 @@ document.getElementById("soru-form").addEventListener("submit", async ev => {
                   path="/soru/", body=body, nav="soru")
 
 
+
+def piyasa_page():
+    rows = "".join(f"<tr><td>{e(n)}</td><td>{str(a).replace('.', ',')} AED</td><td>{str(b).replace('.', ',')} AED</td></tr>" for n, a, b in FUEL.get("prices", []))
+    src = FUEL.get("source", {})
+    body = f"""<section class="sayfabas"><div class="wrap"><h1>Altın, döviz ve akaryakıt</h1><p>Dubai'de altın gram fiyatı, dirhemin güncel kurları ve bu ayın benzin fiyatları tek sayfada.</p></div></section>
+<main class="wrap tekkolon" id="icerik">
+  <section class="grup">
+    <h2 class="bolum">Altın (gram)</h2>
+    <table class="piyasa" id="altin-tablo">
+      <thead><tr><th>Ayar</th><th>AED</th><th>TL</th></tr></thead>
+      <tbody><tr><td colspan="3">Yükleniyor</td></tr></tbody>
+    </table>
+    <p class="not" id="altin-not">Fiyatlar uluslararası ons fiyatından hesaplanır ve yaklaşıktır. Kuyumcularda işçilik ve satış farkı eklenir.</p>
+  </section>
+  <section class="grup">
+    <h2 class="bolum">Döviz</h2>
+    <table class="piyasa" id="kur-tablo">
+      <thead><tr><th>Para birimi</th><th>1 AED</th><th>1 birim kaç AED</th></tr></thead>
+      <tbody><tr><td colspan="3">Yükleniyor</td></tr></tbody>
+    </table>
+    <p class="not">BAE dirhemi ABD dolarına sabitlenmiştir (1 USD = 3,6725 AED). Kurlar günde birkaç kez güncellenir; banka ve döviz bürosu kurları farklı olabilir.</p>
+  </section>
+  <section class="grup">
+    <h2 class="bolum">Akaryakıt: {e(FUEL.get('monthLabel'))}</h2>
+    <table class="piyasa">
+      <thead><tr><th>Yakıt</th><th>{e(FUEL.get('monthLabel'))} (litre)</th><th>{e(FUEL.get('prevLabel'))}</th></tr></thead>
+      <tbody>{rows}</tbody>
+    </table>
+    <p class="not">BAE'de akaryakıt fiyatları her ayın son günü açıklanır ve tüm emirliklerde geçerlidir. Kaynak: <a href="{e(src.get('url'))}" target="_blank" rel="noopener">{e(src.get('name'))}</a>.</p>
+  </section>
+</main>
+<script>
+(() => {{
+  const f = (n, d = 2) => n.toLocaleString("tr-TR", {{ minimumFractionDigits: d, maximumFractionDigits: d }});
+  const AED = 3.6725, OZ = 31.1034768;
+  Promise.all([
+    fetch("https://api.gold-api.com/price/XAU").then(r => r.json()),
+    fetch("https://open.er-api.com/v6/latest/AED").then(r => r.json())
+  ]).then(([g, k]) => {{
+    const gram24 = g.price / OZ * AED, tl = k.rates.TRY;
+    const ayar = [["24 ayar", 1], ["22 ayar", 22 / 24], ["21 ayar", 21 / 24], ["18 ayar", 18 / 24]];
+    document.querySelector("#altin-tablo tbody").innerHTML = ayar.map(([a, o]) =>
+      `<tr><td>${{a}}</td><td>${{f(gram24 * o)}} AED</td><td>${{f(gram24 * o * tl, 0)}} TL</td></tr>`).join("");
+    const kurlar = [["Türk lirası (TRY)", "TRY", 4], ["ABD doları (USD)", "USD", 4], ["Euro (EUR)", "EUR", 4], ["İngiliz sterlini (GBP)", "GBP", 4], ["Suudi riyali (SAR)", "SAR", 4]];
+    document.querySelector("#kur-tablo tbody").innerHTML = kurlar.map(([ad, c, d]) =>
+      `<tr><td>${{ad}}</td><td>${{f(k.rates[c], d)}}</td><td>${{f(1 / k.rates[c], 4)}}</td></tr>`).join("");
+    document.getElementById("altin-not").textContent += " Son güncelleme: " + new Date(g.updatedAt).toLocaleString("tr-TR", {{ timeZone: "Asia/Dubai" }}) + " (Dubai saati).";
+  }}).catch(() => {{
+    document.querySelector("#altin-tablo tbody").innerHTML = '<tr><td colspan="3">Fiyatlar şu an yüklenemedi, sayfayı yenile.</td></tr>';
+  }});
+}})();
+</script>"""
+    return layout(title="Dubai altın fiyatları, dirhem kuru ve benzin fiyatları · Merhaba Dubai",
+                  desc="Dubai'de bugün gram altın kaç dirhem ve kaç TL? AED-TL, USD, EUR kurları ve BAE'de bu ayın benzin fiyatları.",
+                  path="/piyasa/", body=body, nav="piyasa", og_img=FUEL.get("image"))
+
+
+def araclar_page():
+    body = """<section class="sayfabas"><div class="wrap"><h1>Hesapla</h1><p>Dubai'de taşınma masrafını, aylık yol ve park giderini ve ev bütçeni birkaç rakamla hesapla. Hesaplamalar tahminidir; resmi ücretler değişebilir.</p></div></section>
+<main class="wrap tekkolon" id="icerik">
+  <section class="grup hesap" id="tasinma">
+    <h2 class="bolum">Taşınma maliyeti</h2>
+    <div class="ikili">
+      <label>Yıllık kira (AED)<input type="number" id="t-kira" min="0" step="1000" placeholder="Örn. 80000"></label>
+      <label>Çek sayısı<select id="t-cek"><option>1</option><option>2</option><option selected>4</option><option>6</option><option>12</option></select></label>
+      <label>Ev tipi<select id="t-tip"><option value="d">Daire</option><option value="v">Villa</option></select></label>
+      <label>Eşya<select id="t-esya"><option value="0.05">Eşyasız</option><option value="0.10">Eşyalı</option></select></label>
+    </div>
+    <label class="kutu"><input type="checkbox" id="t-emlak" checked> Emlakçı ile kiralıyorum (yüzde 5 komisyon + KDV)</label>
+    <div class="sonuc" id="t-sonuc"></div>
+  </section>
+
+  <section class="grup hesap" id="yol">
+    <h2 class="bolum">Aylık Salik ve otopark</h2>
+    <div class="ikili">
+      <label>Yoğun saatte Salik geçişi (günde)<input type="number" id="y-pik" min="0" value="2"></label>
+      <label>Normal saatte Salik geçişi (günde)<input type="number" id="y-normal" min="0" value="0"></label>
+      <label>Ayda kaç gün araç kullanıyorsun? (Pzt-Cmt)<input type="number" id="y-gun" min="0" max="27" value="22"></label>
+      <label>Pazar günleri ayda toplam geçiş<input type="number" id="y-pazar" min="0" value="0"></label>
+      <label>Günde ücretli park, yoğun saat (saat)<input type="number" id="y-ppik" min="0" step="0.5" value="0"></label>
+      <label>Günde ücretli park, normal saat (saat)<input type="number" id="y-pnormal" min="0" step="0.5" value="0"></label>
+      <label>Bölge<select id="y-bolge"><option value="6.30">Premium (yoğun saat 6,30 AED)</option><option value="4.20" selected>Standart (yoğun saat 4,20 AED)</option></select></label>
+      <label>Normal saat park ücreti (AED/saat)<input type="number" id="y-ntarife" min="0" step="0.05" value="2.10"></label>
+    </div>
+    <div class="sonuc" id="y-sonuc"></div>
+    <p class="not">Ücretler yüzde 5 KDV dahil. Salik: yoğun saat 6,30, normal saat 4,20, Pazar 4,20 AED. Normal saat park ücreti bölgeye göre değişir, tabelaya bakıp düzelt.</p>
+  </section>
+
+  <section class="grup hesap" id="butce">
+    <h2 class="bolum">Aylık ev bütçesi</h2>
+    <div class="ikili">
+      <label>Kira (yıllık, AED)<input type="number" class="b" data-yil="1" min="0" placeholder="0"></label>
+      <label>DEWA ve faturalar (aylık)<input type="number" class="b" min="0" placeholder="0"></label>
+      <label>İnternet ve telefon (aylık)<input type="number" class="b" min="0" placeholder="0"></label>
+      <label>Market ve mutfak (aylık)<input type="number" class="b" min="0" placeholder="0"></label>
+      <label>Ulaşım ve yakıt (aylık)<input type="number" class="b" min="0" placeholder="0"></label>
+      <label>Okul (yıllık)<input type="number" class="b" data-yil="1" min="0" placeholder="0"></label>
+      <label>Sağlık sigortası (yıllık)<input type="number" class="b" data-yil="1" min="0" placeholder="0"></label>
+      <label>Diğer (aylık)<input type="number" class="b" min="0" placeholder="0"></label>
+    </div>
+    <label class="kutu"><input type="checkbox" id="b-konut" checked> Belediye konut ücretini ekle (yıllık kiranın yüzde 5'i, DEWA faturasında)</label>
+    <div class="sonuc" id="b-sonuc"></div>
+  </section>
+</main>
+<script>
+(() => {
+  const $ = id => document.getElementById(id), v = id => parseFloat($(id).value) || 0;
+  const f = n => n.toLocaleString("tr-TR", { maximumFractionDigits: 0 }) + " AED";
+  let TRY = 0;
+  fetch("https://open.er-api.com/v6/latest/AED").then(r => r.json()).then(d => { TRY = d.rates.TRY; butce(); tasinma(); }).catch(() => {});
+  const tl = n => TRY ? ` <span>(${(n * TRY).toLocaleString("tr-TR", { maximumFractionDigits: 0 })} TL)</span>` : "";
+  const satir = (a, b, vurgu) => `<div class="satir${vurgu ? " toplam" : ""}"><span>${a}</span><b>${b}</b></div>`;
+
+  function tasinma() {
+    const kira = v("t-kira"); if (!kira) { $("t-sonuc").innerHTML = '<p class="not">Yıllık kirayı yaz, ilk ödemede ne kadar nakit gerektiğini görelim.</p>'; return; }
+    const cek = v("t-cek"), dep = kira * parseFloat($("t-esya").value), kom = $("t-emlak").checked ? kira * 0.05 : 0;
+    const kdv = kom * 0.05, ejari = 177.75, dewa = $("t-tip").value === "v" ? 4000 : 2000, bag = 110, ilk = kira / cek;
+    const top = ilk + dep + kom + kdv + ejari + dewa + bag;
+    $("t-sonuc").innerHTML = satir("İlk kira çeki", f(ilk)) + satir("Kira depozitosu (iade edilir)", f(dep)) +
+      (kom ? satir("Emlakçı komisyonu + KDV", f(kom + kdv)) : "") + satir("Ejari (online, yaklaşık)", f(ejari)) +
+      satir("DEWA depozitosu (iade edilir)", f(dewa)) + satir("DEWA bağlantı ücreti (yaklaşık)", f(bag)) +
+      satir("Taşınırken gereken toplam", f(top) + tl(top), true) +
+      satir("Ayrıca her ay DEWA faturasına eklenen konut ücreti", f(kira * 0.05 / 12));
+  }
+  function yol() {
+    const g = v("y-gun");
+    const salik = (v("y-pik") * 6.3 + v("y-normal") * 4.2) * g + v("y-pazar") * 4.2;
+    const park = (v("y-ppik") * parseFloat($("y-bolge").value) + v("y-pnormal") * v("y-ntarife")) * g;
+    $("y-sonuc").innerHTML = satir("Salik (aylık)", f(salik)) + satir("Otopark (aylık)", f(park)) + satir("Toplam (aylık)", f(salik + park) + tl(salik + park), true) + satir("Yıllık", f((salik + park) * 12));
+  }
+  function butce() {
+    let ay = 0, kiraY = 0;
+    document.querySelectorAll(".b").forEach((i, n) => { const x = parseFloat(i.value) || 0; if (n === 0) kiraY = x; ay += i.dataset.yil ? x / 12 : x; });
+    if ($("b-konut").checked) ay += kiraY * 0.05 / 12;
+    $("b-sonuc").innerHTML = satir("Aylık toplam", f(ay) + tl(ay), true) + satir("Yıllık toplam", f(ay * 12) + tl(ay * 12));
+  }
+  ["t-kira","t-cek","t-tip","t-esya","t-emlak"].forEach(i => $(i).addEventListener("input", tasinma));
+  document.querySelectorAll("#yol input, #yol select").forEach(i => i.addEventListener("input", yol));
+  document.querySelectorAll("#butce input").forEach(i => i.addEventListener("input", butce));
+  tasinma(); yol(); butce();
+})();
+</script>"""
+    return layout(title="Dubai hesaplayıcıları: taşınma maliyeti, Salik, otopark, bütçe · Merhaba Dubai",
+                  desc="Dubai'de eve taşınırken ne kadar nakit gerekir? Aylık Salik ve park gideri ne kadar? Ev bütçeni AED ve TL olarak hesapla.",
+                  path="/araclar/", body=body, nav="araclar", og_img=FUEL.get("toolsImage"))
+
+
 VERSION = "1"
 
 
 def main():
-    global VERSION, EVENTS, PLACES, TODAY, MEKAN_IMG, ETKINLIK_IMG
+    global VERSION, EVENTS, PLACES, TODAY, MEKAN_IMG, ETKINLIK_IMG, FUEL
     days = [json.loads(p.read_text(encoding="utf-8")) for p in sorted((ROOT / "content/days").glob("*.json"), reverse=True)]
     guides = json.loads((ROOT / "content/guides.json").read_text(encoding="utf-8"))
-    VERSION = days[0]["date"].replace("-", "") + "c"
+    VERSION = days[0]["date"].replace("-", "") + "d"
     TODAY = days[0]["date"]
     EVENTS = json.loads((ROOT / "content/events.json").read_text(encoding="utf-8"))
     PLACES = json.loads((ROOT / "content/places.json").read_text(encoding="utf-8"))
     MEKAN_IMG = PLACES.get("image", "")
+    FUEL = json.loads((ROOT / "content/fuel.json").read_text(encoding="utf-8"))
     ETKINLIK_IMG = EVENTS.get("image", "")
-    for d in ("gun", "haber", "rehber", "etkinlikler", "mekanlar", "soru"):
+    for d in ("gun", "haber", "rehber", "etkinlikler", "mekanlar", "soru", "piyasa", "araclar"):
         shutil.rmtree(ROOT / d, ignore_errors=True)
 
     seen = set()
@@ -521,9 +674,13 @@ def main():
     write("etkinlikler/index.html", events_page())
     write("mekanlar/index.html", places_page())
     write("soru/index.html", soru_page())
+    write("piyasa/index.html", piyasa_page())
+    write("araclar/index.html", araclar_page())
     urls += [(SITE + "/etkinlikler/", EVENTS.get("updated", TODAY), "daily", "0.8"),
              (SITE + "/mekanlar/", PLACES.get("updated", TODAY), "weekly", "0.7"),
-             (SITE + "/soru/", TODAY, "yearly", "0.3")]
+             (SITE + "/soru/", TODAY, "yearly", "0.3"),
+             (SITE + "/piyasa/", TODAY, "daily", "0.8"),
+             (SITE + "/araclar/", TODAY, "monthly", "0.7")]
 
     sm = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
     sm += [f"<url><loc>{u}</loc><lastmod>{m}</lastmod><changefreq>{c}</changefreq><priority>{p}</priority></url>" for u, m, c, p in urls]

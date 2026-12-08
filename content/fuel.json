@@ -1,0 +1,33 @@
+{
+  "updated": "2026-12-01",
+  "monthLabel": "Aralık 2026",
+  "prevLabel": "Kasım 2026",
+  "source": {
+    "name": "Khaleej Times",
+    "url": "https://www.khaleejtimes.com/business/energy/uae-petrol-diesel-prices-december-2026-announced"
+  },
+  "prices": [
+    [
+      "Super 98",
+      3.28,
+      4.16
+    ],
+    [
+      "Special 95",
+      3.16,
+      4.04
+    ],
+    [
+      "E-Plus 91",
+      3.09,
+      3.97
+    ],
+    [
+      "Dizel",
+      4.24,
+      4.75
+    ]
+  ],
+  "image": "https://d8j0ntlcm91z4.cloudfront.net/user_2wC5SBsajZjVfypT6j64QkMJsx4/hf_20261208_175108_e37f8776-12c7-40a1-bb7c-af0b9a391c4e.png",
+  "toolsImage": "https://d8j0ntlcm91z4.cloudfront.net/user_2wC5SBsajZjVfypT6j64QkMJsx4/hf_20261208_175111_480c37b3-8bc1-4aa2-a421-7b113f44f45a.png"
+}

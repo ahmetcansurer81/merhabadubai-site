@@ -23,6 +23,8 @@ Day file:
 Guides live in `content/guides.json` (grouped by `category`; `widget: "imsakiye"` adds the live Ramadan timetable).
 Events: `content/events.json` — keep upcoming events only (`start`/`end` ISO dates, `dateLabel`, `title`, `place`, `text`, `tag`, `url`); past ones are hidden automatically.
 Places: `content/places.json` — Turkish restaurants and businesses (`name`, `area`, `text`, `q` = Google Maps search text).
+Fuel prices: `content/fuel.json` — update on the 1st of each month (UAE Fuel Price Committee announces on the last day of the month): `updated`, `monthLabel`, `prevLabel`, `prices` [[name, this month, last month]], `source`.
+Weather alert: optional `"alert": {"title": "Hava uyarısı", "text": "..."}` in a day file shows a yellow band on the home page (use only for official NCM/Dubai Police warnings). Without it, the page shows an automatic alert from the Open-Meteo forecast when rain, strong wind, fog or extreme heat is expected.
 Reader questions: the form at /soru/ posts to `functions/api/soru.js`, stored in the KV namespace bound as `SORULAR`.
 
 Content rules: informative and positive Dubai news only, Turkish, one official or reputable source per item.

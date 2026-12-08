@@ -1,5 +1,119 @@
 [
   {
+    "slug": "dubaiye-yeni-geldim-ilk-30-gun",
+    "title": "Dubai'ye yeni geldim: ilk 30 günde yapılacaklar",
+    "short": "İlk 30 gün",
+    "category": "Türklere özel",
+    "description": "Dubai'ye yeni taşındın mı? Vize, Emirates ID, banka, SIM kart, ev, DEWA, internet, ehliyet ve sigorta: ilk 30 günün kontrol listesi doğru sırayla.",
+    "updated": "2026-12-08",
+    "updatedLabel": "Aralık 2026",
+    "image": "https://d8j0ntlcm91z4.cloudfront.net/user_2wC5SBsajZjVfypT6j64QkMJsx4/hf_20261208_175107_c580cbd0-1d4c-4337-a99c-75a6526d648d.png",
+    "intro": "Dubai'de yeni bir hayata başlarken işlerin çoğu birbirine bağlı: Emirates ID olmadan hat alamazsın, Ejari olmadan elektrik bağlatamazsın. Bu liste işleri doğru sırayla yapman için. Her adımın detaylı rehberine linkten ulaşabilirsin.",
+    "sections": [
+      {
+        "h": "1. hafta: kimlik ve iletişim",
+        "steps": [
+          "Havalimanında ya da ilk gün turist/ziyaretçi SIM kartı al; pasaportun ve vizen yeterli.",
+          "İşverenin ya da vize ajansınla oturum vizesi sürecini başlat: sağlık kontrolü ve Emirates ID biyometrisi.",
+          "UAE PASS uygulamasını kur; devlet işlemlerinin neredeyse hepsi bununla yapılıyor.",
+          "Sağlık sigortanın başladığından emin ol; vize için zaten gerekiyor."
+        ],
+        "links": [
+          [
+            "Emirates ID rehberi",
+            "/rehber/emirates-id-basvuru-ve-yenileme/"
+          ],
+          [
+            "Sağlık sigortası rehberi",
+            "/rehber/dubaide-saglik-sigortasi/"
+          ]
+        ]
+      },
+      {
+        "h": "2. hafta: banka ve hat",
+        "steps": [
+          "Emirates ID gelince (ya da başvuru belgesiyle) dijital bir bankadan hesap aç; maaşın için IBAN'ını işverenine ver.",
+          "Turist hattını kalıcı faturasız ya da faturalı hatta çevir.",
+          "Nol kartını al, şehri tanımak için metroyu kullan."
+        ],
+        "links": [
+          [
+            "Banka hesabı ve SIM kart rehberi",
+            "/rehber/dubaide-banka-hesabi-ve-sim-kart/"
+          ],
+          [
+            "Metro ve Nol kart rehberi",
+            "/rehber/dubai-metro-ve-nol-kart-rehberi/"
+          ]
+        ]
+      },
+      {
+        "h": "3. hafta: ev",
+        "steps": [
+          "Evi seç, sözleşmeyi imzala, depozito ve çekleri hazırla.",
+          "Ejari kaydını yap.",
+          "DEWA'yı bağlat ve internet başvurusu yap."
+        ],
+        "links": [
+          [
+            "Ev kiralama ve Ejari",
+            "/rehber/dubaide-ev-kiralama-ve-ejari/"
+          ],
+          [
+            "DEWA ve internet",
+            "/rehber/yeni-eve-tasinma-dewa-ve-internet/"
+          ],
+          [
+            "Taşınma maliyeti hesaplayıcı",
+            "/araclar/"
+          ]
+        ]
+      },
+      {
+        "h": "4. hafta: araç ve aile",
+        "steps": [
+          "Türk ehliyetini Dubai ehliyetine çevir; oturum aldıktan sonra yabancı ehliyetle araç kullanamazsın.",
+          "Araç alacaksan Salik hesabını ve park uygulamasını kur.",
+          "Ailen geliyorsa okul başvurularına ve aile vizesine başla.",
+          "Başkonsolosluğa adres ve iletişim bilgilerini bildirmeyi unutma."
+        ],
+        "links": [
+          [
+            "Ehliyet çevirme",
+            "/rehber/turk-ehliyetini-dubai-ehliyetine-cevirme/"
+          ],
+          [
+            "Salik ve otopark",
+            "/rehber/salik-ve-otopark-ucretleri/"
+          ],
+          [
+            "Okul seçimi",
+            "/rehber/dubaide-okul-secimi-khda/"
+          ],
+          [
+            "Konsolosluk köşesi",
+            "/rehber/dubai-baskonsoloslugu-islemleri/"
+          ]
+        ]
+      }
+    ],
+    "tips": [
+      "Pasaport, vize, Emirates ID ve Ejari'nin fotoğraflarını telefonunda bir klasörde tut; her başvuruda soruluyor.",
+      "İlk aylarda kirayı çok çekle ödemek için ev sahibiyle pazarlık yap, nakit akışın rahatlar.",
+      "Hafta sonları şehri tanımak için ücretsiz plajları ve parkları dene."
+    ],
+    "sources": [
+      {
+        "name": "u.ae (BAE resmi portalı)",
+        "url": "https://u.ae/"
+      },
+      {
+        "name": "Dubai Now",
+        "url": "https://dubainow.dubai.ae/"
+      }
+    ]
+  },
+  {
     "slug": "dubai-baskonsoloslugu-islemleri",
     "title": "Konsolosluk köşesi: Dubai Başkonsolosluğu işlemleri",
     "short": "Konsolosluk",
@@ -371,6 +485,69 @@
       {
         "name": "The National",
         "url": "https://www.thenationalnews.com/news/uae/2025/01/01/how-rules-for-obtaining-uaes-10-year-golden-visa-have-been-updated/"
+      }
+    ]
+  },
+  {
+    "slug": "dubaide-banka-hesabi-ve-sim-kart",
+    "title": "Dubai'de banka hesabı açma ve SIM kart alma",
+    "short": "Banka ve SIM kart",
+    "category": "Vize ve resmi işler",
+    "description": "Dubai'de dijital ve klasik bankalarda hesap açma şartları, minimum bakiye, gerekli belgeler; du, e& ve Virgin Mobile'dan turist ve kalıcı hat alma.",
+    "updated": "2026-12-08",
+    "updatedLabel": "Aralık 2026",
+    "image": "https://d8j0ntlcm91z4.cloudfront.net/user_2wC5SBsajZjVfypT6j64QkMJsx4/hf_20261208_175110_c64466df-f44a-490c-a07d-befd7990b634.png",
+    "intro": "Maaşını almak, kirayı ödemek ve çoğu hizmete abone olmak için BAE'de bir banka hesabına ve kendi adına kayıtlı bir telefon hattına ihtiyacın var. İkisi de birkaç dakikada açılabiliyor, yeter ki doğru belgelerin elinde olsun.",
+    "sections": [
+      {
+        "h": "Banka hesabı: dijital mi klasik mi?",
+        "list": [
+          [
+            "Dijital bankalar",
+            "Liv (Emirates NBD), Wio, Mashreq Neo, ADCB Hayyak gibi bankalarda hesap telefondan 10-15 dakikada açılabiliyor; çoğunda minimum bakiye şartı yok. Yeni gelenler için en hızlı yol."
+          ],
+          [
+            "Klasik bankalar",
+            "Emirates NBD, FAB, ADCB gibi bankalar geniş şube ağı ve kredi seçenekleri sunar. Hesap açılışı birkaç iş günü sürebilir ve bazı hesaplarda 3.000-5.000 AED civarında minimum ortalama bakiye şartı olabilir."
+          ]
+        ]
+      },
+      {
+        "h": "Gerekli belgeler",
+        "steps": [
+          "Geçerli pasaport ve BAE oturum vizesi",
+          "Emirates ID (bazı bankalar başvuru belgesini de kabul ediyor)",
+          "Maaş belgesi ya da işveren yazısı (maaş hesabı için)",
+          "Adres bilgisi (Ejari ya da kira sözleşmesi bazı bankalarda isteniyor)"
+        ]
+      },
+      {
+        "h": "Hesap açmadan önce sor",
+        "p": [
+          "Minimum ortalama bakiye ne kadar ve altına düşersen ne kadar ücret kesiliyor? İşini değiştirip maaş yatmazsa hesaba ne oluyor? Türkiye'ye para gönderirken komisyon ve kur farkı ne kadar? Bu üç soru seni ileride sürpriz ücretlerden korur."
+        ]
+      },
+      {
+        "h": "SIM kart",
+        "p": [
+          "BAE'de üç operatör var: e& (eski adıyla Etisalat), du ve du altyapısını kullanan Virgin Mobile. Her hat bir kimliğe kayıtlı olmak zorunda; kimliği olmayan hat yok.",
+          "Yeni geldiysen ve Emirates ID'n henüz çıkmadıysa pasaport ve vizenle turist hattı alabilirsin; havalimanında da satılıyor. Emirates ID'n gelince aynı numarayı kalıcı faturasız ya da faturalı hatta çevirebilirsin."
+        ]
+      }
+    ],
+    "tips": [
+      "Emirates ID'ni yenilediğinde hat kaydını da operatör uygulamasından UAE PASS ile güncelle; yoksa hat askıya alınabilir.",
+      "Türkiye'ye düzenli para gönderiyorsan banka uygulaması ile döviz bürolarının kurunu karşılaştır.",
+      "Kira ödemesi için çek defteri gerekebilir; dijital bankaların çoğu çek defteri vermiyor, bunu baştan kontrol et."
+    ],
+    "sources": [
+      {
+        "name": "Gulf News: SIM kart seçenekleri",
+        "url": "https://gulfnews.com/living-in-uae/telephone-internet/new-to-the-uae--what-are-my-sim-card-options-1.1656337696506"
+      },
+      {
+        "name": "BAE Merkez Bankası",
+        "url": "https://www.centralbank.ae/"
       }
     ]
   },
@@ -977,5 +1154,144 @@
       }
     ],
     "category": "Gezi ve keyif"
+  },
+  {
+    "slug": "cocuklarla-dubai-parklar-ve-hafta-sonu",
+    "title": "Çocuklarla Dubai: parklar ve ucuz hafta sonu aktiviteleri",
+    "short": "Çocuklarla hafta sonu",
+    "category": "Gezi ve keyif",
+    "description": "Dubai'de çocuklarla gidilecek parklar, giriş ücretleri ve ücretsiz aktiviteler: Zabeel Park, Creek Park, Mushrif Park, Al Mamzar, Burj Park ve daha fazlası.",
+    "updated": "2026-12-08",
+    "updatedLabel": "Aralık 2026",
+    "image": "https://d8j0ntlcm91z4.cloudfront.net/user_2wC5SBsajZjVfypT6j64QkMJsx4/hf_20261208_175108_c4cb47bb-5107-401b-9122-4516cdb955c8.png",
+    "intro": "Kış ayları Dubai'de parkların en güzel zamanı. Belediye parklarının çoğu birkaç dirhem, bazıları tamamen ücretsiz. Mangal, oyun alanı, bisiklet yolu ve geniş çimenler çocuklu aileler için ideal.",
+    "sections": [
+      {
+        "h": "Büyük belediye parkları",
+        "list": [
+          [
+            "Zabeel Park",
+            "Dubai Frame'in bulunduğu dev park. Kişi başı 5 AED. En yakın metro: Max (Kırmızı hat)."
+          ],
+          [
+            "Creek Park",
+            "Dubai Creek kıyısında, abraları izleyerek piknik ve mangal. Kişi başı 5 AED."
+          ],
+          [
+            "Mushrif National Park",
+            "Şehrin en eski parklarından, ağaçlık alanları ve mangal yerleriyle ormanda piknik havası. Kişi başı 3 AED, araçla girişte araç başı 10 AED."
+          ],
+          [
+            "Al Mamzar Beach Park",
+            "Plaj, havuz ve çimenler bir arada. Kişi başı 5 AED ya da araç başı 30 AED."
+          ],
+          [
+            "Burj Park",
+            "Downtown'da, Burj Khalifa'nın dibinde. Ücretsiz."
+          ]
+        ],
+        "p": [
+          "2 yaş altı çocuklar ve engelli ziyaretçiler belediye parklarına ücretsiz giriyor. Parkların çoğu 08:00'de açılıyor ve hafta sonları 23:00'e kadar açık. Girişte Nol kart ya da telefonla ödeme kullanılıyor."
+        ]
+      },
+      {
+        "h": "Ücretsiz ya da ucuz fikirler",
+        "list": [
+          [
+            "Al Seef",
+            "Creek kıyısında eski Dubai havasında ücretsiz yürüyüş."
+          ],
+          [
+            "Halk plajları",
+            "Kite Beach, JBR ve Jumeirah Public Beach ücretsiz; oyun alanları ve duşlar var."
+          ],
+          [
+            "Mahalle havuz parkları",
+            "Al Barsha Pond Park gibi birçok mahalle parkı ücretsiz, koşu parkurlu."
+          ],
+          [
+            "Abra turu",
+            "Deira ile Bur Dubai arasında geleneksel abrayla birkaç dirheme kısa tekne yolculuğu."
+          ]
+        ]
+      }
+    ],
+    "tips": [
+      "Mangal yapacaksan sadece işaretli mangal alanlarını kullan.",
+      "Hafta sonu öğleden sonra parklar kalabalıklaşıyor; sabah erken git, otopark derdin olmasın.",
+      "Yaz aylarında açık hava yerine parkların kapalı oyun alanlarını ve havuzlarını tercih et."
+    ],
+    "sources": [
+      {
+        "name": "Gulf News: Dubai parkları",
+        "url": "https://gulfnews.com/lifestyle/park-season-is-here-dubais-outdoor-parks-for-kids-area-by-area-with-entry-prices-1.500699977"
+      },
+      {
+        "name": "Dubai Belediyesi",
+        "url": "https://www.dm.gov.ae/"
+      }
+    ]
+  },
+  {
+    "slug": "dubaiden-hafta-sonu-kacamaklari",
+    "title": "Dubai'den hafta sonu kaçamakları: Hatta, Abu Dhabi, Ras Al Khaimah, Fujairah",
+    "short": "Hafta sonu kaçamakları",
+    "category": "Gezi ve keyif",
+    "description": "Dubai'den arabayla 1,5-2 saatte gidilebilecek hafta sonu rotaları: Hatta, Abu Dhabi, Jebel Jais, Fujairah ve Al Ain. Ne yapılır, nasıl gidilir?",
+    "updated": "2026-12-08",
+    "updatedLabel": "Aralık 2026",
+    "image": "https://d8j0ntlcm91z4.cloudfront.net/user_2wC5SBsajZjVfypT6j64QkMJsx4/hf_20261208_175110_e05bc2e5-2d0b-4a0b-901e-489ee5ac69cd.png",
+    "intro": "Dubai'nin kalabalığından kaçmak için uzağa gitmene gerek yok. Arabayla 1,5-2 saat içinde dağlara, sakin plajlara ve kültür merkezlerine ulaşabilirsin. Kış ayları bu rotalar için en iyi zaman.",
+    "sections": [
+      {
+        "h": "Rotalar",
+        "list": [
+          [
+            "Hatta (yaklaşık 1,5 saat)",
+            "Hajar dağlarının arasında, turkuaz baraj gölünde kano, yürüyüş ve bisiklet. Araban yoksa Dubai Mall'dan kalkan RTA H02 otobüsüyle de gidebilirsin."
+          ],
+          [
+            "Abu Dhabi (yaklaşık 1,5 saat)",
+            "Şeyh Zayed Camii, Louvre Abu Dhabi, Saadiyat plajları ve Yas Island eğlence parkları."
+          ],
+          [
+            "Jebel Jais, Ras Al Khaimah (yaklaşık 2 saat)",
+            "BAE'nin en yüksek dağı, 1.934 metre. Manzaralı dağ yolu, serin hava ve dünyanın en uzun zipline'larından biri."
+          ],
+          [
+            "Fujairah (yaklaşık 1,5-2 saat)",
+            "Umman Denizi kıyısında sakin plajlar, şnorkel ve dalış. Dubai'den RTA otobüsü de var."
+          ],
+          [
+            "Al Ain ve Jebel Hafeet (yaklaşık 1,5-2 saat)",
+            "Hurma vahaları, tarihi kale ve zirveye kıvrılan ünlü dağ yolu."
+          ]
+        ]
+      },
+      {
+        "h": "Yola çıkmadan",
+        "steps": [
+          "Dağ yollarında yakıtını Dubai'den çıkmadan doldur.",
+          "Kışın dağlarda hava Dubai'den yaklaşık 10 derece daha serin olabilir, kat kat giyin.",
+          "Yağmur sonrası vadilerde (wadi) sel riski olabilir; hava uyarılarını kontrol et.",
+          "Umman'a geçen rotalarda (Musandam gibi) pasaport ve vize gerekir."
+        ]
+      }
+    ],
+    "tips": [
+      "Hatta ve Jebel Jais'te hafta sonu sabah erken git, öğleden sonra kalabalıklaşıyor.",
+      "Kiralık araçla gidiyorsan sigortanın dağ yollarını ve diğer emirlikleri kapsadığından emin ol.",
+      "Konaklama yapacaksan uzun hafta sonları için erken rezervasyon yap."
+    ],
+    "sources": [
+      {
+        "name": "Gulf News: BAE yol gezileri",
+        "url": "https://gulfnews.com/uae/eid-al-adha-2026-uae-road-trips-best-holiday-escapes-from-hatta-to-liwa-1.500550828"
+      },
+      {
+        "name": "Visit Dubai: Hatta",
+        "url": "https://www.visitdubai.com/en/places-to-visit/hatta"
+      }
+    ]
   }
 ]
