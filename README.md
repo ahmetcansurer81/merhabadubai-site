@@ -31,6 +31,19 @@ Site ve sosyal medya bir REHBER/BİLGİ platformu, haber sitesi değil. Sitede, 
 - Post, günde 2: günün en önemli iki haberi, biri sabah biri akşam (`md/v2_post_haber.html`, 1080×1350).
 - Tasarım kuralları: gerçek fotoğraf (aşağıdaki kural), mor ton hafif (tint .10), parlayan nokta yok.
 
+### BAE yasalarına uygunluk (Ahmetcan'ın kararı, 9 Aralık 2026)
+Her site içeriği, story ve post yayından önce BAE medya kurallarına (Federal Medya Kanunu 55/2023 ve
+Medya Konseyi'nin 20 içerik standardı) göre kontrol edilir; şüpheli olan YAYINLANMAZ:
+- Din (İslam ve diğer inançlar), devlet yönetimi, yöneticiler, ulusal semboller, kurumlar, para birimi
+  ve ekonomi hakkında saygısız/eleştirel/olumsuz içerik yok. Siyaset, çatışma, güvenlik konuları yok.
+- Doğrulanmamış bilgi, söylenti, sahte belge, bir kuruma ya da kişiye yanlış atfedilen söz yok
+  (her bilgi resmi ya da güvenilir kaynağa dayanır).
+- Genel ahlak ve toplumsal değerlere aykırı içerik yok: alkol, kumar, uyuşturucu, flört, müstehcenlik,
+  LGBT içeriği yok. Ramazan'da ekstra özen.
+- Kişilerin izinsiz fotoğrafı/kişisel bilgisi yok; çocukların yüzü yok. Askeri/güvenlik alanı görseli yok.
+- Ücretli reklam, sponsorlu içerik, affiliate yok (Advertiser Permit alınana kadar).
+- Başka işletme ya da kişiyi kötüleyen, karşılaştırmalı kötü yorum yok.
+
 ### Haber görselleri: gerçek fotoğraf kuralı (Ahmetcan'ın kararı, 8 Aralık 2026)
 Gerçek bir olayı (DSF, festival, açılış, resmi duyuru) anlatan haberlerde AI görsel kullanma.
 Resmi basın fotoğrafı kullan:
