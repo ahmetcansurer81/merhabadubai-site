@@ -5,7 +5,7 @@ Cloudflare Image Transformations (`/cdn-cgi/image/...`) from Higgsfield result U
 
 ## Daily update
 1. Add `content/days/YYYY-MM-DD.json` (format below).
-2. Run `python3 build.py` (stdlib only). It regenerates `index.html`, `gun/`, `haber/`, `rehber/`, `sitemap.xml`.
+2. Run `python3 build.py` (stdlib only). It regenerates `index.html`, `gun/`, `bilgi/` (eski `/haber/` adresleri `_redirects` ile `/bilgi/`e 301), `rehber/`, `sitemap.xml`.
 3. Commit everything and push.
 
 Day file:
@@ -20,11 +20,14 @@ Day file:
 - `image`: a 16:9 Higgsfield image URL; only the `/user_2wC5SBsajZjVfypT6j64QkMJsx4/` path is allowed by the transformation settings.
 - `body`: 2-4 short paragraphs in your own words. No copied article text.
 
+### Dil kuralı (8 Aralık 2026)
+Site ve sosyal medya bir REHBER/BİLGİ platformu, haber sitesi değil. Sitede, story'lerde, postlarda ve açıklamalarda "haber", "son dakika", "gündem" gibi haber dili kullanma; "bilgi", "güncel bilgi", "rehber", "duyuru" de.
+
 ### Sosyal medya planı (Instagram + Facebook, Ahmetcan'ın kararı, 8 Aralık 2026)
 - Story, her sabah: Günaydın Dubai (sandbox `md/gd4_story.html`, veriler `data2.py` ile canlı).
   Günaydın POST olarak paylaşılmaz, yalnızca story.
 - Story, gün içinde: günün her haberi/yeni bilgisi ayrı bir story (`md/v4_story_haber.html`,
-  sağ üstte "HABER n / toplam"). Story'ye siteye giden link etiketi eklenir.
+  sağ üstte "BİLGİ n / toplam"). Story'ye siteye giden link etiketi eklenir.
 - Post, günde 2: günün en önemli iki haberi, biri sabah biri akşam (`md/v2_post_haber.html`, 1080×1350).
 - Tasarım kuralları: gerçek fotoğraf (aşağıdaki kural), mor ton hafif (tint .10), parlayan nokta yok.
 

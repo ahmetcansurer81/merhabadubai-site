@@ -4,7 +4,7 @@
 content/days/YYYY-MM-DD.json  -> one file per day (newest = home page)
 content/guides.json           -> evergreen guide pages
 
-Outputs: index.html, gun/<date>/, haber/<slug>/, rehber/, rehber/<slug>/, sitemap.xml
+Outputs: index.html, gun/<date>/, bilgi/<slug>/, rehber/, rehber/<slug>/, sitemap.xml
 Run: python3 build.py   (stdlib only)
 """
 import html, json, os, re, shutil
@@ -113,7 +113,7 @@ def layout(*, title, desc, path, body, og_img=None, jsonld=None, nav="", extra_h
 <footer>
   <div class="wrap">
     <img src="/logo-white.png" alt="Merhaba Dubai" width="58" height="44">
-    <p class="not">Bilgiler resmi kurumlardan ve haber kaynaklarından derlenir, her içerikte kaynağı yazılıdır. Önemli bir karar vermeden önce ilgili kurumun güncel duyurusunu kontrol et.</p>
+    <p class="not">Bilgiler resmi kurumlardan ve güvenilir kaynaklardan derlenir, her içerikte kaynağı yazılıdır. Önemli bir karar vermeden önce ilgili kurumun güncel duyurusunu kontrol et.</p>
     <a href="mailto:info@merhabadubai.com">info@merhabadubai.com</a>
     <p class="kucuk">Hava durumu: Open-Meteo · Döviz kuru: <a href="https://www.exchangerate-api.com" rel="noopener">Rates by Exchange Rate API</a></p>
   </div>
@@ -183,10 +183,10 @@ def day_page(day, all_days, guides, is_home):
                       "(max-width:960px) 100vw, 740px" if one else "(max-width:620px) 112px, 232px",
                       ratio=16/9 if one else 3/2)
         rows.append(f"""<article class="haber{' one' if one else ''}">
-      <a class="foto" href="/haber/{i['slug']}/" tabindex="-1" aria-hidden="true">{pic}</a>
+      <a class="foto" href="/bilgi/{i['slug']}/" tabindex="-1" aria-hidden="true">{pic}</a>
       <div>
         <div class="kat">{e(i['tag'])}</div>
-        <h3><a href="/haber/{i['slug']}/">{e(i['title'])}</a></h3>
+        <h3><a href="/bilgi/{i['slug']}/">{e(i['title'])}</a></h3>
         <p>{e(i['text'])}</p>
         <div class="kaynak">{kaynak(i.get('source'), i.get('url'))}</div>
       </div>
@@ -202,7 +202,7 @@ def day_page(day, all_days, guides, is_home):
   {hero_img}
   <div class="wrap">
     <div class="kat">{e(b.get('tag'))}</div>
-    <h1><a href="/haber/{b['slug']}/">{e(b['title'])}</a></h1>
+    <h1><a href="/bilgi/{b['slug']}/">{e(b['title'])}</a></h1>
     <p>{e(b.get('text'))}</p>
     <div class="alt">{kaynak(b.get('source'), b.get('url'))}</div>
   </div>
@@ -231,7 +231,7 @@ def day_page(day, all_days, guides, is_home):
             if is_home else f"{tarih_label(day['date'])} tarihli Dubai bilgileri: " + "; ".join(i['title'] for i in [b] + items)[:150])
     ld = [{"@context": "https://schema.org", "@type": "WebSite", "name": "Merhaba Dubai", "url": SITE + "/", "inLanguage": "tr", "publisher": ORG},
           {"@context": "https://schema.org", "@type": "ItemList", "itemListElement": [
-              {"@type": "ListItem", "position": n + 1, "url": f"{SITE}/haber/{i['slug']}/", "name": i["title"]} for n, i in enumerate([b] + items)]}]
+              {"@type": "ListItem", "position": n + 1, "url": f"{SITE}/bilgi/{i['slug']}/", "name": i["title"]} for n, i in enumerate([b] + items)]}]
     pre = f'<link rel="preload" as="image" href="{img(b.get("image"), 1400)}" imagesrcset="{srcset(b.get("image"), [800, 1400, 2000])}" imagesizes="100vw">\n' if b.get("image") else ""
     return layout(title=title, desc=desc, path=path, body=body, og_img=b.get("image"), jsonld=ld, nav="bugun" if is_home else "", extra_head=pre)
 
@@ -239,7 +239,7 @@ def day_page(day, all_days, guides, is_home):
 def article_page(a, day, guides):
     siblings = [x for x in [day["banner"]] + day.get("items", []) if x["slug"] != a["slug"]]
     paras = a.get("body") or [a["text"]]
-    path = f"/haber/{a['slug']}/"
+    path = f"/bilgi/{a['slug']}/"
     body = f"""<div class="makale"><nav class="yol" aria-label="Konum"><a href="/">Ana sayfa</a> / <a href="/gun/{day['date']}/">{e(tarih_label(day['date']))}</a></nav></div>
 <main id="icerik">
   <article>
@@ -259,14 +259,14 @@ def article_page(a, day, guides):
   </article>
   <section class="devam">
     <h2 class="bolum">O gün başka neler vardı</h2>
-    <ul>{''.join(f'<li><a href="/haber/{s["slug"]}/">{e(s["title"])}<span>{e(s.get("tag"))}</span></a></li>' for s in siblings)}</ul>
+    <ul>{''.join(f'<li><a href="/bilgi/{s["slug"]}/">{e(s["title"])}<span>{e(s.get("tag"))}</span></a></li>' for s in siblings)}</ul>
   </section>
   <section class="wrap rehberler" aria-labelledby="rh">
     <div class="ust"><h2 class="bolum" id="rh">Dubai rehberi</h2><a href="/rehber/">Tüm rehberler</a></div>
     <div class="izgara">{''.join(rehber_kart(g) for g in by_slugs(guides, FEATURED))}</div>
   </section>
 </main>"""
-    ld = [{"@context": "https://schema.org", "@type": "NewsArticle", "headline": a["title"], "description": a["text"],
+    ld = [{"@context": "https://schema.org", "@type": "Article", "headline": a["title"], "description": a["text"],
            "datePublished": day["date"] + "T06:00:00+04:00", "dateModified": day["date"] + "T06:00:00+04:00",
            "inLanguage": "tr", "mainEntityOfPage": SITE + path,
            "image": [SITE + img(a.get("image"), 1200, 675)] if a.get("image") else [SITE + "/og.png"],
@@ -652,7 +652,7 @@ def main():
     MEKAN_IMG = PLACES.get("image", "")
     FUEL = json.loads((ROOT / "content/fuel.json").read_text(encoding="utf-8"))
     ETKINLIK_IMG = EVENTS.get("image", "")
-    for d in ("gun", "haber", "rehber", "etkinlikler", "mekanlar", "soru", "piyasa", "araclar"):
+    for d in ("gun", "bilgi", "rehber", "etkinlikler", "mekanlar", "soru", "piyasa", "araclar"):
         shutil.rmtree(ROOT / d, ignore_errors=True)
 
     seen = set()
@@ -665,8 +665,8 @@ def main():
             if a["slug"] in seen:
                 raise SystemExit(f"duplicate slug: {a['slug']}")
             seen.add(a["slug"])
-            write(f"haber/{a['slug']}/index.html", article_page(a, day, guides))
-            urls.append((f"{SITE}/haber/{a['slug']}/", day["date"], "monthly", "0.7"))
+            write(f"bilgi/{a['slug']}/index.html", article_page(a, day, guides))
+            urls.append((f"{SITE}/bilgi/{a['slug']}/", day["date"], "monthly", "0.7"))
     write("rehber/index.html", guides_index(guides))
     for g in guides:
         write(f"rehber/{g['slug']}/index.html", guide_page(g, guides))
