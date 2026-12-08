@@ -1,0 +1,59 @@
+(() => {
+  const $ = id => document.getElementById(id);
+  const fmt = (n, d = 2) => n.toLocaleString("tr-TR", { minimumFractionDigits: d, maximumFractionDigits: d });
+
+  // Cached fetch: keeps results for `ttl` minutes in this browser.
+  async function getJSON(key, url, ttl) {
+    try {
+      const c = JSON.parse(localStorage.getItem(key) || "null");
+      if (c && Date.now() - c.t < ttl * 60000) return c.d;
+    } catch (e) {}
+    const r = await fetch(url);
+    if (!r.ok) throw new Error(r.status);
+    const d = await r.json();
+    try { localStorage.setItem(key, JSON.stringify({ t: Date.now(), d })); } catch (e) {}
+    return d;
+  }
+
+  // Current time in Dubai (UTC+4, no DST), as minutes since midnight.
+  function dubaiMinutes() {
+    const now = new Date();
+    const m = (now.getUTCHours() * 60 + now.getUTCMinutes() + 240) % 1440;
+    return m;
+  }
+
+  const hava = {0:"açık",1:"az bulutlu",2:"parçalı bulutlu",3:"bulutlu",45:"sisli",48:"sisli",51:"çisenti",53:"çisenti",55:"çisenti",61:"hafif yağmur",63:"yağmurlu",65:"sağanak",80:"sağanak",81:"sağanak",82:"kuvvetli sağanak",95:"gök gürültülü",96:"gök gürültülü",99:"gök gürültülü"};
+
+  getJSON("md_hava", "https://api.open-meteo.com/v1/forecast?latitude=25.2048&longitude=55.2708&current=temperature_2m,weather_code&daily=temperature_2m_max,temperature_2m_min&timezone=Asia%2FDubai&forecast_days=1", 30)
+    .then(d => {
+      const el = $("s-hava"); if (!el) return;
+      const t = Math.round(d.current.temperature_2m);
+      const hi = Math.round(d.daily.temperature_2m_max[0]), lo = Math.round(d.daily.temperature_2m_min[0]);
+      el.innerHTML = `<b>${t}°</b><span class="t">${hava[d.current.weather_code] || ""} · ${lo}°/${hi}°</span>`;
+    }).catch(() => { const el = $("s-hava"); if (el) el.hidden = true; });
+
+  getJSON("md_kur", "https://open.er-api.com/v6/latest/AED", 180)
+    .then(d => {
+      const el = $("s-kur"); if (!el || !d.rates || !d.rates.TRY) return;
+      el.innerHTML = `<span class="t">1 AED</span><b>${fmt(d.rates.TRY)} TL</b>`;
+    }).catch(() => { const el = $("s-kur"); if (el) el.hidden = true; });
+
+  const vakitler = [["Fajr","İmsak"],["Sunrise","Güneş"],["Dhuhr","Öğle"],["Asr","İkindi"],["Maghrib","Akşam"],["Isha","Yatsı"]];
+  const gun = new Date(Date.now() + 4 * 3600000).toISOString().slice(0, 10).split("-").reverse().join("-");
+  getJSON("md_vakit_" + gun, `https://api.aladhan.com/v1/timingsByCity/${gun}?city=Dubai&country=AE&method=16`, 720)
+    .then(d => {
+      const tm = d.data.timings;
+      const now = dubaiMinutes();
+      const dk = s => { const [h, m] = s.slice(0, 5).split(":").map(Number); return h * 60 + m; };
+      let sira = vakitler.findIndex(([k]) => k !== "Sunrise" && dk(tm[k]) > now);
+      if (sira < 0) sira = 0;
+      const ul = $("vakitler");
+      if (ul) ul.innerHTML = vakitler.map(([k, ad], i) =>
+        `<li${i === sira ? ' class="simdi"' : ""}><span>${ad}</span><span>${tm[k].slice(0, 5)}</span></li>`).join("");
+      const el = $("s-vakit");
+      if (el) el.innerHTML = `<span class="t">${vakitler[sira][1]}</span><b>${tm[vakitler[sira][0]].slice(0, 5)}</b>`;
+    }).catch(() => {
+      const p = $("p-vakit"); if (p) p.hidden = true;
+      const el = $("s-vakit"); if (el) el.hidden = true;
+    });
+})();
