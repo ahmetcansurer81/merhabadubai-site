@@ -1,5 +1,5 @@
 // Kaynak dosyaları (içerik verisi, derleme betiği, notlar) sitede yayınlanmasın.
-const GIZLI = [/^\/content(\/|$)/, /^\/build\.py$/, /^\/README\.md$/, /^\/\.git/];
+const GIZLI = [/^\/indexnow\.py$/, /^\/content(\/|$)/, /^\/build\.py$/, /^\/README\.md$/, /^\/\.git/];
 
 export async function onRequest(ctx) {
   const yol = new URL(ctx.request.url).pathname;

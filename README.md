@@ -54,3 +54,7 @@ Weather alert: optional `"alert": {"title": "Hava uyarısı", "text": "..."}` in
 Reader questions: the form at /soru/ posts to `functions/api/soru.js`, stored in the KV namespace bound as `SORULAR`.
 
 Content rules: informative and positive Dubai news only, Turkish, one official or reputable source per item.
+
+## Arama motorları
+- Google Search Console: alan adı mülkü `merhabadubai.com` (ahmetcansurer@gmail.com), DNS TXT ile doğrulandı; sitemap gönderildi (9 Ara 2026).
+- IndexNow (Bing, Yandex vb.): her yayından sonra `python3 indexnow.py` çalıştır. Anahtar dosyası kök dizinde.

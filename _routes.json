@@ -1,5 +1,12 @@
 {
   "version": 1,
-  "include": ["/api/*", "/content/*", "/build.py", "/README.md", "/.git/*"],
+  "include": [
+    "/api/*",
+    "/content/*",
+    "/build.py",
+    "/README.md",
+    "/.git/*",
+    "/indexnow.py"
+  ],
   "exclude": []
 }
