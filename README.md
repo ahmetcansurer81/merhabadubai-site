@@ -18,7 +18,22 @@ Day file:
 ```
 - `slug`: lowercase ASCII, hyphens, unique across all days (build fails on duplicates).
 - `image`: a 16:9 Higgsfield image URL; only the `/user_2wC5SBsajZjVfypT6j64QkMJsx4/` path is allowed by the transformation settings.
-- `body`: 2-4 short paragraphs in your own words. No copied article text or photos.
+- `body`: 2-4 short paragraphs in your own words. No copied article text.
+
+### Haber görselleri: gerçek fotoğraf kuralı (Ahmetcan'ın kararı, 8 Aralık 2026)
+Gerçek bir olayı (DSF, festival, açılış, resmi duyuru) anlatan haberlerde AI görsel kullanma.
+Resmi basın fotoğrafı kullan:
+1. Kaynak sırası: mediaoffice.ae (Dubai Media Office) haberi → wam.ae → ilgili kurumun basın sayfası
+   (dubaidet.gov.ae, rta.ae vb.). Gazete fotoğrafları (Khaleej Times, Gulf News, Instagram vb.)
+   telifli, KULLANMA.
+2. mediaoffice.ae'de fotoğraflar `/-/media/<yıl>/<ay>/<gün>/...jpg` yolunda; haber sayfasındaki
+   büyük `<img>` budur. Yüz/kişi odaklı protokol fotoğraflarını değil, olayı gösteren fotoğrafı seç.
+3. Higgsfield `media_import_url` ile içe al ya da Higgsfield sandbox'ta curl ile indir; sosyal medya
+   tasarımında kullan (şablon: sandbox `md/v2_post_haber.html`, alt satır
+   `FOTOĞRAF: DUBAI MEDIA OFFICE` / `FOTOĞRAF: WAM`).
+4. Resmi fotoğraf bulunamazsa: olayı göstermeyen genel bir şehir görseli (AI olabilir) kullan ama
+   onu olayın fotoğrafıymış gibi sunma; ya da görselsiz kart tasarımı (`v2_post_kart.html`) kullan.
+5. Site için `image` alanı yalnızca izinli Higgsfield yolunu kabul eder (yukarıya bak).
 
 Guides live in `content/guides.json` (grouped by `category`; `widget: "imsakiye"` adds the live Ramadan timetable).
 Events: `content/events.json` — keep upcoming events only (`start`/`end` ISO dates, `dateLabel`, `title`, `place`, `text`, `tag`, `url`); past ones are hidden automatically.
