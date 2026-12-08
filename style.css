@@ -335,3 +335,19 @@ footer .kucuk a{color:#8D7FA6}
   .rehberler .rkart h3{font-size:22px}
   .rehberler .rkart .kat{font-size:15px}
 }
+
+/* Mobil: ilk banner ve "Bu hafta / Yaklaşan" kutuları daha kompakt */
+@media (max-width:620px){
+  .hero{min-height:0}
+  .hero .wrap{padding-top:56px;padding-bottom:26px}
+  .hero h1{font-size:36px;line-height:.98;margin:4px 0 10px}
+  .hero .kat{font-size:15px}
+  .hero p{font-size:15.5px;line-height:1.45;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+  .hero .alt{margin-top:10px;font-size:13px}
+  .ana{padding-top:32px;gap:32px}
+  .panel{padding:18px 18px 8px;border-radius:12px}
+  .panel h2{font-size:23px;margin-bottom:6px}
+  .panel li{padding:8px 0;font-size:15px;gap:12px;line-height:1.3}
+  .panel li span:last-child,.panel.acik li span:last-child{font-size:17px}
+  .panel .not{font-size:12px;padding:8px 0 4px}
+}
