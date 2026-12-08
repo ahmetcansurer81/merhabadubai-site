@@ -323,3 +323,15 @@ footer .kucuk a{color:#8D7FA6}
   .akis-nokta i.on{width:20px;border-radius:4px;background:var(--mor)}
 }
 .ana>section{min-width:0}
+
+/* Mobil: rehber kartları da yana kayar */
+@media (max-width:620px){
+  .rehberler{padding-top:56px}
+  .rehberler .ust{margin-bottom:18px}
+  .rehberler .izgara{display:flex;overflow-x:auto;gap:14px;margin:0 -20px;padding:0 20px 4px;scroll-snap-type:x mandatory;scroll-padding:0 20px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+  .rehberler .izgara::-webkit-scrollbar{display:none}
+  .rehberler .rkart{flex:0 0 68%;scroll-snap-align:start}
+  .rehberler .rkart .foto{border-radius:12px;margin-bottom:10px}
+  .rehberler .rkart h3{font-size:22px}
+  .rehberler .rkart .kat{font-size:15px}
+}

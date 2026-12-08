@@ -86,8 +86,10 @@
   }
 })();
 
-/* Mobil bilgi kartları: nokta göstergesi */
-(function(){var a=document.getElementById('akis'),n=document.getElementById('akis-nokta');if(!a||!n)return;var k=a.children;if(k.length<2)return;
+/* Mobil kaydırmalı kartlar: nokta göstergesi */
+(function(){var L=document.querySelectorAll('#akis,.rehberler .izgara');for(var q=0;q<L.length;q++)(function(a){var k=a.children;if(k.length<2)return;
+var n=a.nextElementSibling&&a.nextElementSibling.classList.contains('akis-nokta')?a.nextElementSibling:null;
+if(!n){n=document.createElement('div');n.className='akis-nokta';n.setAttribute('aria-hidden','true');a.parentNode.insertBefore(n,a.nextSibling);}
 for(var i=0;i<k.length;i++)n.appendChild(document.createElement('i'));
 function g(){var w=k[0].offsetWidth+14,x=Math.round(a.scrollLeft/w);if(a.scrollLeft+a.clientWidth>=a.scrollWidth-4)x=k.length-1;for(var j=0;j<n.children.length;j++)n.children[j].className=j===x?'on':'';}
-a.addEventListener('scroll',function(){requestAnimationFrame(g)},{passive:true});g();})();
+a.addEventListener('scroll',function(){requestAnimationFrame(g)},{passive:true});g();})(L[q]);})();
