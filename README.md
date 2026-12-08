@@ -57,4 +57,4 @@ Content rules: informative and positive Dubai news only, Turkish, one official o
 
 ## Arama motorları
 - Google Search Console: alan adı mülkü `merhabadubai.com` (ahmetcansurer@gmail.com), DNS TXT ile doğrulandı; sitemap gönderildi (9 Ara 2026).
-- IndexNow (Bing, Yandex vb.): her yayından sonra `python3 indexnow.py` çalıştır. Anahtar dosyası kök dizinde.
+- IndexNow (Bing, Yandex vb.): main dalına içerik push edilince GitHub Actions (.github/workflows/indexnow.yml) 2 dk bekleyip `indexnow.py` ile otomatik bildirir.

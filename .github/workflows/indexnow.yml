@@ -1,0 +1,14 @@
+name: IndexNow
+on:
+  push:
+    branches: [main]
+    paths: ["sitemap.xml", "index.html", "bilgi/**", "rehber/**", "gun/**"]
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Cloudflare yayınını bekle
+        run: sleep 120
+      - name: Bing/Yandex'e bildir
+        run: python3 indexnow.py
