@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Merhaba Dubai | Dubai'de yaşam rehberi</title>
+<meta name="description" content="Dubai'de yaşayan ve Dubai'ye gelen Türkler için her gün güncellenen faydalı bilgiler: ulaşım, tatiller, etkinlikler ve yenilikler.">
+<meta property="og:title" content="Merhaba Dubai">
+<meta property="og:description" content="Dubai'de bugün bilmen gerekenler, Türkçe.">
+<meta property="og:image" content="https://merhabadubai.com/og.png">
+<meta property="og:url" content="https://merhabadubai.com/">
+<meta name="theme-color" content="#3B1460">
+<link rel="icon" href="favicon.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800&display=swap" rel="stylesheet">
+<style>
+  :root{--purple:#3B1460;--purple-2:#5A2A8C;--purple-soft:#F3EEF9;--ink:#1E1528;--muted:#6B6378;--line:#E7E1EF;--white:#fff}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--ink);background:#FAF8FC;line-height:1.55}
+  a{color:var(--purple-2)}
+  .wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+  header{background:var(--purple);color:#fff;position:sticky;top:0;z-index:10}
+  header .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
+  .brand{display:flex;align-items:center;gap:10px;color:#fff;text-decoration:none;font-weight:800;letter-spacing:.5px}
+  .brand img{width:40px;height:40px;border-radius:8px}
+  nav a{color:#fff;text-decoration:none;font-weight:500;margin-left:20px;opacity:.9}
+  nav a:hover{opacity:1;text-decoration:underline}
+  .date{color:var(--muted);font-size:14px;margin:28px 0 6px}
+  .greet{font-size:16px;margin-bottom:18px}
+  .banner{background:linear-gradient(135deg,var(--purple) 0%,var(--purple-2) 100%);color:#fff;border-radius:20px;padding:36px 32px;position:relative;overflow:hidden}
+  .banner::after{content:"";position:absolute;right:-60px;top:-60px;width:240px;height:240px;border-radius:50%;background:rgba(255,255,255,.07)}
+  .banner .tag{background:#fff;color:var(--purple)}
+  .banner h1{font-size:clamp(26px,4.5vw,40px);line-height:1.15;font-weight:800;margin:14px 0 10px;max-width:720px}
+  .banner p{font-size:17px;max-width:680px;opacity:.95}
+  .banner .src{margin-top:16px;font-size:13px;opacity:.85}
+  .banner .src a{color:#fff}
+  .tag{display:inline-block;font-size:11px;font-weight:800;letter-spacing:1px;padding:5px 10px;border-radius:999px;background:var(--purple-soft);color:var(--purple)}
+  h2{font-size:22px;margin:40px 0 14px;font-weight:800}
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:16px}
+  .card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:20px;display:flex;flex-direction:column;gap:8px}
+  .card .tag{align-self:flex-start}
+  .card h3{font-size:18px;line-height:1.3}
+  .card p{color:#3d3548;font-size:15px}
+  .card .src{font-size:13px;color:var(--muted);margin-top:auto}
+  .two{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+  .list{background:#fff;border:1px solid var(--line);border-radius:16px;padding:8px 20px}
+  .list li{list-style:none;display:flex;justify-content:space-between;gap:12px;padding:12px 0;border-bottom:1px solid var(--line)}
+  .list li:last-child{border-bottom:none}
+  .list b{color:var(--purple)}
+  .cta{margin:40px 0;background:var(--purple-soft);border-radius:20px;padding:28px;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
+  .btn{background:var(--purple);color:#fff;text-decoration:none;font-weight:600;padding:12px 20px;border-radius:12px;display:inline-block}
+  .archive a{display:inline-block;margin:0 8px 8px 0;padding:6px 12px;border:1px solid var(--line);border-radius:999px;text-decoration:none;font-size:14px;background:#fff}
+  footer{background:var(--purple);color:#fff;margin-top:48px;padding:28px 0;font-size:14px}
+  footer a{color:#fff}
+  .note{opacity:.8;margin-top:8px;font-size:12px}
+  @media (max-width:720px){.two{grid-template-columns:1fr}nav{display:none}.banner{padding:28px 22px}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <a class="brand" href="/"><img src="logo.png" alt="Merhaba Dubai logosu">MERHABA DUBAI</a>
+    <nav><a href="#bugun">Bugün</a><a href="#takvim">Takvim</a><a href="#bilgiler">Faydalı bilgiler</a><a href="#iletisim">İletişim</a></nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="date" id="date"></div>
+  <p class="greet" id="greet"></p>
+
+  <section class="banner" id="banner" aria-live="polite">
+    <span class="tag">YÜKLENİYOR</span>
+    <h1>Merhaba Dubai</h1>
+    <p>Dubai'de bugün bilmen gerekenler.</p>
+  </section>
+
+  <h2 id="bugun">Bugün Dubai'de</h2>
+  <div class="grid" id="items"></div>
+
+  <div class="two">
+    <section>
+      <h2 id="takvim">Yaklaşan tarihler</h2>
+      <ul class="list" id="upcoming"></ul>
+    </section>
+    <section>
+      <h2 id="bilgiler">Faydalı bilgiler</h2>
+      <ul class="list">
+        <li><span>Polis</span><b>999</b></li>
+        <li><span>Ambulans</span><b>998</b></li>
+        <li><span>İtfaiye</span><b>997</b></li>
+        <li><span>Dubai Polisi (acil olmayan)</span><b>901</b></li>
+        <li><span>RTA (ulaşım)</span><b>800 9090</b></li>
+      </ul>
+    </section>
+  </div>
+
+  <section class="cta">
+    <div>
+      <h2 style="margin:0 0 4px">Her gün bir bilgi, Türkçe</h2>
+      <p>Dubai'deki gelişmeleri kaçırmamak için Instagram'da takip et.</p>
+    </div>
+    <a class="btn" href="https://instagram.com/merhabadubai" target="_blank" rel="noopener">@merhabadubai</a>
+  </section>
+
+  <section id="arsiv-wrap" hidden>
+    <h2>Önceki günler</h2>
+    <div class="archive" id="archive"></div>
+  </section>
+</main>
+
+<footer id="iletisim">
+  <div class="wrap">
+    <p><b>Merhaba Dubai</b> · Dubai'de yaşam rehberi</p>
+    <p>İletişim: <a href="mailto:info@merhabadubai.com">info@merhabadubai.com</a></p>
+    <p class="note">Bu sitedeki bilgiler resmi kaynaklardan ve haber sitelerinden derlenir, her içerikte kaynak belirtilir. Önemli kararlar için resmi kurumların güncel duyurularını kontrol edin.</p>
+  </div>
+</footer>
+
+<script>
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const params = new URLSearchParams(location.search);
+const day = params.get("gun");
+const file = day && /^\d{4}-\d{2}-\d{2}$/.test(day) ? `archive-${day}.json` : "today.json";
+
+fetch(file + "?v=" + Date.now()).then(r => r.json()).then(d => {
+  document.getElementById("date").textContent = d.dateLabel || d.date;
+  document.getElementById("greet").textContent = d.greeting || "";
+  const b = d.banner || {};
+  document.getElementById("banner").innerHTML =
+    `<span class="tag">${esc(b.tag)}</span><h1>${esc(b.title)}</h1><p>${esc(b.text)}</p>` +
+    (b.source ? `<div class="src">Kaynak: <a href="${esc(b.url)}" target="_blank" rel="noopener">${esc(b.source)}</a></div>` : "");
+  document.getElementById("items").innerHTML = (d.items || []).map(i =>
+    `<article class="card"><span class="tag">${esc(i.tag)}</span><h3>${esc(i.title)}</h3><p>${esc(i.text)}</p>` +
+    `<div class="src">Kaynak: <a href="${esc(i.url)}" target="_blank" rel="noopener">${esc(i.source)}</a></div></article>`).join("");
+  document.getElementById("upcoming").innerHTML = (d.upcoming || []).map(u =>
+    `<li><span>${esc(u.title)}</span><b>${esc(u.date)}</b></li>`).join("");
+}).catch(() => {
+  document.getElementById("banner").innerHTML = "<h1>Merhaba Dubai</h1><p>İçerik şu an yüklenemedi, lütfen biraz sonra tekrar deneyin.</p>";
+});
+
+fetch("archive.json?v=" + Date.now()).then(r => r.json()).then(list => {
+  if (!list.length) return;
+  document.getElementById("arsiv-wrap").hidden = false;
+  document.getElementById("archive").innerHTML =
+    `<a href="/">Bugün</a>` + list.slice(0, 30).map(x => `<a href="/?gun=${esc(x.date)}">${esc(x.label)}</a>`).join("");
+}).catch(() => {});
+</script>
+</body>
+</html>
