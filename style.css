@@ -359,3 +359,12 @@ footer .kucuk a{color:#8D7FA6}
 .sss summary{cursor:pointer;font-weight:600;font-size:18px;color:var(--murekkep);list-style-position:outside}
 .sss details p{margin-top:8px;color:#3A3045}
 .serit .wrap{overflow-x:auto;scrollbar-width:none}.serit .wrap::-webkit-scrollbar{display:none}
+
+/* Mobil bilgi şeridi: kutusuz, borsa bandı gibi düz satır */
+@media (max-width:620px){
+  .serit .wrap{gap:0;padding-top:9px;padding-bottom:9px}
+  .serit .h,.serit .h:first-child{border:0;border-left:1px solid rgba(188,169,216,.2);border-radius:0;background:none;padding:2px 14px;gap:0}
+  .serit .h:first-child{border-left:0;padding-left:0}
+  .serit .h .t{font-size:11px;letter-spacing:.3px}
+  .serit .h b{font-size:17px}
+}
