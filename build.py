@@ -133,8 +133,11 @@ def serit(day):
   <div class="wrap">
     <div class="h tarih"><b>{e(day["dateLabel"])}</b></div>
     <div class="h" id="s-hava"><span class="t">Hava</span><b>–</b></div>
-    <div class="h" id="s-kur"><span class="t">1 AED</span><b>–</b></div>
+    <a class="h" id="s-kur" href="/piyasa/"><span class="t">1 AED</span><b>–</b></a>
     <a class="h" id="s-altin" href="/piyasa/"><span class="t">Altın 22K</span><b>–</b></a>
+    <a class="h" id="s-benzin" href="/piyasa/"><span class="t">Benzin 98</span><b>{str(next((p[1] for p in FUEL.get("prices", []) if p[0] == "Super 98"), "")).replace(".", ",")} AED</b></a>
+    <div class="h" id="s-deniz" hidden><span class="t">Deniz</span><b>–</b></div>
+    <div class="h" id="s-gunes" hidden><span class="t">Gün batımı</span><b>–</b></div>
   </div>
 </div>
 <div class="uyari" id="uyari"{"" if day.get("alert") else " hidden"}><div class="wrap"><b>{e((day.get("alert") or {}).get("title", "Hava uyarısı"))}</b> <span id="uyari-metin">{e((day.get("alert") or {}).get("text", ""))}</span></div></div>"""
@@ -646,7 +649,8 @@ def main():
     global VERSION, EVENTS, PLACES, TODAY, MEKAN_IMG, ETKINLIK_IMG, FUEL
     days = [json.loads(p.read_text(encoding="utf-8")) for p in sorted((ROOT / "content/days").glob("*.json"), reverse=True)]
     guides = json.loads((ROOT / "content/guides.json").read_text(encoding="utf-8"))
-    VERSION = days[0]["date"].replace("-", "") + "d"
+    import hashlib
+    VERSION = hashlib.md5((ROOT / "style.css").read_bytes() + (ROOT / "panel.js").read_bytes()).hexdigest()[:8]
     TODAY = days[0]["date"]
     EVENTS = json.loads((ROOT / "content/events.json").read_text(encoding="utf-8"))
     PLACES = json.loads((ROOT / "content/places.json").read_text(encoding="utf-8"))

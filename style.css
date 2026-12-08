@@ -177,9 +177,14 @@ footer .kucuk a{color:#8D7FA6}
   .logo img{height:40px}
   .nav{gap:18px}
   .nav a{font-size:19px}
-  .serit .wrap{flex-wrap:wrap;padding-top:6px;padding-bottom:6px}
-  .serit .h{padding:6px 14px 6px 0;border-left:0;font-size:14px}
-  .serit .h.tarih{width:100%}
+  .serit .wrap{flex-wrap:nowrap;overflow-x:auto;gap:8px;padding-top:10px;padding-bottom:10px;padding-right:32px;scroll-snap-type:x proximity;scrollbar-width:none;-webkit-overflow-scrolling:touch;-webkit-mask-image:linear-gradient(90deg,#000 85%,transparent);mask-image:linear-gradient(90deg,#000 85%,transparent)}
+  .serit .wrap::-webkit-scrollbar{display:none}
+  .serit .h,.serit .h:first-child{flex:none;flex-direction:column;align-items:flex-start;justify-content:center;gap:1px;padding:8px 14px;border:1px solid rgba(188,169,216,.22);border-radius:12px;background:rgba(255,255,255,.05);font-size:12px;scroll-snap-align:start}
+  .serit .h .t{order:-1;font-size:12px;letter-spacing:.2px}
+  .serit .h b{font-size:18px;line-height:1.1}
+  .serit .h.tarih b{font-size:16px}
+  .serit #s-hava{flex-direction:row;align-items:center;gap:8px}
+  .serit #s-hava .t{order:0}
   .hero{min-height:520px}
   .hero::before{background:linear-gradient(0deg,rgba(31,10,53,.96) 0%,rgba(31,10,53,.82) 50%,rgba(31,10,53,.35) 100%)}
   .hero .wrap{padding-top:120px;padding-bottom:48px}

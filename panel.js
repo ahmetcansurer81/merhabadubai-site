@@ -24,12 +24,14 @@
 
   const hava = {0:"açık",1:"az bulutlu",2:"parçalı bulutlu",3:"bulutlu",45:"sisli",48:"sisli",51:"çisenti",53:"çisenti",55:"çisenti",61:"hafif yağmur",63:"yağmurlu",65:"sağanak",80:"sağanak",81:"sağanak",82:"kuvvetli sağanak",95:"gök gürültülü",96:"gök gürültülü",99:"gök gürültülü"};
 
-  getJSON("md_hava2", "https://api.open-meteo.com/v1/forecast?latitude=25.2048&longitude=55.2708&current=temperature_2m,weather_code&daily=temperature_2m_max,temperature_2m_min,precipitation_probability_max,wind_gusts_10m_max&hourly=visibility&timezone=Asia%2FDubai&forecast_days=1", 30)
+  getJSON("md_hava3", "https://api.open-meteo.com/v1/forecast?latitude=25.2048&longitude=55.2708&current=temperature_2m,weather_code&daily=temperature_2m_max,temperature_2m_min,precipitation_probability_max,wind_gusts_10m_max,sunset&hourly=visibility&timezone=Asia%2FDubai&forecast_days=1", 30)
     .then(d => {
       const el = $("s-hava");
       const t = Math.round(d.current.temperature_2m);
       const hi = Math.round(d.daily.temperature_2m_max[0]), lo = Math.round(d.daily.temperature_2m_min[0]);
       if (el) el.innerHTML = `<b>${t}°</b><span class="t">${hava[d.current.weather_code] || ""} · ${lo}°/${hi}°</span>`;
+      const gb = $("s-gunes");
+      if (gb && d.daily.sunset && d.daily.sunset[0]) { gb.innerHTML = `<span class="t">Gün batımı</span><b>${d.daily.sunset[0].slice(11, 16)}</b>`; gb.hidden = false; }
       // Automatic weather alert (only if no manual alert is shown)
       const u = $("uyari");
       if (!u || !u.hidden) return;
@@ -49,6 +51,13 @@
       const el = $("s-altin"); if (!el || !g.price) return;
       el.innerHTML = `<span class="t">Altın 22K</span><b>${fmt(g.price / 31.1034768 * 3.6725 * 22 / 24)} AED</b>`;
     }).catch(() => { const el = $("s-altin"); if (el) el.hidden = true; });
+
+  getJSON("md_deniz", "https://marine-api.open-meteo.com/v1/marine?latitude=25.23&longitude=55.18&current=sea_surface_temperature&timezone=Asia%2FDubai", 60)
+    .then(d => {
+      const el = $("s-deniz"); const v = d.current && d.current.sea_surface_temperature;
+      if (!el || v == null) return;
+      el.innerHTML = `<span class="t">Deniz</span><b>${Math.round(v)}°</b>`; el.hidden = false;
+    }).catch(() => {});
 
   getJSON("md_kur", "https://open.er-api.com/v6/latest/AED", 180)
     .then(d => {
