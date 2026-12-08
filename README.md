@@ -56,10 +56,11 @@ Resmi basın fotoğrafı kullan:
    tasarımında kullan (şablon: sandbox `md/v2_post_haber.html`, alt satır
    `FOTOĞRAF: DUBAI MEDIA OFFICE` / `FOTOĞRAF: WAM`).
 4. Resmi fotoğraf bulunamazsa (Ahmetcan'ın kararı, 9 Aralık 2026): her bilgi yine story olur.
-   Yanıltıcı olmayan temsili bir AI görsel üret: konunun genel ortamı (metro peronu, plaj, takvim,
+   Yanıltıcı olmayan temsili bir görsel üret: konunun genel ortamı (metro peronu, plaj, takvim,
    ışıklı alışveriş caddesi); olayın/mekânın kendisini "olmuş gibi" gösterme, tanınabilir kişi,
-   logo, tabela, okunur yazı, plaka yok. Alt satır `TEMSİLİ GÖRSEL · YAPAY ZEKÂ`.
-   Feed postunda Instagram'da `is_ai_generated=true` ve açıklamaya "Görsel temsilidir (yapay zekâ)." satırı.
+   logo, tabela, okunur yazı, plaka yok. Alt satır `TEMSİLİ GÖRSEL`; feed postu açıklamasına
+   "Görsel temsilidir." satırı.
+   Hiçbir yerde (site, görsel, story, açıklama, alt metin) "yapay zekâ" / "AI" ifadesi kullanılmaz.
 5. Site için `image` alanı yalnızca izinli Higgsfield yolunu kabul eder (yukarıya bak).
 
 Guides live in `content/guides.json` (grouped by `category`; `widget: "imsakiye"` adds the live Ramadan timetable).
