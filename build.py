@@ -121,7 +121,7 @@ def layout(*, title, desc, path, body, og_img=None, jsonld=None, nav="", extra_h
   <div class="wrap">
     <div>
       <strong>Her sabah Instagram'da</strong>
-      <p>Günün bilgisini story ve post olarak paylaşıyoruz.</p>
+      <p>Her sabah Dubai'de işine yarayacak rehberleri story ve post olarak paylaşıyoruz.</p>
     </div>
     <a class="btn" href="{IG}" target="_blank" rel="noopener">Instagram'da takip et</a>
   </div>
@@ -129,7 +129,7 @@ def layout(*, title, desc, path, body, og_img=None, jsonld=None, nav="", extra_h
 <footer>
   <div class="wrap">
     <img src="/logo-white.png" alt="Merhaba Dubai" width="58" height="44">
-    <p class="not">Bilgiler resmi kurumlardan ve güvenilir kaynaklardan derlenir, her içerikte kaynağı yazılıdır. Önemli bir karar vermeden önce ilgili kurumun güncel duyurusunu kontrol et.</p>
+    <p class="not">Merhaba Dubai, Dubai'de yaşayan Türkler için Türkçe pratik yaşam rehberidir; haber yayını yapmaz. Rehberlerdeki bilgiler resmi kurumlardan derlenir ve kaynağı yazılıdır. Önemli bir karar vermeden önce ilgili kurumun güncel bilgisini kontrol et.</p>
     <p class="kucuk"><a href="/maaslar/">Dubai maaşları</a> · <a href="/kira-fiyatlari/">Dubai kira fiyatları</a> · <a href="/araclar/">Hesapla</a> · <a href="/rehber/">Rehberler</a></p>
     <a href="mailto:info@merhabadubai.com">info@merhabadubai.com</a>
     <p class="kucuk">Hava durumu: Open-Meteo · Döviz kuru: <a href="https://www.exchangerate-api.com" rel="noopener">Rates by Exchange Rate API</a></p>
@@ -232,7 +232,7 @@ def day_page(day, all_days, guides, is_home):
 <main class="wrap ana" id="icerik">
   <section>
     <p class="selam">{e(day.get('greeting'))}</p>
-    <h2 class="bolum">Bugün Dubai'de</h2>
+    <h2 class="bolum">Bugün işine yarayacaklar</h2>
     <div class="akis" id="akis">{''.join(rows)}</div>
     <div class="akis-nokta" id="akis-nokta" aria-hidden="true"></div>
     {arsiv}
@@ -249,9 +249,9 @@ def day_page(day, all_days, guides, is_home):
 </section>"""
     path = "/" if is_home else f"/gun/{day['date']}/"
     title = ("Merhaba Dubai · Dubai'de yaşayan Türkler için günlük Türkçe rehber" if is_home
-             else f"{tarih_label(day['date'])}: Dubai'de o gün · Merhaba Dubai")
-    desc = ("Dubai'de yaşayan ve Dubai'ye gelen Türkler için her sabah güncellenen bilgiler: etkinlikler, ulaşım, tatiller, resmi duyurular ve rehberler."
-            if is_home else f"{tarih_label(day['date'])} tarihli Dubai bilgileri: " + "; ".join(i['title'] for i in [b] + items)[:150])
+             else f"{tarih_label(day['date'])} rehberi: Dubai'de işine yarayacaklar · Merhaba Dubai")
+    desc = ("Dubai'de yaşayan ve Dubai'ye gelen Türkler için pratik yaşam rehberi: resmi işlemler nasıl yapılır, etkinlikler, ulaşım, tatil planı ve ipuçları."
+            if is_home else f"{tarih_label(day['date'])} Dubai rehberi: " + "; ".join(i['title'] for i in [b] + items)[:150])
     ld = [{"@context": "https://schema.org", "@type": "WebSite", "name": "Merhaba Dubai", "url": SITE + "/", "inLanguage": "tr", "publisher": ORG},
           {"@context": "https://schema.org", "@type": "ItemList", "itemListElement": [
               {"@type": "ListItem", "position": n + 1, "url": f"{SITE}/bilgi/{i['slug']}/", "name": i["title"]} for n, i in enumerate([b] + items)]}]
