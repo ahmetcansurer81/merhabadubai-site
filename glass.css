@@ -1,0 +1,102 @@
+/* Merhaba Dubai — cam (liquid glass) katmanı
+   Yalnızca <html class="cam"> olduğunda devreye girer. style.css'in üstüne biner. */
+
+.cam{--cam-acik:rgba(255,255,255,.56);--cam-acik2:rgba(255,255,255,.24);--cam-koyu:rgba(31,10,53,.80);--cam-koyu2:rgba(72,28,120,.62);--cam-kenar:rgba(255,255,255,.62);--cam-golge:0 18px 44px -18px rgba(43,12,78,.38),0 2px 6px rgba(43,12,78,.06);--r:22px}
+
+/* zemin: camın arkasında kırılacak yumuşak mor ışık */
+.cam body{background:#F4EFFA}
+.cam body::before{content:"";position:fixed;inset:-20vmax;z-index:-1;pointer-events:none;
+  background:
+    radial-gradient(38vmax 30vmax at 12% 18%,rgba(124,64,196,.34),transparent 70%),
+    radial-gradient(34vmax 28vmax at 88% 12%,rgba(220,170,255,.42),transparent 70%),
+    radial-gradient(40vmax 34vmax at 78% 78%,rgba(92,36,160,.26),transparent 70%),
+    radial-gradient(30vmax 26vmax at 18% 88%,rgba(255,206,236,.40),transparent 70%);
+  filter:saturate(120%)}
+
+/* ortak cam yüzey */
+.cam .top,.cam .serit,.cam .panel,.cam .bilgi,.cam .rkart,.cam .takip .wrap,.cam .btn,.cam .hero .icerikcam{
+  position:relative;isolation:isolate;
+  -webkit-backdrop-filter:blur(22px) saturate(185%);backdrop-filter:blur(22px) saturate(185%)}
+/* kenardaki ışık kırılması (specular rim) */
+.cam .panel::after,.cam .bilgi::after,.cam .rkart::after,.cam .takip .wrap::after,.cam .serit::after,.cam .top::after,.cam .hero .icerikcam::after{
+  content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;padding:1px;
+  background:linear-gradient(150deg,rgba(255,255,255,.95),rgba(255,255,255,.12) 38%,rgba(255,255,255,0) 60%,rgba(255,255,255,.45));
+  -webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude}
+/* imleci izleyen parıltı */
+.cam .panel::before,.cam .bilgi::before,.cam .rkart::before,.cam .takip .wrap::before{
+  content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;z-index:-1;opacity:0;transition:opacity .35s;
+  background:radial-gradient(240px circle at var(--mx,50%) var(--my,0%),rgba(255,255,255,.55),transparent 60%)}
+.cam .panel:hover::before,.cam .bilgi:hover::before,.cam .rkart:hover::before,.cam .takip .wrap:hover::before{opacity:1}
+
+/* üst menü + şerit: hero'nun üstünde yüzen tek cam blok */
+.cam .ust-cam{position:sticky;top:10px;z-index:40;max-width:1176px;margin:10px auto -150px;padding:0 8px;display:flex;flex-direction:column;gap:8px}
+.cam .top{background:linear-gradient(135deg,rgba(31,10,53,.52),rgba(59,20,96,.30));border-radius:var(--r);box-shadow:var(--cam-golge)}
+.cam .top .wrap{height:72px;padding-left:22px;padding-right:22px}
+.cam .nav a{color:#E9DFF7}
+.cam .nav a:hover,.cam .nav a[aria-current]{color:#fff;border-bottom-color:transparent;text-shadow:0 0 18px rgba(255,255,255,.55)}
+.cam .serit{background:linear-gradient(135deg,rgba(31,10,53,.40),rgba(59,20,96,.22));border-radius:16px;box-shadow:var(--cam-golge);overflow:hidden}
+.cam .serit .wrap{padding-left:20px;padding-right:20px}
+.cam .serit .h{border-left-color:rgba(255,255,255,.14)}
+
+/* hero: başlık camın içinde */
+.cam .hero{min-height:640px;border-radius:0 0 34px 34px}
+.cam .hero::before{background:linear-gradient(0deg,rgba(31,10,53,.55) 0%,rgba(31,10,53,0) 55%)}
+.cam .hero .wrap{padding-top:190px;padding-bottom:44px}
+.cam .hero .icerikcam{max-width:720px;padding:34px 38px 30px;border-radius:28px;background:linear-gradient(135deg,rgba(31,10,53,.46),rgba(59,20,96,.20));box-shadow:0 30px 60px -30px rgba(0,0,0,.55)}
+.cam .hero h1{font-size:clamp(46px,6.4vw,88px);margin-top:4px}
+
+/* içerik kartları */
+.cam .ana{gap:48px;padding-top:56px}
+.cam .bolum{border-bottom:0;padding-bottom:6px}
+.cam .bilgi{background:linear-gradient(135deg,var(--cam-acik),var(--cam-acik2));border:0;border-radius:var(--r);padding:22px;margin-top:16px;box-shadow:var(--cam-golge);transition:transform .45s cubic-bezier(.2,1.4,.4,1),box-shadow .45s}
+.cam .bilgi:hover{transform:translateY(-3px) scale(1.006);box-shadow:0 26px 56px -20px rgba(43,12,78,.42)}
+.cam .bilgi .foto{border-radius:14px}
+.cam .bilgi p{color:#3A3045}
+
+.cam .panel{background:linear-gradient(135deg,var(--cam-koyu),var(--cam-koyu2));border-radius:var(--r);box-shadow:var(--cam-golge)}
+.cam .panel li{border-top-color:rgba(255,255,255,.14)}
+.cam .panel.acik{background:linear-gradient(135deg,var(--cam-acik),var(--cam-acik2))}
+.cam .panel.acik li{border-top-color:rgba(59,20,96,.12)}
+.cam .panel li.simdi span:first-child::after{border-radius:999px;background:rgba(255,255,255,.8)}
+
+.cam .rehberler .ust{border-bottom:0;margin-bottom:12px}
+.cam .izgara{gap:18px}
+.cam .rkart{background:linear-gradient(135deg,var(--cam-acik),var(--cam-acik2));border-radius:var(--r);padding:12px 12px 18px;box-shadow:var(--cam-golge);transition:transform .45s cubic-bezier(.2,1.4,.4,1)}
+.cam .rkart:hover{transform:translateY(-4px) scale(1.012)}
+.cam .rkart .foto{border-radius:14px}
+.cam .rkart .kat,.cam .rkart h3{padding:0 6px}
+
+/* takip bandı + butonlar */
+.cam .takip{background:none;margin-top:64px}
+.cam .takip .wrap{background:linear-gradient(135deg,rgba(59,20,96,.82),rgba(124,64,196,.55));border-radius:30px;color:#fff;box-shadow:0 30px 60px -28px rgba(43,12,78,.6);padding-left:40px;padding-right:40px}
+.cam .takip p{color:#E3D6F4}
+.cam .btn{background:linear-gradient(135deg,rgba(255,255,255,.85),rgba(255,255,255,.55));border:1px solid rgba(255,255,255,.9);border-radius:999px;box-shadow:inset 0 1px 0 #fff,0 8px 20px -8px rgba(43,12,78,.45);transition:transform .4s cubic-bezier(.2,1.6,.4,1)}
+.cam .btn:hover{transform:scale(1.05);background:linear-gradient(135deg,#fff,rgba(255,255,255,.7))}
+.cam .btn:active{transform:scale(.96)}
+.cam footer{margin-top:72px;border-radius:34px 34px 0 0}
+
+/* mobil */
+@media (max-width:760px){
+  .cam .ust-cam{position:relative;top:0;margin:6px 6px -132px;padding:0}
+  .cam .top{border-radius:18px}
+  .cam .top .wrap{height:auto;padding:10px 16px 0}
+  .cam .serit{border-radius:14px}
+  .cam .serit .wrap{padding-left:14px}
+  .cam .hero{min-height:560px;border-radius:0 0 26px 26px}
+  .cam .hero .wrap{padding-top:210px;padding-bottom:20px}
+  .cam .hero .icerikcam{padding:22px 20px 20px;border-radius:22px}
+  .cam .bilgi{padding:14px;border-radius:18px}
+  .cam .rkart{border-radius:18px}
+  .cam .takip .wrap{border-radius:24px;padding-left:24px;padding-right:24px;margin:0 12px}
+}
+
+/* cam desteklemeyen tarayıcılar: okunaklı düz renk */
+@supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){
+  .cam .top,.cam .serit,.cam .panel{background:var(--gece)}
+  .cam .bilgi,.cam .rkart,.cam .panel.acik{background:#fff}
+  .cam .hero .icerikcam{background:rgba(31,10,53,.85)}
+}
+@media (prefers-reduced-motion:reduce){
+  .cam .bilgi,.cam .rkart,.cam .btn{transition:none}
+  .cam .bilgi:hover,.cam .rkart:hover,.cam .btn:hover{transform:none}
+}
