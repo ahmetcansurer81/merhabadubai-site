@@ -12,7 +12,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).parent
 SITE = "https://merhabadubai.com"
-IG = "https://instagram.com/merhabadubai"
+FB = "https://www.facebook.com/profile.php?id=1399817753225465"
 AYLAR = ["Ocak", "Şubat", "Mart", "Nisan", "Mayıs", "Haziran", "Temmuz", "Ağustos", "Eylül", "Ekim", "Kasım", "Aralık"]
 
 e = lambda s: html.escape(str(s or ""), quote=True)
@@ -75,13 +75,13 @@ def kaynak(ad, url):
     return f'Kaynak: <a href="{e(url)}" target="_blank" rel="noopener">{e(ad)}</a>' if ad else ""
 
 
-def layout(*, title, desc, path, body, og_img=None, jsonld=None, nav="", extra_head=""):
+def layout(*, title, desc, path, body, og_img=None, jsonld=None, nav="", extra_head="", ust="", hero=False):
     canonical = SITE + path
     og = SITE + img(og_img, 1200, 630) if og_img and og_img.startswith("http") else SITE + "/og.png"
     ld = "".join(f'<script type="application/ld+json">{json.dumps(j, ensure_ascii=False)}</script>' for j in (jsonld or []))
     cur = lambda k: ' aria-current="page"' if nav == k else ""
     return f"""<!DOCTYPE html>
-<html lang="tr">
+<html lang="tr" class="cam{" hero-var" if hero else ""}">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -102,6 +102,7 @@ def layout(*, title, desc, path, body, og_img=None, jsonld=None, nav="", extra_h
 <link rel="preload" href="/barlow-condensed-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/barlow-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/style.css?v={VERSION}">
+<link rel="stylesheet" href="/glass.css?v={VERSION}">
 <link rel="preconnect" href="https://api.open-meteo.com" crossorigin>
 <link rel="preconnect" href="https://open.er-api.com" crossorigin>
 <link rel="dns-prefetch" href="https://api.gold-api.com">
@@ -110,20 +111,22 @@ def layout(*, title, desc, path, body, og_img=None, jsonld=None, nav="", extra_h
 </head>
 <body>
 <a class="skip" href="#icerik">İçeriğe geç</a>
+<div class="ust-cam">
 <header class="top">
   <div class="wrap">
     <a class="logo" href="/" aria-label="Merhaba Dubai ana sayfa"><img src="/logo-white.png" alt="Merhaba Dubai" width="66" height="50"></a>
     <nav class="nav" aria-label="Ana menü"><a href="/"{cur("bugun")}>Bugün</a><a href="/rehber/"{cur("rehber")}>Rehberler</a><a href="/etkinlikler/"{cur("etkinlik")}>Etkinlikler</a><a href="/mekanlar/"{cur("mekan")}>Mekânlar</a><a href="/piyasa/"{cur("piyasa")}>Altın ve döviz</a><a href="/araclar/"{cur("araclar")}>Hesapla</a><a href="/soru/"{cur("soru")}>Soru sor</a></nav>
   </div>
 </header>
+{ust}</div>
 {body}
 <section class="takip">
   <div class="wrap">
     <div>
-      <strong>Her sabah Instagram'da</strong>
+      <strong>Her sabah Facebook'ta</strong>
       <p>Her sabah Dubai'de işine yarayacak rehberleri story ve post olarak paylaşıyoruz.</p>
     </div>
-    <a class="btn" href="{IG}" target="_blank" rel="noopener">Instagram'da takip et</a>
+    <a class="btn" href="{FB}" target="_blank" rel="noopener">Facebook'ta takip et</a>
   </div>
 </section>
 <footer>
@@ -142,7 +145,7 @@ def layout(*, title, desc, path, body, og_img=None, jsonld=None, nav="", extra_h
 """
 
 
-ORG = {"@type": "Organization", "name": "Merhaba Dubai", "url": SITE + "/", "logo": SITE + "/logo.png", "email": "info@merhabadubai.com", "sameAs": [IG], "parentOrganization": {"@type": "Organization", "name": "ACS Creative FZE LLC", "address": {"@type": "PostalAddress", "addressLocality": "Ajman", "addressCountry": "AE"}}}
+ORG = {"@type": "Organization", "name": "Merhaba Dubai", "url": SITE + "/", "logo": SITE + "/logo.png", "email": "info@merhabadubai.com", "sameAs": [FB], "parentOrganization": {"@type": "Organization", "name": "ACS Creative FZE LLC", "address": {"@type": "PostalAddress", "addressLocality": "Ajman", "addressCountry": "AE"}}}
 
 
 def serit(day):
@@ -219,15 +222,14 @@ def day_page(day, all_days, guides, is_home):
         links = ([] if is_home else ['<a href="/">Bugün</a>']) + [f'<a href="/gun/{d["date"]}/">{e(tarih_label(d["date"]))}</a>' for d in others]
         arsiv = f'<p class="arsiv">Önceki günler: {" ".join(links)}</p>'
     hero_img = picture(b.get("image"), "", [480, 800, 1400, 2000], "(max-width:620px) 70vw, 100vw", ratio=None, eager=True, cls="bg")
-    body = f"""{serit(day)}
-<section class="hero">
+    body = f"""<section class="hero">
   {hero_img}
-  <div class="wrap">
+  <div class="wrap"><div class="icerikcam">
     <div class="kat">{e(b.get('tag'))}</div>
     <h1><a href="/bilgi/{b['slug']}/">{e(b['title'])}</a></h1>
     <p>{e(b.get('text'))}</p>
     <div class="alt">{kaynak(b.get('source'), b.get('url'))}</div>
-  </div>
+  </div></div>
 </section>
 <main class="wrap ana" id="icerik">
   <section>
@@ -256,7 +258,7 @@ def day_page(day, all_days, guides, is_home):
           {"@context": "https://schema.org", "@type": "ItemList", "itemListElement": [
               {"@type": "ListItem", "position": n + 1, "url": f"{SITE}/bilgi/{i['slug']}/", "name": i["title"]} for n, i in enumerate([b] + items)]}]
     pre = f'<link rel="preload" as="image" fetchpriority="high" href="{img(b.get("image"), 1400)}" imagesrcset="{srcset(b.get("image"), [480, 800, 1400, 2000])}" imagesizes="(max-width:620px) 70vw, 100vw">\n' if b.get("image") else ""
-    return layout(title=title, desc=desc, path=path, body=body, og_img=b.get("image"), jsonld=ld, nav="bugun" if is_home else "", extra_head=pre)
+    return layout(title=title, desc=desc, path=path, body=body, og_img=b.get("image"), jsonld=ld, nav="bugun" if is_home else "", extra_head=pre, ust=serit(day), hero=True)
 
 
 def article_page(a, day, guides):
@@ -854,7 +856,7 @@ def main():
     days = [json.loads(p.read_text(encoding="utf-8")) for p in sorted((ROOT / "content/days").glob("*.json"), reverse=True)]
     guides = json.loads((ROOT / "content/guides.json").read_text(encoding="utf-8"))
     import hashlib
-    VERSION = hashlib.md5((ROOT / "style.css").read_bytes() + (ROOT / "panel.js").read_bytes()).hexdigest()[:8]
+    VERSION = hashlib.md5((ROOT / "style.css").read_bytes() + (ROOT / "glass.css").read_bytes() + (ROOT / "panel.js").read_bytes()).hexdigest()[:8]
     TODAY = days[0]["date"]
     EVENTS = json.loads((ROOT / "content/events.json").read_text(encoding="utf-8"))
     PLACES = json.loads((ROOT / "content/places.json").read_text(encoding="utf-8"))

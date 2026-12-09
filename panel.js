@@ -102,3 +102,6 @@ t();setInterval(t,15000);})();
 /* Şeritte tarih her zaman Dubai'deki bugünün tarihi */
 (function(){var el=document.querySelector('.serit .tarih b');if(!el)return;
 try{el.textContent=new Date().toLocaleDateString('tr-TR',{timeZone:'Asia/Dubai',day:'numeric',month:'long',year:'numeric',weekday:'long'}).replace(/ (\S+)$/,', $1')}catch(e){}})();
+
+(function(){if(!window.matchMedia||matchMedia('(hover:none)').matches)return;
+document.addEventListener('pointermove',function(e){var el=e.target.closest&&e.target.closest('.panel,.bilgi,.rkart,.takip .wrap');if(!el)return;var r=el.getBoundingClientRect();el.style.setProperty('--mx',(e.clientX-r.left)+'px');el.style.setProperty('--my',(e.clientY-r.top)+'px')},{passive:true})})();
