@@ -31,6 +31,13 @@ Site ve sosyal medya bir REHBER/BİLGİ platformu, haber sitesi değil. Sitede, 
 - Post, günde 2: günün en önemli iki haberi, biri sabah biri akşam (`md/v2_post_haber.html`, 1080×1350).
 - Tasarım kuralları: gerçek fotoğraf (aşağıdaki kural), mor ton hafif (tint .10), parlayan nokta yok.
 
+### Rehber, haber değil (9 Aralık 2026)
+NMA hesabı "haber hesabı" olarak sınıflandırdı. Merhaba Dubai haber yapmaz: "açıkladı/duyurdu/başladı" gibi
+haber dili, olay aktarma, yorum yok. Her içerik okurun uygulayabileceği bir rehberdir: bir hizmet nasıl
+kullanılır, bir etkinliğe nasıl gidilir, pratik ipucu. Başlıklar "…nasıl yapılır", "…için ipuçları",
+"…nerede, ne zaman, nasıl gidilir" biçiminde. Etiketler: Rehber, İpucu, Etkinlik, Mekân, Ulaşım, Tatil, Takvim, Hava, Konsolosluk.
+Gün içi anlık paylaşım görevi bu yüzden kapatıldı.
+
 ### BAE yasalarına uygunluk (Ahmetcan'ın kararı, 9 Aralık 2026)
 Her site içeriği, story ve post yayından önce BAE medya kurallarına (Federal Medya Kanunu 55/2023 ve
 Medya Konseyi'nin 20 içerik standardı) göre kontrol edilir; şüpheli olan YAYINLANMAZ:

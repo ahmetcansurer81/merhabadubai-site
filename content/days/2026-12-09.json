@@ -1,98 +1,113 @@
 {
-  "date": "2026-12-09",
-  "dateLabel": "9 Aralık 2026, Çarşamba",
-  "greeting": "Günaydın! Oturum izni işlemlerinden hafta sonu planına, bugün işine yarayacak bilgiler burada.",
-  "banner": {
-    "slug": "dubai-oturum-izni-whatsapp-ile-yenileme",
-    "tag": "Bilgi",
-    "title": "Dubai oturum iznini WhatsApp'tan yenileyebilirsin",
-    "text": "GDRFA Dubai, 7 Aralık'tan itibaren oturum izni yenileme ve iptal işlemlerini resmi WhatsApp hesabı üzerinden sunuyor.",
-    "body": [
-      "Dubai İkamet ve Yabancılar İşleri Genel Müdürlüğü (GDRFA Dubai), oturum izni (residence permit) yenileme ve iptal işlemlerini 7 Aralık 2026'dan itibaren WhatsApp üzerinden de sunmaya başladı. Hizmet ilk aşamada kurumun resmi WhatsApp hesabından veriliyor.",
-      "İşlem kısa bir doğrulama adımıyla başlıyor. Ardından kurumun dijital asistanı Salama ile sohbet ekranı açılıyor ve yenileme ya da iptal seçeneklerinden birini seçiyorsun. Kuruma göre tüm süreç yaklaşık bir dakika sürüyor.",
-      "İpucu: Yalnızca GDRFA'nın resmi kanallarında ilan ettiği WhatsApp numarasını kullan, kişisel bilgilerini başka hesaplarla paylaşma. Ücretler ve uygunluk koşulları için GDRFA'nın resmi sitesine ya da Dubai Now uygulamasına göz at."
-    ],
-    "image": "https://d8j0ntlcm91z4.cloudfront.net/user_2wC5SBsajZjVfypT6j64QkMJsx4/hf_20261209_022848_6f6882da-0b62-4f99-9dc5-0f038e0face9.png",
-    "source": "Khaleej Times",
-    "url": "https://www.khaleejtimes.com/uae/new-gdrfa-dubai-service-renew-cancel-residency-via-whatsapp-december-7"
-  },
-  "items": [
-    {
-      "slug": "al-maktoum-koprusu-yeni-acilis-gunleri-14-aralik",
-      "tag": "Ulaşım",
-      "title": "Al Maktoum Köprüsü 14 Aralık'tan itibaren pazartesi ve cuma geceleri açılıyor",
-      "text": "Köprü, deniz trafiği için artık pazar ve perşembe yerine pazartesi ve cuma geceleri 01:00-05:00 arasında kaldırılacak.",
-      "body": [
-        "RTA'nın duyurusuna göre Dubai Creek üzerindeki Al Maktoum Köprüsü, 14 Aralık 2026 Pazartesi'den itibaren deniz trafiği için pazar ve perşembe yerine pazartesi ve cuma günleri kaldırılacak.",
-        "Köprü bu günlerde gece 01:00 ile 05:00 arasında araç trafiğine kapalı olacak. Ramazan ayında bu saatler 02:00-06:00 olarak uygulanıyor.",
-        "İpucu: Pazartesi ya da cuma gecesi Deira ile Bur Dubai arasında geçeceksen yolculuğunu önceden planla ve Creek'i geçen diğer köprüleri kullan."
-      ],
-      "image": "https://d8j0ntlcm91z4.cloudfront.net/user_2wC5SBsajZjVfypT6j64QkMJsx4/hf_20261209_022846_9755363e-aff4-4214-a8e9-0b935ad31e88.png",
-      "source": "RTA",
-      "url": "https://www.rta.ae/wps/portal/rta/ae/home/news-and-media/all-news/NewsDetails/raising-al-maktoum-bridge-for-marine-traffic-on-mondays-and-fridays-starting-14-december-2026"
-    },
-    {
-      "slug": "guggenheim-abu-dhabi-11-aralikta-aciliyor",
-      "tag": "Yeni",
-      "title": "Guggenheim Abu Dhabi 11 Aralık'ta kapılarını açıyor",
-      "text": "Saadiyat Adası'ndaki Frank Gehry imzalı müzede genel giriş 70 dirhem; 18 yaş altı ziyaretçilere giriş ücretsiz.",
-      "body": [
-        "Abu Dhabi'nin Saadiyat Kültür Bölgesi'ndeki Guggenheim Abu Dhabi, 11 Aralık 2026'da ziyaretçilere açılıyor. Frank Gehry'nin tasarladığı müzede 28 galeri bulunuyor.",
-        "Genel giriş ücreti 70 dirhem. 18 yaş altı ziyaretçiler, 60 yaş ve üzeri BAE vatandaşları ve sakinleri, kararlılık sahibi bireyler (People of Determination) ve BAE'deki üniversitelerin öğrencileri ücretsiz giriyor. Öğrencilerin kimlikleriyle biletlerini ziyaret günü gişeden alması gerekiyor.",
-        "İpucu: Dubai'den arabayla yaklaşık 1,5 saat. Hafta sonu gideceksen biletini müzenin resmi sitesinden önceden kontrol et; aynı gün Saadiyat'taki diğer müzeleri de programına ekleyebilirsin."
-      ],
-      "image": "https://d8j0ntlcm91z4.cloudfront.net/user_2wC5SBsajZjVfypT6j64QkMJsx4/hf_20261209_022848_0b6d5621-e184-48f0-8595-8132e4989748.png",
-      "source": "Khaleej Times",
-      "url": "https://www.khaleejtimes.com/uae/guggenheim-abu-dhabi-museum-tickets-available-december-11-2026-opening"
-    },
-    {
-      "slug": "yilbasi-gecesi-rta-tekne-turlari-2027",
-      "tag": "Takvim",
-      "title": "Yılbaşı gecesi havai fişekleri tekneden izle",
-      "text": "RTA, 31 Aralık gecesi Dubai Ferry, abra ve su taksileriyle havai fişek manzaralı özel turlar düzenliyor.",
-      "body": [
-        "RTA, yılbaşı gecesi için özel deniz turlarını yeniden düzenliyor. 31 Aralık 2026 gecesi Dubai Ferry tekneleri, abralar ve su taksileri kutlama noktalarının manzarasını sunan rotalarda sefer yapacak.",
-        "Duyuru tarihinde fiyatlar ve kalkış saatleri henüz açıklanmamıştı. Rezervasyon ve bilgi için RTA'nın deniz ulaşımı rezervasyon adresi marinebooking@rta.ae kullanılıyor.",
-        "İpucu: Yılbaşı gecesi Downtown çevresinde yollar erken kapanıyor. Tekne turu düşünüyorsan yerler sınırlı olduğu için rezervasyonu erkenden yap."
-      ],
-      "image": "https://d8j0ntlcm91z4.cloudfront.net/user_2wC5SBsajZjVfypT6j64QkMJsx4/hf_20261209_022931_db361b72-8cc3-4497-92fb-6981ee36e4f2.png",
-      "source": "The National",
-      "url": "https://www.thenationalnews.com/lifestyle/things-to-do/2026/11/26/dubais-rta-brings-back-new-years-eve-cruises-with-front-row-views-of-fireworks/"
-    },
-    {
-      "slug": "dubai-creek-gun-batimi-feribot-turu-fr3",
-      "tag": "Etkinlik",
-      "title": "Dubai Creek'te her gün gün batımı feribot turu",
-      "text": "Dubai Ferry FR3 kış turu her gün 16:30'da Al Ghubaiba istasyonundan kalkıyor; bilet 50 dirhemden başlıyor.",
-      "body": [
-        "RTA'nın kış sezonu için başlattığı Dubai Ferry FR3 turu, her gün saat 16:30'da Bur Dubai'deki Al Ghubaiba Deniz Ulaşımı İstasyonu'ndan kalkıyor. Gidiş-dönüş tur boyunca Dubai Creek boyunca gün batımını ve ışıklandırılmış şehir manzarasını izleyebiliyorsun.",
-        "Kişi başı bilet Silver Class'ta 50, Gold Class'ta 75 dirhem. İki yetişkin ve iki çocuk için aile paketi Silver'da 140, Gold'da 210 dirhem. 2-10 yaş arası çocuklara bireysel biletlerde yüzde 50 indirim var, 2 yaş altı ücretsiz. Tekneler klimalı ve 98 yolcu kapasiteli.",
-        "İpucu: Misafirlerin geldiğinde Eski Dubai'yi görmenin rahat ve uygun fiyatlı bir yolu. İstasyona Al Ghubaiba metro durağından yürüyerek ulaşabilirsin."
-      ],
-      "image": "https://d8j0ntlcm91z4.cloudfront.net/user_2wC5SBsajZjVfypT6j64QkMJsx4/hf_20261209_022847_da5ad84c-3999-47f2-873e-f2d3a07438a7.png",
-      "source": "The National",
-      "url": "https://www.thenationalnews.com/lifestyle/things-to-do/2026/11/26/dubais-rta-brings-back-new-years-eve-cruises-with-front-row-views-of-fireworks/"
-    },
-    {
-      "slug": "sheikh-rashid-road-kapasite-yuzde-25-artti",
-      "tag": "Ulaşım",
-      "title": "Sheikh Rashid Road'da kapasite yüzde 25 arttı",
-      "text": "RTA, Grand Hyatt yakınında Al Garhoud'dan Oud Metha yönüne beşinci şerit ekledi; saatlik kapasite 8.000'den 10.000 araca çıktı.",
-      "body": [
-        "RTA, Bur Dubai'deki Sheikh Rashid Road üzerinde, Grand Hyatt Dubai yakınında trafik iyileştirmelerini tamamladı. Al Garhoud'dan Oud Metha yönüne giden trafik için 250 metrelik bir bölüme beşinci şerit eklendi.",
-        "Düzenlemeyle bu yöndeki kapasite saatte 8.000 araçtan 10.000 araca, yani yüzde 25 arttı. Servis yolunun giriş ve çıkışındaki şerit çakışmaları kaldırıldı, yeni bir otobüs durağı yapıldı ve yaya kaldırımları yenilendi.",
-        "İpucu: Sabah ve akşam yoğun saatlerde Garhoud'dan Oud Metha ve Bur Dubai'ye geçişin daha akıcı olacak. Otobüs kullanıyorsan durağın yerinin değiştiğini unutma."
-      ],
-      "image": "https://d8j0ntlcm91z4.cloudfront.net/user_2wC5SBsajZjVfypT6j64QkMJsx4/hf_20261209_022847_20da8100-b058-4dc4-8664-0acc5dddc123.png",
-      "source": "RTA",
-      "url": "https://www.rta.ae/wps/portal/rta/ae/home/news-and-media/all-news/NewsDetails/improvements-on-sheikh-rashid-road-to-ensure-smoother-traffic-flow-and-raise-the-capacity-by-25"
-    }
+ "date": "2026-12-09",
+ "dateLabel": "9 Aralık 2026, Çarşamba",
+ "greeting": "Günaydın! Oturum izni işlemlerinden hafta sonu planına, bugün işine yarayacak bilgiler burada.",
+ "banner": {
+  "slug": "dubai-oturum-izni-whatsapp-ile-yenileme",
+  "tag": "Rehber",
+  "title": "Oturum iznini WhatsApp'tan nasıl yenilersin?",
+  "text": "GDRFA Dubai'nin resmi WhatsApp hesabından oturum izni yenileme ve iptal işlemi yapılabiliyor. Adım adım nasıl yapılır, burada.",
+  "body": [
+   "Oturum izni (residence permit) yenileme ve iptal işlemlerini 7 Aralık 2026'dan itibaren GDRFA Dubai'nin resmi WhatsApp hesabından da yapabilirsin.",
+   "İşlem kısa bir doğrulama adımıyla başlıyor. Ardından kurumun dijital asistanı Salama ile sohbet ekranı açılıyor ve yenileme ya da iptal seçeneklerinden birini seçiyorsun. Kuruma göre tüm süreç yaklaşık bir dakika sürüyor.",
+   "İpucu: Yalnızca GDRFA'nın resmi kanallarında ilan ettiği WhatsApp numarasını kullan, kişisel bilgilerini başka hesaplarla paylaşma. Ücretler ve uygunluk koşulları için GDRFA'nın resmi sitesine ya da Dubai Now uygulamasına göz at."
   ],
-  "upcoming": [
-    {"date": "11 Aralık", "title": "Guggenheim Abu Dhabi açılıyor"},
-    {"date": "14 Aralık", "title": "Al Maktoum Köprüsü'nde yeni açılış günleri"},
-    {"date": "31 Aralık", "title": "Yılbaşı gecesi"},
-    {"date": "1 Ocak", "title": "Resmi tatil (3 günlük hafta sonu)"},
-    {"date": "17 Ocak'a kadar", "title": "Dubai Shopping Festival"}
-  ]
+  "image": "https://d8j0ntlcm91z4.cloudfront.net/user_2wC5SBsajZjVfypT6j64QkMJsx4/hf_20261209_022848_6f6882da-0b62-4f99-9dc5-0f038e0face9.png",
+  "source": "Khaleej Times",
+  "url": "https://www.khaleejtimes.com/uae/new-gdrfa-dubai-service-renew-cancel-residency-via-whatsapp-december-7"
+ },
+ "items": [
+  {
+   "slug": "al-maktoum-koprusu-yeni-acilis-gunleri-14-aralik",
+   "tag": "Ulaşım",
+   "title": "Al Maktoum Köprüsü gece saatleri: 14 Aralık'tan itibaren",
+   "text": "Köprü 14 Aralık'tan itibaren pazartesi ve cuma geceleri 01:00-05:00 arasında deniz trafiğine açılıyor. O saatlerde hangi güzergâhı kullanırsın, burada.",
+   "body": [
+    "Dubai Creek üzerindeki Al Maktoum Köprüsü, 14 Aralık 2026 Pazartesi'den itibaren deniz trafiği için pazar ve perşembe yerine pazartesi ve cuma geceleri kaldırılıyor (RTA).",
+    "Köprü bu günlerde gece 01:00 ile 05:00 arasında araç trafiğine kapalı olacak. Ramazan ayında bu saatler 02:00-06:00 olarak uygulanıyor.",
+    "İpucu: Pazartesi ya da cuma gecesi Deira ile Bur Dubai arasında geçeceksen yolculuğunu önceden planla ve Creek'i geçen diğer köprüleri kullan."
+   ],
+   "image": "https://d8j0ntlcm91z4.cloudfront.net/user_2wC5SBsajZjVfypT6j64QkMJsx4/hf_20261209_022846_9755363e-aff4-4214-a8e9-0b935ad31e88.png",
+   "source": "RTA",
+   "url": "https://www.rta.ae/wps/portal/rta/ae/home/news-and-media/all-news/NewsDetails/raising-al-maktoum-bridge-for-marine-traffic-on-mondays-and-fridays-starting-14-december-2026"
+  },
+  {
+   "slug": "guggenheim-abu-dhabi-11-aralikta-aciliyor",
+   "tag": "Mekân",
+   "title": "Guggenheim Abu Dhabi'ye nasıl gidilir, bilet ne kadar?",
+   "text": "Saadiyat Adası'ndaki müze 11 Aralık'ta açılıyor; genel giriş 70 dirhem, 18 yaş altına ücretsiz. Dubai'den nasıl gidilir, burada.",
+   "body": [
+    "Abu Dhabi'nin Saadiyat Kültür Bölgesi'ndeki Guggenheim Abu Dhabi, 11 Aralık 2026'da ziyaretçilere açılıyor. Frank Gehry'nin tasarladığı müzede 28 galeri bulunuyor.",
+    "Genel giriş ücreti 70 dirhem. 18 yaş altı ziyaretçiler, 60 yaş ve üzeri BAE vatandaşları ve sakinleri, kararlılık sahibi bireyler (People of Determination) ve BAE'deki üniversitelerin öğrencileri ücretsiz giriyor. Öğrencilerin kimlikleriyle biletlerini ziyaret günü gişeden alması gerekiyor.",
+    "İpucu: Dubai'den arabayla yaklaşık 1,5 saat. Hafta sonu gideceksen biletini müzenin resmi sitesinden önceden kontrol et; aynı gün Saadiyat'taki diğer müzeleri de programına ekleyebilirsin."
+   ],
+   "image": "https://d8j0ntlcm91z4.cloudfront.net/user_2wC5SBsajZjVfypT6j64QkMJsx4/hf_20261209_022848_0b6d5621-e184-48f0-8595-8132e4989748.png",
+   "source": "Khaleej Times",
+   "url": "https://www.khaleejtimes.com/uae/guggenheim-abu-dhabi-museum-tickets-available-december-11-2026-opening"
+  },
+  {
+   "slug": "yilbasi-gecesi-rta-tekne-turlari-2027",
+   "tag": "Etkinlik",
+   "title": "Yılbaşı havai fişeklerini tekneden izle: nasıl rezervasyon yapılır",
+   "text": "RTA, 31 Aralık gecesi Dubai Ferry, abra ve su taksileriyle havai fişek manzaralı özel turlar düzenliyor.",
+   "body": [
+    "RTA, yılbaşı gecesi için özel deniz turlarını yeniden düzenliyor. 31 Aralık 2026 gecesi Dubai Ferry tekneleri, abralar ve su taksileri kutlama noktalarının manzarasını sunan rotalarda sefer yapacak.",
+    "Fiyat ve kalkış saatlerini öğrenmek ve rezervasyon yapmak için RTA'nın deniz ulaşımı adresine yaz: marinebooking@rta.ae.",
+    "İpucu: Yılbaşı gecesi Downtown çevresinde yollar erken kapanıyor. Tekne turu düşünüyorsan yerler sınırlı olduğu için rezervasyonu erkenden yap."
+   ],
+   "image": "https://d8j0ntlcm91z4.cloudfront.net/user_2wC5SBsajZjVfypT6j64QkMJsx4/hf_20261209_022931_db361b72-8cc3-4497-92fb-6981ee36e4f2.png",
+   "source": "The National",
+   "url": "https://www.thenationalnews.com/lifestyle/things-to-do/2026/11/26/dubais-rta-brings-back-new-years-eve-cruises-with-front-row-views-of-fireworks/"
+  },
+  {
+   "slug": "dubai-creek-gun-batimi-feribot-turu-fr3",
+   "tag": "Etkinlik",
+   "title": "Dubai Creek'te gün batımı feribot turu: saat ve bilet",
+   "text": "Dubai Ferry FR3 kış turu her gün 16:30'da Al Ghubaiba istasyonundan kalkıyor; bilet 50 dirhemden başlıyor.",
+   "body": [
+    "Dubai Ferry FR3 kış turu her gün saat 16:30'da Bur Dubai'deki Al Ghubaiba Deniz Ulaşımı İstasyonu'ndan kalkıyor. Tur boyunca Dubai Creek'te gün batımını ve ışıklandırılmış şehir manzarasını izleyebilirsin.",
+    "Kişi başı bilet Silver Class'ta 50, Gold Class'ta 75 dirhem. İki yetişkin ve iki çocuk için aile paketi Silver'da 140, Gold'da 210 dirhem. 2-10 yaş arası çocuklara bireysel biletlerde yüzde 50 indirim var, 2 yaş altı ücretsiz. Tekneler klimalı ve 98 yolcu kapasiteli.",
+    "İpucu: Misafirlerin geldiğinde Eski Dubai'yi görmenin rahat ve uygun fiyatlı bir yolu. İstasyona Al Ghubaiba metro durağından yürüyerek ulaşabilirsin."
+   ],
+   "image": "https://d8j0ntlcm91z4.cloudfront.net/user_2wC5SBsajZjVfypT6j64QkMJsx4/hf_20261209_022847_da5ad84c-3999-47f2-873e-f2d3a07438a7.png",
+   "source": "The National",
+   "url": "https://www.thenationalnews.com/lifestyle/things-to-do/2026/11/26/dubais-rta-brings-back-new-years-eve-cruises-with-front-row-views-of-fireworks/"
+  },
+  {
+   "slug": "sheikh-rashid-road-kapasite-yuzde-25-artti",
+   "tag": "Ulaşım",
+   "title": "Sheikh Rashid Road'da Oud Metha yönüne daha rahat geçiş",
+   "text": "RTA, Grand Hyatt yakınında Al Garhoud'dan Oud Metha yönüne beşinci şerit ekledi; saatlik kapasite 8.000'den 10.000 araca çıktı.",
+   "body": [
+    "RTA, Bur Dubai'deki Sheikh Rashid Road üzerinde, Grand Hyatt Dubai yakınında trafik iyileştirmelerini tamamladı. Al Garhoud'dan Oud Metha yönüne giden trafik için 250 metrelik bir bölüme beşinci şerit eklendi.",
+    "Düzenlemeyle bu yöndeki kapasite saatte 8.000 araçtan 10.000 araca, yani yüzde 25 arttı. Servis yolunun giriş ve çıkışındaki şerit çakışmaları kaldırıldı, yeni bir otobüs durağı yapıldı ve yaya kaldırımları yenilendi.",
+    "İpucu: Sabah ve akşam yoğun saatlerde Garhoud'dan Oud Metha ve Bur Dubai'ye geçişin daha akıcı olacak. Otobüs kullanıyorsan durağın yerinin değiştiğini unutma."
+   ],
+   "image": "https://d8j0ntlcm91z4.cloudfront.net/user_2wC5SBsajZjVfypT6j64QkMJsx4/hf_20261209_022847_20da8100-b058-4dc4-8664-0acc5dddc123.png",
+   "source": "RTA",
+   "url": "https://www.rta.ae/wps/portal/rta/ae/home/news-and-media/all-news/NewsDetails/improvements-on-sheikh-rashid-road-to-ensure-smoother-traffic-flow-and-raise-the-capacity-by-25"
+  }
+ ],
+ "upcoming": [
+  {
+   "date": "11 Aralık",
+   "title": "Guggenheim Abu Dhabi açılıyor"
+  },
+  {
+   "date": "14 Aralık",
+   "title": "Al Maktoum Köprüsü'nde yeni açılış günleri"
+  },
+  {
+   "date": "31 Aralık",
+   "title": "Yılbaşı gecesi"
+  },
+  {
+   "date": "1 Ocak",
+   "title": "Resmi tatil (3 günlük hafta sonu)"
+  },
+  {
+   "date": "17 Ocak'a kadar",
+   "title": "Dubai Shopping Festival"
+  }
+ ]
 }

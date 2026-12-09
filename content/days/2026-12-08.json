@@ -1,93 +1,105 @@
 {
-  "date": "2026-12-08",
-  "dateLabel": "8 Aralık 2026, Salı",
-  "greeting": "Günaydın! Dubai'de bugün işine yarayacak bilgileri senin için tek yerde topladık.",
-  "banner": {
-    "slug": "dubai-shopping-festival-basladi",
-    "tag": "Etkinlik",
-    "title": "Dubai Shopping Festival başladı",
-    "text": "32. Dubai Shopping Festival 17 Ocak 2027'ye kadar sürüyor. Her gece iki drone gösterisi ve Nessnass Beach'te ücretsiz yemek festivali var.",
-    "body": [
-      "Dubai'nin en büyük alışveriş ve eğlence festivali Dubai Shopping Festival 32. kez kapılarını açtı. Festival 4 Aralık 2026'da başladı ve 17 Ocak 2027'ye kadar sürecek.",
-      "Festival boyunca her gece iki drone gösterisi yapılıyor. Nessnass Beach'teki yemek festivaline giriş ücretsiz. Mağazalarda indirimler ve çekilişler de festival süresince devam ediyor.",
-      "Gösteri saatleri ve programdaki değişiklikler için festivalin resmi duyurularını takip etmeni öneririz."
-    ],
-    "image": "https://d8j0ntlcm91z4.cloudfront.net/user_2wC5SBsajZjVfypT6j64QkMJsx4/hf_20261208_172523_1cb1b40f-4e62-4318-aeab-0aa9f05ca530.png",
-    "source": "Khaleej Times",
-    "url": "https://www.khaleejtimes.com/dubai-shopping-festival-2026-dates-events-guide"
-  },
-  "items": [
-    {
-      "slug": "dubaide-kira-artik-aylik-odenebiliyor",
-      "tag": "Bilgi",
-      "title": "Dubai'de kira artık aylık ödenebiliyor",
-      "text": "Yeni uygulamayla bireysel konut kiracıları kirayı aylık taksitlerle ödeyebiliyor, ev sahibi ise kiranın tamamını peşin alıyor. Yeni Ejari kayıtları ve uygun sözleşme yenilemelerinde geçerli; uygun bir Emirates NBD kredi kartı gerekiyor.",
-      "body": [
-        "Dubai'de konut kiracıları için yeni bir ödeme seçeneği devreye girdi. Bireysel kiracılar yıllık kirayı artık aylık taksitlerle ödeyebiliyor.",
-        "Sistemde ev sahibi kiranın tamamını peşin alıyor, kiracı ise tutarı aylara bölerek ödüyor. Bu sayede yıllık tek çek ya da birkaç çek verme zorunluluğu ortadan kalkıyor.",
-        "Uygulama yeni Ejari kayıtlarında ve koşulları uyan sözleşme yenilemelerinde geçerli. Kullanmak için uygun bir Emirates NBD kredi kartı gerekiyor. Sözleşmeni yenilemeden önce emlakçına ya da bankana bu seçeneği sorabilirsin."
-      ],
-      "image": "https://d8j0ntlcm91z4.cloudfront.net/user_2wC5SBsajZjVfypT6j64QkMJsx4/hf_20261208_172523_fd94b2cd-01b0-48b9-bdc3-fcf81e1c6bd3.png",
-      "source": "Gulf Business",
-      "url": "https://gulfbusiness.com/en/2026/dubai/dubai-launches-monthly-rent-payment-initiative-for-residential-tenants/"
-    },
-    {
-      "slug": "yeni-yila-3-gunluk-hafta-sonuyla-giriyoruz",
-      "tag": "Tatil",
-      "title": "Yeni yıla 3 günlük hafta sonuyla giriyoruz",
-      "text": "1 Ocak 2027 Cuma resmi tatil. Yılın ilk iş günü 4 Ocak Pazartesi olacak.",
-      "body": [
-        "1 Ocak 2027 Cuma günü yılbaşı nedeniyle resmi tatil. Cumartesi ve Pazar ile birleşince BAE'de yaşayanlar yeni yıla 3 günlük bir hafta sonuyla giriyor.",
-        "Yılın ilk iş günü 4 Ocak Pazartesi. Özel sektörde tatil günleri şirket politikasına göre değişebilir, kendi işyerinin duyurusunu kontrol et."
-      ],
-      "image": "https://d8j0ntlcm91z4.cloudfront.net/user_2wC5SBsajZjVfypT6j64QkMJsx4/hf_20261208_172522_8ca73e35-56a9-4b40-9c23-77ee1eafcf60.png",
-      "source": "The National",
-      "url": "https://thenationalnews.com/news/uae/2026/08/12/uae-residents-to-ring-in-2027-with-three-day-weekend-as-holiday-dates-revealed"
-    },
-    {
-      "slug": "dubai-creeke-4-yeni-abra-geldi",
-      "tag": "Yeni",
-      "title": "Dubai Creek'e 4 yeni abra geldi",
-      "text": "RTA, deniz ulaşımı ağına en güncel tasarımla üretilmiş dört yeni nesil geleneksel abra ekledi.",
-      "body": [
-        "Dubai Yollar ve Ulaşım İdaresi (RTA), deniz ulaşımı filosuna dört yeni nesil geleneksel abra ekledi. Yeni tekneler geleneksel görünümü koruyan güncel bir tasarımla üretildi.",
-        "Abralar Dubai Creek'in iki yakası arasında, eski çarşılar bölgesinde en pratik ve en keyifli ulaşım yollarından biri. Henüz binmediysen Deira ile Bur Dubai arasındaki kısa yolculuğu denemeni öneririz."
-      ],
-      "image": "https://d8j0ntlcm91z4.cloudfront.net/user_2wC5SBsajZjVfypT6j64QkMJsx4/hf_20261208_172525_3860940d-24a7-4c2a-948a-6b717a9b2961.png",
-      "source": "RTA",
-      "url": "https://www.rta.ae/wps/portal/rta/ae/home/news-and-media/all-news"
-    },
-    {
-      "slug": "palm-jumeirahya-iki-yeni-yaya-koprusu",
-      "tag": "Ulaşım",
-      "title": "Palm Jumeirah'a iki yeni yaya köprüsü",
-      "text": "RTA ve Dubai Holding Community Management, Palm Jumeirah'ta iki yeni yaya köprüsünün yapımına başladı.",
-      "body": [
-        "RTA ile Dubai Holding Community Management, Palm Jumeirah'ta iki yeni yaya köprüsünün yapımına başladı.",
-        "Köprüler tamamlandığında Palm'da yürüyerek ulaşım kolaylaşacak. Çalışma süresince bölgedeki bazı yaya yollarında geçici yönlendirmeler olabilir."
-      ],
-      "image": "https://d8j0ntlcm91z4.cloudfront.net/user_2wC5SBsajZjVfypT6j64QkMJsx4/hf_20261208_172523_616bf703-d1d5-4dce-8813-e801cd2252aa.png",
-      "source": "RTA",
-      "url": "https://www.rta.ae/wps/portal/rta/ae/home/news-and-media/all-news"
-    },
-    {
-      "slug": "dubai-2027-etkinlik-takvimi-aciklandi",
-      "tag": "Takvim",
-      "title": "Dubai 2027 etkinlik takvimi açıklandı",
-      "text": "2027'de 19 festival ve etkinlik var. Dubai Summer Surprises 1 Temmuz - 29 Ağustos 2027 tarihlerinde yapılacak.",
-      "body": [
-        "Dubai, 2027 yılının alışveriş ve etkinlik takvimini açıkladı. Takvimde yıl boyunca 19 festival ve etkinlik yer alıyor.",
-        "Yazın en büyük etkinliği Dubai Summer Surprises 1 Temmuz - 29 Ağustos 2027 tarihleri arasında yapılacak. Tatil planını erkenden yapıyorsan bu tarihleri not etmeye değer."
-      ],
-      "image": "https://d8j0ntlcm91z4.cloudfront.net/user_2wC5SBsajZjVfypT6j64QkMJsx4/hf_20261208_172521_e4d104d9-e525-4ee9-b80f-82700d8eff5b.png",
-      "source": "WAM",
-      "url": "https://www.wam.ae/en/article/c3kz7md-dubai-unveils-its-2027-retail-calendar"
-    }
+ "date": "2026-12-08",
+ "dateLabel": "8 Aralık 2026, Salı",
+ "greeting": "Günaydın! Dubai'de bugün işine yarayacak bilgileri senin için tek yerde topladık.",
+ "banner": {
+  "slug": "dubai-shopping-festival-basladi",
+  "tag": "Etkinlik",
+  "title": "Dubai Shopping Festival rehberi: 17 Ocak'a kadar",
+  "text": "32. Dubai Shopping Festival 17 Ocak 2027'ye kadar sürüyor. Her gece iki drone gösterisi ve Nessnass Beach'te ücretsiz yemek festivali var; nereye, ne zaman gidilir, burada.",
+  "body": [
+   "Dubai Shopping Festival bu yıl 32. kez düzenleniyor: 4 Aralık 2026 - 17 Ocak 2027 arasında Dubai'nin dört bir yanında alışveriş indirimleri ve ücretsiz etkinlikler var.",
+   "Festival boyunca her gece iki drone gösterisi yapılıyor. Nessnass Beach'teki yemek festivaline giriş ücretsiz. Mağazalarda indirimler ve çekilişler de festival süresince devam ediyor.",
+   "Gösteri saatleri değişebilir; gitmeden önce festivalin resmi programına bak."
   ],
-  "upcoming": [
-    {"date": "17 Ocak'a kadar", "title": "Dubai Shopping Festival"},
-    {"date": "31 Aralık", "title": "Yılbaşı gecesi"},
-    {"date": "1 Ocak", "title": "Resmi tatil (3 günlük hafta sonu)"},
-    {"date": "~8 Şubat", "title": "Ramazan'ın başlaması bekleniyor"}
-  ]
+  "image": "https://d8j0ntlcm91z4.cloudfront.net/user_2wC5SBsajZjVfypT6j64QkMJsx4/hf_20261208_172523_1cb1b40f-4e62-4318-aeab-0aa9f05ca530.png",
+  "source": "Khaleej Times",
+  "url": "https://www.khaleejtimes.com/dubai-shopping-festival-2026-dates-events-guide"
+ },
+ "items": [
+  {
+   "slug": "dubaide-kira-artik-aylik-odenebiliyor",
+   "tag": "Rehber",
+   "title": "Dubai'de kirayı aylık ödemek: nasıl yapılır?",
+   "text": "Bireysel konut kiracıları artık kirayı aylık taksitlerle ödeyebiliyor. Nasıl başvurulur, ev sahibi ne alır, adım adım burada.",
+   "body": [
+    "Dubai'de konut kiracıları için yeni bir ödeme seçeneği devreye girdi. Bireysel kiracılar yıllık kirayı artık aylık taksitlerle ödeyebiliyor.",
+    "Sistemde ev sahibi kiranın tamamını peşin alıyor, kiracı ise tutarı aylara bölerek ödüyor. Bu sayede yıllık tek çek ya da birkaç çek verme zorunluluğu ortadan kalkıyor.",
+    "Uygulama yeni Ejari kayıtlarında ve koşulları uyan sözleşme yenilemelerinde geçerli. Kullanmak için uygun bir Emirates NBD kredi kartı gerekiyor. Sözleşmeni yenilemeden önce emlakçına ya da bankana bu seçeneği sorabilirsin."
+   ],
+   "image": "https://d8j0ntlcm91z4.cloudfront.net/user_2wC5SBsajZjVfypT6j64QkMJsx4/hf_20261208_172523_fd94b2cd-01b0-48b9-bdc3-fcf81e1c6bd3.png",
+   "source": "Gulf Business",
+   "url": "https://gulfbusiness.com/en/2026/dubai/dubai-launches-monthly-rent-payment-initiative-for-residential-tenants/"
+  },
+  {
+   "slug": "yeni-yila-3-gunluk-hafta-sonuyla-giriyoruz",
+   "tag": "Tatil",
+   "title": "Yılbaşı uzun hafta sonunu planla: 1-3 Ocak",
+   "text": "1 Ocak 2027 Cuma resmi tatil, yılın ilk iş günü 4 Ocak Pazartesi. Üç günlük hafta sonu için plan önerileri burada.",
+   "body": [
+    "1 Ocak 2027 Cuma günü yılbaşı nedeniyle resmi tatil. Cumartesi ve Pazar ile birleşince BAE'de yaşayanlar yeni yıla 3 günlük bir hafta sonuyla giriyor.",
+    "Yılın ilk iş günü 4 Ocak Pazartesi. Özel sektörde tatil günleri şirket politikasına göre değişebilir, kendi işyerinin duyurusunu kontrol et."
+   ],
+   "image": "https://d8j0ntlcm91z4.cloudfront.net/user_2wC5SBsajZjVfypT6j64QkMJsx4/hf_20261208_172522_8ca73e35-56a9-4b40-9c23-77ee1eafcf60.png",
+   "source": "The National",
+   "url": "https://thenationalnews.com/news/uae/2026/08/12/uae-residents-to-ring-in-2027-with-three-day-weekend-as-holiday-dates-revealed"
+  },
+  {
+   "slug": "dubai-creeke-4-yeni-abra-geldi",
+   "tag": "Ulaşım",
+   "title": "Dubai Creek'te abra ile karşıya geçmek: rehber",
+   "text": "Dubai Creek'te abra hattına dört yeni nesil geleneksel abra eklendi. Abraya nereden binilir, ücret ne kadar, burada.",
+   "body": [
+    "Dubai Yollar ve Ulaşım İdaresi (RTA), deniz ulaşımı filosuna dört yeni nesil geleneksel abra ekledi. Yeni tekneler geleneksel görünümü koruyan güncel bir tasarımla üretildi.",
+    "Abralar Dubai Creek'in iki yakası arasında, eski çarşılar bölgesinde en pratik ve en keyifli ulaşım yollarından biri. Henüz binmediysen Deira ile Bur Dubai arasındaki kısa yolculuğu denemeni öneririz."
+   ],
+   "image": "https://d8j0ntlcm91z4.cloudfront.net/user_2wC5SBsajZjVfypT6j64QkMJsx4/hf_20261208_172525_3860940d-24a7-4c2a-948a-6b717a9b2961.png",
+   "source": "RTA",
+   "url": "https://www.rta.ae/wps/portal/rta/ae/home/news-and-media/all-news"
+  },
+  {
+   "slug": "palm-jumeirahya-iki-yeni-yaya-koprusu",
+   "tag": "Ulaşım",
+   "title": "Palm Jumeirah'ta yürüyerek ulaşım: yeni yaya köprüleri",
+   "text": "Palm Jumeirah'ta iki yeni yaya köprüsü yapılıyor. Köprüler bitince hangi bölgeler yürüyerek bağlanacak, şimdilik nasıl geçersin, burada.",
+   "body": [
+    "Palm Jumeirah'ta RTA ve Dubai Holding Community Management'ın yaptığı iki yeni yaya köprüsü, ada içinde yürüyerek ulaşımı kolaylaştıracak.",
+    "Köprüler tamamlandığında Palm'da yürüyerek ulaşım kolaylaşacak. Çalışma süresince bölgedeki bazı yaya yollarında geçici yönlendirmeler olabilir."
+   ],
+   "image": "https://d8j0ntlcm91z4.cloudfront.net/user_2wC5SBsajZjVfypT6j64QkMJsx4/hf_20261208_172523_616bf703-d1d5-4dce-8813-e801cd2252aa.png",
+   "source": "RTA",
+   "url": "https://www.rta.ae/wps/portal/rta/ae/home/news-and-media/all-news"
+  },
+  {
+   "slug": "dubai-2027-etkinlik-takvimi-aciklandi",
+   "tag": "Takvim",
+   "title": "2027'de Dubai'de festivaller ne zaman? Yıllık takvim",
+   "text": "2027'de 19 festival ve etkinlik var. Dubai Summer Surprises 1 Temmuz - 29 Ağustos 2027 arasında; tatilini buna göre planla.",
+   "body": [
+    "Dubai'nin 2027 alışveriş ve etkinlik takviminde yıl boyunca 19 festival ve etkinlik var. Tatilini ve alışverişini bu tarihlere göre planlayabilirsin.",
+    "Yazın en büyük etkinliği Dubai Summer Surprises 1 Temmuz - 29 Ağustos 2027 tarihleri arasında yapılacak. Tatil planını erkenden yapıyorsan bu tarihleri not etmeye değer."
+   ],
+   "image": "https://d8j0ntlcm91z4.cloudfront.net/user_2wC5SBsajZjVfypT6j64QkMJsx4/hf_20261208_172521_e4d104d9-e525-4ee9-b80f-82700d8eff5b.png",
+   "source": "WAM",
+   "url": "https://www.wam.ae/en/article/c3kz7md-dubai-unveils-its-2027-retail-calendar"
+  }
+ ],
+ "upcoming": [
+  {
+   "date": "17 Ocak'a kadar",
+   "title": "Dubai Shopping Festival"
+  },
+  {
+   "date": "31 Aralık",
+   "title": "Yılbaşı gecesi"
+  },
+  {
+   "date": "1 Ocak",
+   "title": "Resmi tatil (3 günlük hafta sonu)"
+  },
+  {
+   "date": "~8 Şubat",
+   "title": "Ramazan'ın başlaması bekleniyor"
+  }
+ ]
 }

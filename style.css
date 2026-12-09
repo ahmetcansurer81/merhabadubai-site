@@ -56,21 +56,21 @@ a:hover{text-decoration-thickness:2px}
 .ana{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:72px;padding-top:68px;padding-bottom:16px}
 .selam{font-size:20px;line-height:1.5;color:var(--gri);max-width:46ch;margin-bottom:40px}
 .bolum{font-family:var(--display);font-weight:800;font-size:40px;line-height:1;color:var(--mor);padding-bottom:16px;border-bottom:3px solid var(--mor)}
-.haber{display:grid;grid-template-columns:minmax(0,1fr) 232px;gap:28px;align-items:start;padding:30px 0;border-bottom:1px solid var(--cizgi)}
-.haber .foto{order:2;aspect-ratio:3/2;border-radius:3px;overflow:hidden;background:var(--lila)}
-.haber .foto img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
-.haber:hover .foto img{transform:scale(1.03)}
-.haber .kat{color:var(--mor);font-size:19px}
-.haber h3{font-family:var(--display);font-weight:800;font-size:32px;line-height:1.05;letter-spacing:-.2px;margin:6px 0 10px}
-.haber h3 a{color:var(--murekkep);text-decoration:none}
-.haber h3 a:hover{color:var(--mor);text-decoration:underline}
-.haber p{color:#3A3045}
+.bilgi{display:grid;grid-template-columns:minmax(0,1fr) 232px;gap:28px;align-items:start;padding:30px 0;border-bottom:1px solid var(--cizgi)}
+.bilgi .foto{order:2;aspect-ratio:3/2;border-radius:3px;overflow:hidden;background:var(--lila)}
+.bilgi .foto img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
+.bilgi:hover .foto img{transform:scale(1.03)}
+.bilgi .kat{color:var(--mor);font-size:19px}
+.bilgi h3{font-family:var(--display);font-weight:800;font-size:32px;line-height:1.05;letter-spacing:-.2px;margin:6px 0 10px}
+.bilgi h3 a{color:var(--murekkep);text-decoration:none}
+.bilgi h3 a:hover{color:var(--mor);text-decoration:underline}
+.bilgi p{color:#3A3045}
 .kaynak{margin-top:10px;font-size:15px;color:var(--gri)}
 .kaynak a{color:var(--gri)}
-.haber.one{grid-template-columns:1fr;gap:22px}
-.haber.one .foto{order:0;aspect-ratio:16/9}
-.haber.one h3{font-size:44px;max-width:20ch}
-.haber.one p{font-size:20px;max-width:58ch}
+.bilgi.one{grid-template-columns:1fr;gap:22px}
+.bilgi.one .foto{order:0;aspect-ratio:16/9}
+.bilgi.one h3{font-size:44px;max-width:20ch}
+.bilgi.one p{font-size:20px;max-width:58ch}
 .arsiv{padding:28px 0 0;color:var(--gri);font-size:16px}
 .arsiv a{margin-right:14px;white-space:nowrap}
 
@@ -191,13 +191,13 @@ footer .kucuk a{color:#8D7FA6}
   .hero p{font-size:18px}
   .selam{font-size:18px}
   .bolum{font-size:34px}
-  .haber{grid-template-columns:minmax(0,1fr) 112px;gap:16px;padding:24px 0}
-  .haber .foto{aspect-ratio:1}
-  .haber h3{font-size:25px}
-  .haber p{display:none}
-  .haber.one p{display:block;font-size:18px}
-  .haber.one h3{font-size:34px}
-  .haber.one .foto{aspect-ratio:16/9}
+  .bilgi{grid-template-columns:minmax(0,1fr) 112px;gap:16px;padding:24px 0}
+  .bilgi .foto{aspect-ratio:1}
+  .bilgi h3{font-size:25px}
+  .bilgi p{display:none}
+  .bilgi.one p{display:block;font-size:18px}
+  .bilgi.one h3{font-size:34px}
+  .bilgi.one .foto{aspect-ratio:16/9}
   .izgara,.liste .izgara{grid-template-columns:1fr;gap:28px}
   .makale,.kapak,.devam{padding:0 20px}
   .makale .ozet{font-size:19px}
@@ -311,13 +311,13 @@ footer .kucuk a{color:#8D7FA6}
 @media (max-width:620px){
   .akis{display:flex;overflow-x:auto;gap:14px;margin:18px -20px 0;padding:4px 20px 8px;scroll-snap-type:x mandatory;scroll-padding:0 20px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
   .akis::-webkit-scrollbar{display:none}
-  .akis .haber,.akis .haber.one{flex:0 0 84%;display:flex;flex-direction:column;gap:0;padding:0;border:1px solid var(--cizgi);border-radius:14px;overflow:hidden;background:#fff;scroll-snap-align:start}
-  .akis .haber .foto,.akis .haber.one .foto{order:0;aspect-ratio:16/9;border-radius:0}
-  .akis .haber>div{padding:14px 16px 16px;display:flex;flex-direction:column;flex:1}
-  .akis .haber .kat{font-size:15px}
-  .akis .haber h3,.akis .haber.one h3{font-size:23px;margin:4px 0 8px}
-  .akis .haber p,.akis .haber.one p{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;font-size:16px;margin:0 0 10px}
-  .akis .haber .kaynak{margin-top:auto;font-size:13px}
+  .akis .bilgi,.akis .bilgi.one{flex:0 0 84%;display:flex;flex-direction:column;gap:0;padding:0;border:1px solid var(--cizgi);border-radius:14px;overflow:hidden;background:#fff;scroll-snap-align:start}
+  .akis .bilgi .foto,.akis .bilgi.one .foto{order:0;aspect-ratio:16/9;border-radius:0}
+  .akis .bilgi>div{padding:14px 16px 16px;display:flex;flex-direction:column;flex:1}
+  .akis .bilgi .kat{font-size:15px}
+  .akis .bilgi h3,.akis .bilgi.one h3{font-size:23px;margin:4px 0 8px}
+  .akis .bilgi p,.akis .bilgi.one p{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;font-size:16px;margin:0 0 10px}
+  .akis .bilgi .kaynak{margin-top:auto;font-size:13px}
   .akis-nokta{display:flex;justify-content:center;gap:7px;padding:12px 0 4px}
   .akis-nokta i{width:7px;height:7px;border-radius:50%;background:var(--cizgi);transition:background .2s,width .2s}
   .akis-nokta i.on{width:20px;border-radius:4px;background:var(--mor)}

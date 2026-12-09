@@ -204,7 +204,7 @@ def day_page(day, all_days, guides, is_home):
         pic = picture(i.get("image"), i["title"], [480, 800, 1200] if one else [240, 480, 800],
                       "(max-width:620px) 84vw, (max-width:960px) 100vw, 740px" if one else "(max-width:620px) 84vw, 232px",
                       ratio=16/9 if one else 3/2)
-        rows.append(f"""<article class="haber{' one' if one else ''}">
+        rows.append(f"""<article class="bilgi{' one' if one else ''}">
       <a class="foto" href="/bilgi/{i['slug']}/" tabindex="-1" aria-hidden="true">{pic}</a>
       <div>
         <div class="kat">{e(i['tag'])}</div>
