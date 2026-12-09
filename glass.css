@@ -86,6 +86,10 @@
   .cam .hero .wrap{padding-top:210px;padding-bottom:20px}
   .cam .hero .icerikcam{padding:22px 20px 20px;border-radius:22px}
   .cam .bilgi{padding:14px;border-radius:18px}
+  .cam .akis .bilgi,.cam .akis .bilgi.one{padding:0;border:0;margin-top:0;border-radius:20px;overflow:hidden;background:linear-gradient(160deg,rgba(255,255,255,.72),rgba(255,255,255,.34))}
+  .cam .akis .bilgi .foto{border-radius:0}
+  .cam .akis{padding-top:10px;padding-bottom:22px}
+  .cam .akis-nokta i.on{background:var(--mor)}
   .cam .rkart{border-radius:18px}
   .cam .takip .wrap{border-radius:24px;padding-left:24px;padding-right:24px;margin:0 12px}
 }
