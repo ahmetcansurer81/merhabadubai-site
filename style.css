@@ -379,3 +379,15 @@ footer .kucuk a{color:#8D7FA6}
   .serit b{font-size:18px}
   .serit .tarih .t{display:none}
 }
+
+/* Maaş ve kira tabloları */
+.tablo-kay{overflow-x:auto;-webkit-overflow-scrolling:touch}
+.veri{width:100%;border-collapse:collapse;font-size:17px;min-width:560px}
+.veri th{text-align:left;font-family:var(--display);font-weight:600;color:var(--mor);padding:10px 12px 10px 0;border-bottom:2px solid var(--mor);white-space:nowrap}
+.veri td{padding:12px 12px 12px 0;border-bottom:1px solid var(--cizgi)}
+.veri td:nth-child(3){font-family:var(--display);font-weight:700;font-size:20px;color:var(--mor)}
+.veri tr.bos td{color:var(--gri);font-style:italic;padding:22px 0}
+.form fieldset.kutular{border:0;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:10px 22px}
+.form fieldset.kutular legend{font-weight:600;font-size:17px;margin-bottom:8px;width:100%}
+.form fieldset.kutular label{flex-direction:row;align-items:center;gap:8px;font-weight:500}
+.form fieldset.kutular input{width:18px;height:18px;accent-color:var(--mor)}

@@ -12,7 +12,7 @@ Kural: her yeni rehber tek bir ana sorguya odaklanır, başlık ve H1 o sorguyu 
 | 2 | dubai'de yaşam maliyeti | dubai'de yaşamak için ne kadar para lazım, dubai ev kirası ne kadar, dubai market fiyatları, dubai'de yaşamak pahalı mı | /rehber/dubaide-yasam-maliyeti/ |
 | 3 | dubai'ye taşınmak için ne gerekli | dubai'ye nasıl yerleşilir, dubai oturum izni nasıl alınır, dubai oturum izni şartları | /rehber/dubaiye-tasinmak-oturum-izni/ |
 | 4 | dubai'de iş bulmak | dubai'de iş ilanları, dubai'de çalışmak için gerekli evraklar, dil şart mı | /rehber/dubaide-is-bulmak/ |
-| 5 | dubai maaşlar ne kadar | dubai maaş ortalaması, dubai mühendis/doktor/aşçı maaşları | /rehber/dubai-maaslari/ |
+| 5 | dubai maaşlar ne kadar (→ /maaslar/ topluluk verisi, 9 Ara) | dubai maaş ortalaması, dubai mühendis/doktor/aşçı maaşları | /rehber/dubai-maaslari/ |
 | 6 | dubai'de şirket kurma maliyeti | dubai şirket kurma şartları, avantajları, free zone vs mainland | /rehber/dubaide-sirket-kurmak/ |
 | 7 | dubai'de türk ... var mı | türk bankası, türk okulu, türk marketi, türk hastanesi, türk avukat, türk telekom çekiyor mu | /rehber/dubaide-turk-kurumlari/ |
 | 8 | dubai'den ne alınır | dubaiden ne getirilir, dubai vergi iadesi nasıl alınır, dubaiden altın almak | /rehber/dubaiden-ne-alinir-vergi-iadesi/ |
@@ -32,3 +32,8 @@ Kural: her yeni rehber tek bir ana sorguya odaklanır, başlık ve H1 o sorguyu 
 
 ## Takip
 Sıralamalar content/seo/ranks.md dosyasına haftalık yazılır (Search Console bağlandıktan sonra gerçek veriyle).
+
+## Topluluk verisi sayfaları (9 Ara 2026)
+- /maaslar/ → "dubai maaşlar", "dubai maaşlar 2026", "dubai maaş ortalaması", meslek maaşları
+- /kira-fiyatlari/ → "dubai ev kirası ne kadar", "dubai ortalama ev kirası", semt kiraları
+- Veri /api/veri'den gelir (anonim, grup başına en az 3 kayıt). Pazartesi SEO günü: `curl -s https://merhabadubai.com/api/veri > content/veri_ozet.json` ile statik tabloyu güncelle (Google için), sonra build.

@@ -130,6 +130,7 @@ def layout(*, title, desc, path, body, og_img=None, jsonld=None, nav="", extra_h
   <div class="wrap">
     <img src="/logo-white.png" alt="Merhaba Dubai" width="58" height="44">
     <p class="not">Bilgiler resmi kurumlardan ve güvenilir kaynaklardan derlenir, her içerikte kaynağı yazılıdır. Önemli bir karar vermeden önce ilgili kurumun güncel duyurusunu kontrol et.</p>
+    <p class="kucuk"><a href="/maaslar/">Dubai maaşları</a> · <a href="/kira-fiyatlari/">Dubai kira fiyatları</a> · <a href="/araclar/">Hesapla</a> · <a href="/rehber/">Rehberler</a></p>
     <a href="mailto:info@merhabadubai.com">info@merhabadubai.com</a>
     <p class="kucuk">Hava durumu: Open-Meteo · Döviz kuru: <a href="https://www.exchangerate-api.com" rel="noopener">Rates by Exchange Rate API</a></p>
     <p class="kucuk">Merhaba Dubai, ACS Creative FZE LLC'nin bir markasıdır. Ajman NuVentures Centre Free Zone, lisans no. 2628915640888.</p>
@@ -583,7 +584,7 @@ def piyasa_page():
 
 
 def araclar_page():
-    body = """<section class="sayfabas"><div class="wrap"><h1>Hesapla</h1><p>Dubai'de taşınma masrafını, aylık yol ve park giderini ve ev bütçeni birkaç rakamla hesapla. Hesaplamalar tahminidir; resmi ücretler değişebilir.</p></div></section>
+    body = """<section class="sayfabas"><div class="wrap"><h1>Hesapla</h1><p>Dubai'de taşınma masrafını, aylık yol ve park giderini ve ev bütçeni birkaç rakamla hesapla. Hesaplamalar tahminidir; resmi ücretler değişebilir.</p><p>Gerçek rakamlar için: <a href="/maaslar/">Dubai maaşları</a> · <a href="/kira-fiyatlari/">Dubai kira fiyatları</a></p></div></section>
 <main class="wrap tekkolon" id="icerik">
   <section class="grup hesap" id="tasinma">
     <h2 class="bolum">Taşınma maliyeti</h2>
@@ -675,6 +676,177 @@ def araclar_page():
 VERSION = "1"
 
 
+
+# ---------- Maaş ve kira rehberi (anonim topluluk verisi, /api/veri) ----------
+VERI_MESLEK = ["Mühendislik", "Yazılım ve BT", "Satış", "Pazarlama ve medya", "Finans ve muhasebe",
+               "İnsan kaynakları ve idari işler", "Doktor", "Hemşire ve sağlık personeli", "Öğretmen ve eğitim",
+               "Otelcilik ve restoran", "Aşçı ve mutfak", "İnşaat ve saha", "Emlak", "Lojistik ve tedarik",
+               "Perakende ve mağaza", "Güzellik ve kuaför", "Şoför ve ulaşım", "Hukuk", "Tasarım ve mimarlık", "Diğer"]
+VERI_DENEYIM = ["0-2 yıl", "3-5 yıl", "6-10 yıl", "10 yıl ve üstü"]
+VERI_SEMT = ["Dubai Marina", "JLT", "JBR", "Downtown Dubai", "Business Bay", "Dubai Hills", "Al Barsha",
+             "Barsha Heights (Tecom)", "JVC", "JVT", "Dubai Sports City", "Motor City", "Arjan", "Al Furjan",
+             "Discovery Gardens", "Damac Hills", "Arabian Ranches", "Town Square", "Mirdif", "Al Nahda", "Deira",
+             "Bur Dubai", "Karama", "Silicon Oasis", "International City", "Palm Jumeirah", "Jumeirah",
+             "Al Quoz", "Dubai South", "Diğer"]
+VERI_TIP = ["Stüdyo", "1+1", "2+1", "3+1", "4+1 ve üstü", "Villa / townhouse", "Paylaşımlı oda"]
+_vo = ROOT / "content/veri_ozet.json"
+VERI_OZET = json.loads(_vo.read_text(encoding="utf-8")) if _vo.exists() else {"maas": [], "kira": [], "toplam": {"maas": 0, "kira": 0}}
+
+
+def _opts(items):
+    return "".join(f"<option>{e(i)}</option>" for i in items)
+
+
+def _fmt(n):
+    return f"{int(n):,}".replace(",", ".")
+
+
+def veri_tablo(tur):
+    rows = VERI_OZET.get(tur) or []
+    if tur == "maas":
+        head = "<tr><th>Meslek</th><th>Deneyim</th><th>Ortanca (AED/ay)</th><th>Aralık</th><th>Kayıt</th></tr>"
+    else:
+        head = "<tr><th>Semt</th><th>Ev tipi</th><th>Ortanca (AED/yıl)</th><th>Aylık karşılığı</th><th>Kayıt</th></tr>"
+    if not rows:
+        body = '<tr class="bos"><td colspan="5">Henüz yeterli veri yok. Bir grupta en az 3 kayıt olunca burada görünecek; ilk paylaşanlardan sen ol.</td></tr>'
+    elif tur == "maas":
+        body = "".join(f"<tr><td>{e(r['a'])}</td><td>{e(r['b'])}</td><td>{_fmt(r['orta'])}</td><td>{_fmt(r['alt'])} – {_fmt(r['ust'])}</td><td>{r['n']}</td></tr>" for r in rows)
+    else:
+        body = "".join(f"<tr><td>{e(r['a'])}</td><td>{e(r['b'])}</td><td>{_fmt(r['orta'])}</td><td>{_fmt(round(r['orta'] / 12))}</td><td>{r['n']}</td></tr>" for r in rows)
+    return f'<div class="tablo-kay"><table class="veri" id="veri-{tur}"><thead>{head}</thead><tbody>{body}</tbody></table></div>'
+
+
+VERI_JS = """<script>
+(function(){
+  const fmt=n=>Math.round(n).toLocaleString('tr-TR');
+  const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+  const tur=document.body.dataset.veri;
+  fetch('/api/veri').then(r=>r.json()).then(d=>{
+    const rows=d[tur]||[], tb=document.querySelector('#veri-'+tur+' tbody'), say=document.getElementById('veri-say');
+    if(say&&d.toplam) say.textContent=fmt(d.toplam[tur]||0);
+    if(!tb||!rows.length) return;
+    tb.innerHTML=rows.map(r=>tur==='maas'
+      ?`<tr><td>${esc(r.a)}</td><td>${esc(r.b)}</td><td>${fmt(r.orta)}</td><td>${fmt(r.alt)} – ${fmt(r.ust)}</td><td>${r.n}</td></tr>`
+      :`<tr><td>${esc(r.a)}</td><td>${esc(r.b)}</td><td>${fmt(r.orta)}</td><td>${fmt(r.orta/12)}</td><td>${r.n}</td></tr>`).join('');
+  }).catch(()=>{});
+  const f=document.getElementById('veri-form');
+  f.addEventListener('submit',async ev=>{
+    ev.preventDefault();
+    const d=document.getElementById('veri-durum'),b=f.querySelector('button');
+    const data=Object.fromEntries(new FormData(f));
+    f.querySelectorAll('input[type=checkbox]').forEach(c=>data[c.name]=c.checked?'1':'0');
+    b.disabled=true;d.textContent='Gönderiliyor...';
+    try{
+      const r=await fetch('/api/veri',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify(data)});
+      const j=await r.json();
+      if(j.ok){f.reset();d.textContent='Teşekkürler! Bilgin anonim olarak eklendi. Bir grupta en az 3 kayıt olunca tabloda görünür.';}
+      else d.textContent=j.error||'Gönderilemedi, tekrar dene.';
+    }catch(e){d.textContent='Bağlantı hatası, tekrar dene.';}
+    b.disabled=false;
+  });
+})();
+</script>"""
+
+MAAS_FAQ = [
+    ("Dubai'de maaşlardan vergi kesiliyor mu?", "Hayır. BAE'de çalışanların maaşından gelir vergisi kesilmez; sözleşmendeki tutar eline geçen tutardır. Vergi yükümlülüğün Türkiye'deki ikamet durumuna göre değişebilir, bunu bir mali müşavire sor."),
+    ("Dubai'de maaş teklifinde nelere bakmalıyım?", "Temel maaşı (basic) ve ek ödemeleri ayrı ayrı sor. Konut, ulaşım ve yıllık uçak bileti gibi haklar toplam maaşı büyük ölçüde değiştirir. Kıdem tazminatı temel maaş üzerinden hesaplandığı için temel maaşın oranı önemlidir."),
+    ("Dubai'de kıdem tazminatı nasıl hesaplanır?", "Özel sektörde en az bir yıl çalışan, ilk beş yıl için her yıl 21 günlük, sonraki yıllar için her yıl 30 günlük temel maaş tutarında kıdem tazminatı alır. Ayrıntılar için MOHRE'nin resmi sitesine bak."),
+    ("Bu sayfadaki maaşlar nereden geliyor?", "Dubai'de çalışan okurlarımızın anonim olarak paylaştığı bilgilerden. Bir grupta en az 3 kayıt olunca ortanca ve aralık gösterilir. Kişisel bilgi toplanmaz."),
+]
+
+KIRA_FAQ = [
+    ("Dubai'de kira nasıl ödenir?", "Kira genelde yıllık belirlenir ve 1 ile 12 arasında çekle ödenir. Çek sayısı arttıkça ev sahipleri genelde biraz daha yüksek kira ister. Sözleşme Ejari sistemine kaydedilmelidir."),
+    ("Ev tutarken kiradan başka ne ödenir?", "Genelde depozito (eşyasız evde yıllık kiranın yaklaşık %5'i, eşyalıda %10'u), emlakçı ile kiralıyorsan yaklaşık %5 komisyon ve KDV, Ejari kaydı ve DEWA bağlantı ücretleri. Ayrıca DEWA faturasına yıllık kiranın %5'i kadar belediye konut ücreti eklenir."),
+    ("Ev sahibi kirayı ne kadar artırabilir?", "Dubai'de kira artışı Dubai Land Department'ın resmi kira endeksine bağlıdır. Sözleşme yenilenmeden önce resmi endeksten evinin durumunu kontrol et; artış için ev sahibinin 90 gün önceden yazılı bildirim yapması gerekir."),
+    ("Bu sayfadaki kiralar nereden geliyor?", "Dubai'de yaşayan okurlarımızın anonim olarak paylaştığı güncel kiralardan. Bir semt ve ev tipinde en az 3 kayıt olunca ortanca gösterilir. Kişisel bilgi toplanmaz."),
+]
+
+
+def maas_page():
+    body = f"""<section class="sayfabas"><div class="wrap"><h1>Dubai maaşları</h1><p>Dubai'de çalışan Türklerin paylaştığı gerçek maaşlar: mesleğe ve deneyime göre ortanca aylık maaş. Sen de maaşını anonim paylaş, Dubai'ye gelecek olanlara yol göster.</p></div></section>
+<main class="wrap tekkolon" id="icerik">
+  <section class="grup">
+    <h2 class="bolum">Mesleğe göre maaşlar</h2>
+    {veri_tablo("maas")}
+    <p class="not">Toplam <b id="veri-say">{_fmt(VERI_OZET.get("toplam", {}).get("maas", 0))}</b> kayıt. Tutarlar aylık toplam maaştır (AED). Ortanca, kayıtların tam ortasındaki değerdir; tek tük çok yüksek ya da düşük maaşlardan etkilenmez.</p>
+  </section>
+  <section class="grup">
+    <h2 class="bolum">Maaşını anonim paylaş</h2>
+    <form class="form" id="veri-form" novalidate>
+      <input type="hidden" name="tur" value="maas">
+      <div class="ikili">
+        <label>Meslek<select name="meslek" required><option value="">Seç</option>{_opts(VERI_MESLEK)}</select></label>
+        <label>Deneyim<select name="deneyim" required><option value="">Seç</option>{_opts(VERI_DENEYIM)}</select></label>
+      </div>
+      <label>Aylık toplam maaş (AED)<input name="tutar" type="number" inputmode="numeric" min="1000" max="200000" step="100" required placeholder="Örn. 15000"></label>
+      <fieldset class="kutular"><legend>Maaşa ek olarak verilenler</legend>
+        <label><input type="checkbox" name="konut"> Konut ya da konut yardımı</label>
+        <label><input type="checkbox" name="ulasim"> Ulaşım ya da araç</label>
+        <label><input type="checkbox" name="bilet"> Yıllık uçak bileti</label>
+      </fieldset>
+      <label class="gizli" aria-hidden="true">Web<input name="web" tabindex="-1" autocomplete="off"></label>
+      <button class="btn koyu" type="submit">Anonim gönder</button>
+      <p class="durum" id="veri-durum" role="status" aria-live="polite"></p>
+      <p class="not">Adın, e-postan ya da işverenin sorulmaz; bilgin kimseyle eşleştirilemez. Bir grupta en az 3 kayıt olmadan hiçbir rakam yayınlanmaz.</p>
+    </form>
+  </section>
+  <section class="grup icerik">
+    <h2 class="bolum">Dubai'de maaş hakkında bilmen gerekenler</h2>
+    <p>BAE'de çalışanların maaşından gelir vergisi kesilmez. Maaşlar WPS (ücret koruma sistemi) üzerinden banka hesabına yatırılır. Teklifte temel maaş ve ek ödemeler ayrı yazılır; konut, ulaşım ve yıllık bilet gibi haklar toplamı ciddi ölçüde değiştirir.</p>
+    <p>Kıdem tazminatı temel maaş üzerinden hesaplanır: özel sektörde ilk beş yıl için her yıl 21 günlük, sonrası için her yıl 30 günlük temel maaş. Bu yüzden toplam maaş içinde temel maaşın payı önemlidir. Resmi kurallar için <a href="https://www.mohre.gov.ae" target="_blank" rel="noopener">MOHRE</a> sitesine bak.</p>
+    <p>Dubai'de yaşam masrafını hesaplamak için <a href="/araclar/">hesaplama araçlarımızı</a>, ev kiraları için <a href="/kira-fiyatlari/">kira rehberini</a> kullanabilirsin.</p>
+  </section>
+  <section class="grup">{faq_html(MAAS_FAQ)}</section>
+</main>
+{VERI_JS}"""
+    return layout(title="Dubai maaşları 2026: mesleklere göre gerçek maaşlar · Merhaba Dubai",
+                  desc="Dubai'de maaşlar ne kadar? Türklerin anonim paylaştığı gerçek maaşlar: mesleğe ve deneyime göre ortanca aylık maaş (AED). Sen de paylaş.",
+                  path="/maaslar/", body=body, nav="araclar", jsonld=[faq_ld(MAAS_FAQ)]).replace("<body>", '<body data-veri="maas">', 1)
+
+
+def kira_page():
+    body = f"""<section class="sayfabas"><div class="wrap"><h1>Dubai kira fiyatları</h1><p>Dubai'de yaşayan Türklerin paylaştığı güncel kiralar: semte ve ev tipine göre ortanca yıllık kira. Taşınmadan önce hangi semtte ne kadar ödeyeceğini gör, kendi kiranı da anonim ekle.</p></div></section>
+<main class="wrap tekkolon" id="icerik">
+  <section class="grup">
+    <h2 class="bolum">Semtlere göre kiralar</h2>
+    {veri_tablo("kira")}
+    <p class="not">Toplam <b id="veri-say">{_fmt(VERI_OZET.get("toplam", {}).get("kira", 0))}</b> kayıt. Tutarlar yıllık kiradır (AED); aylık karşılığı bilgi içindir. Ortanca, kayıtların tam ortasındaki değerdir.</p>
+  </section>
+  <section class="grup">
+    <h2 class="bolum">Kiranı anonim paylaş</h2>
+    <form class="form" id="veri-form" novalidate>
+      <input type="hidden" name="tur" value="kira">
+      <div class="ikili">
+        <label>Semt<select name="semt" required><option value="">Seç</option>{_opts(VERI_SEMT)}</select></label>
+        <label>Ev tipi<select name="tip" required><option value="">Seç</option>{_opts(VERI_TIP)}</select></label>
+      </div>
+      <div class="ikili">
+        <label>Kira (AED)<input name="tutar" type="number" inputmode="numeric" min="500" step="100" required placeholder="Örn. 85000"></label>
+        <label>Dönem<select name="donem"><option value="yillik">Yıllık</option><option value="aylik">Aylık</option></select></label>
+      </div>
+      <div class="ikili">
+        <label>Çek sayısı<select name="cek"><option>1</option><option>2</option><option selected>4</option><option>6</option><option>12</option><option>Aylık ödeme</option></select></label>
+        <fieldset class="kutular"><legend>Ev</legend><label><input type="checkbox" name="esyali"> Eşyalı</label></fieldset>
+      </div>
+      <label class="gizli" aria-hidden="true">Web<input name="web" tabindex="-1" autocomplete="off"></label>
+      <button class="btn koyu" type="submit">Anonim gönder</button>
+      <p class="durum" id="veri-durum" role="status" aria-live="polite"></p>
+      <p class="not">Adres, bina adı ya da kişisel bilgi sorulmaz. Bir semt ve ev tipinde en az 3 kayıt olmadan hiçbir rakam yayınlanmaz.</p>
+    </form>
+  </section>
+  <section class="grup icerik">
+    <h2 class="bolum">Dubai'de ev kiralarken bilmen gerekenler</h2>
+    <p>Kira genelde yıllık belirlenir ve 1 ile 12 arasında çekle ödenir. Sözleşme Ejari sistemine kaydedilir; Ejari olmadan DEWA bağlatamaz ve oturum işlemlerinde sorun yaşayabilirsin. Kiradan başka depozito, emlakçı komisyonu ve DEWA bağlantı ücretlerini de hesaba kat.</p>
+    <p>Kira artışları Dubai Land Department'ın resmi kira endeksine bağlıdır. Sözleşmeni yenilemeden önce <a href="https://dubailand.gov.ae" target="_blank" rel="noopener">Dubai Land Department</a> sitesinden kontrol et. Ayrıntılı adımlar için <a href="/rehber/dubaide-ev-kiralama-ve-ejari/">ev kiralama ve Ejari rehberimize</a>, taşınma masrafı için <a href="/araclar/#tasinma">hesaplama aracına</a> bak.</p>
+  </section>
+  <section class="grup">{faq_html(KIRA_FAQ)}</section>
+</main>
+{VERI_JS}"""
+    return layout(title="Dubai ev kiraları 2026: semtlere göre kira fiyatları · Merhaba Dubai",
+                  desc="Dubai'de ev kirası ne kadar? Türklerin anonim paylaştığı güncel kiralar: semte ve ev tipine göre ortanca yıllık kira (AED). Sen de paylaş.",
+                  path="/kira-fiyatlari/", body=body, nav="araclar", jsonld=[faq_ld(KIRA_FAQ)]).replace("<body>", '<body data-veri="kira">', 1)
+
+
 def main():
     global VERSION, EVENTS, PLACES, TODAY, MEKAN_IMG, ETKINLIK_IMG, FUEL
     days = [json.loads(p.read_text(encoding="utf-8")) for p in sorted((ROOT / "content/days").glob("*.json"), reverse=True)]
@@ -712,11 +884,15 @@ def main():
     write("soru/index.html", soru_page())
     write("piyasa/index.html", piyasa_page())
     write("araclar/index.html", araclar_page())
+    write("maaslar/index.html", maas_page())
+    write("kira-fiyatlari/index.html", kira_page())
     urls += [(SITE + "/etkinlikler/", EVENTS.get("updated", TODAY), "daily", "0.8"),
              (SITE + "/mekanlar/", PLACES.get("updated", TODAY), "weekly", "0.7"),
              (SITE + "/soru/", TODAY, "yearly", "0.3"),
              (SITE + "/piyasa/", TODAY, "daily", "0.8"),
-             (SITE + "/araclar/", TODAY, "monthly", "0.7")]
+             (SITE + "/araclar/", TODAY, "monthly", "0.7"),
+             (SITE + "/maaslar/", VERI_OZET.get("guncellendi") or TODAY, "weekly", "0.8"),
+             (SITE + "/kira-fiyatlari/", VERI_OZET.get("guncellendi") or TODAY, "weekly", "0.8")]
 
     sm = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
     sm += [f"<url><loc>{u}</loc><lastmod>{m}</lastmod><changefreq>{c}</changefreq><priority>{p}</priority></url>" for u, m, c, p in urls]
