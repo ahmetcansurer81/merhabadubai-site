@@ -708,7 +708,8 @@ def veri_tablo(tur):
     else:
         head = "<tr><th>Semt</th><th>Ev tipi</th><th>Ortanca (AED/yıl)</th><th>Aylık karşılığı</th><th>Kayıt</th></tr>"
     if not rows:
-        body = '<tr class="bos"><td colspan="5">Henüz yeterli veri yok. Bir grupta en az 3 kayıt olunca burada görünecek; ilk paylaşanlardan sen ol.</td></tr>'
+        return (f'<div class="tablo-kay" hidden><table class="veri" id="veri-{tur}"><thead>{head}</thead><tbody></tbody></table></div>'
+                '<p class="veri-bos" id="veri-bos">Henüz yeterli veri yok. Bir grupta en az 3 kayıt olunca burada görünecek; ilk paylaşanlardan sen ol.</p>')
     elif tur == "maas":
         body = "".join(f"<tr><td>{e(r['a'])}</td><td>{e(r['b'])}</td><td>{_fmt(r['orta'])}</td><td>{_fmt(r['alt'])} – {_fmt(r['ust'])}</td><td>{r['n']}</td></tr>" for r in rows)
     else:
@@ -725,6 +726,7 @@ VERI_JS = """<script>
     const rows=d[tur]||[], tb=document.querySelector('#veri-'+tur+' tbody'), say=document.getElementById('veri-say');
     if(say&&d.toplam) say.textContent=fmt(d.toplam[tur]||0);
     if(!tb||!rows.length) return;
+    tb.closest('.tablo-kay').hidden=false; const bos=document.getElementById('veri-bos'); if(bos) bos.hidden=true;
     tb.innerHTML=rows.map(r=>tur==='maas'
       ?`<tr><td>${esc(r.a)}</td><td>${esc(r.b)}</td><td>${fmt(r.orta)}</td><td>${fmt(r.alt)} – ${fmt(r.ust)}</td><td>${r.n}</td></tr>`
       :`<tr><td>${esc(r.a)}</td><td>${esc(r.b)}</td><td>${fmt(r.orta)}</td><td>${fmt(r.orta/12)}</td><td>${r.n}</td></tr>`).join('');

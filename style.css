@@ -391,3 +391,5 @@ footer .kucuk a{color:#8D7FA6}
 .form fieldset.kutular legend{font-weight:600;font-size:17px;margin-bottom:8px;width:100%}
 .form fieldset.kutular label{flex-direction:row;align-items:center;gap:8px;font-weight:500}
 .form fieldset.kutular input{width:18px;height:18px;accent-color:var(--mor)}
+.veri-bos{color:var(--gri);font-style:italic;padding:18px 0;border-bottom:1px solid var(--cizgi)}
+.grup .form{border-top:0;padding-top:4px}
