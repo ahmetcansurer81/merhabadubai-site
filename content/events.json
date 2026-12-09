@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08",
+  "updated": "2026-12-09",
   "intro": "Bu hafta ve önümüzdeki günlerde Dubai'de neler var? Takvimi her gün güncelliyoruz. Bilet ve saat değişiklikleri için etkinliğin resmi sayfasını kontrol et.",
   "events": [
     {
@@ -14,13 +14,23 @@
     },
     {
       "start": "2026-12-11",
-      "end": "2026-12-13",
-      "dateLabel": "11-13 Aralık",
-      "title": "Sole DXB",
-      "place": "Dubai Design District (d3)",
-      "text": "Müzik, sanat, moda, spor ve sokak kültürünü bir araya getiren üç günlük festival.",
+      "end": "2026-12-31",
+      "dateLabel": "11 Aralık'tan itibaren",
+      "title": "Guggenheim Abu Dhabi açılıyor",
+      "place": "Saadiyat Kültür Bölgesi, Abu Dhabi",
+      "text": "Frank Gehry imzalı yeni müze ziyarete açılıyor. Genel giriş 70 dirhem, 18 yaş altı ücretsiz.",
       "tag": "Kültür",
-      "url": "https://www.visitdubai.com/cs/festivals-and-events/dubai-events-calendar/sole-dxb"
+      "url": "https://www.khaleejtimes.com/uae/guggenheim-abu-dhabi-museum-tickets-available-december-11-2026-opening"
+    },
+    {
+      "start": "2026-12-01",
+      "end": "2026-12-31",
+      "dateLabel": "Her gün 16:30",
+      "title": "Dubai Creek gün batımı feribot turu (FR3)",
+      "place": "Al Ghubaiba Deniz Ulaşımı İstasyonu, Bur Dubai",
+      "text": "Creek boyunca gidiş-dönüş gün batımı turu. Silver 50, Gold 75 dirhem; 2 yaş altı ücretsiz.",
+      "tag": "Gezi",
+      "url": "https://www.thenationalnews.com/lifestyle/things-to-do/2026/11/26/dubais-rta-brings-back-new-years-eve-cruises-with-front-row-views-of-fireworks/"
     },
     {
       "start": "2026-12-18",
@@ -38,7 +48,7 @@
       "dateLabel": "31 Aralık",
       "title": "Yılbaşı gecesi",
       "place": "Downtown, Dubai Marina, Palm ve sahil bölgeleri",
-      "text": "Şehrin birçok noktasında havai fişek gösterileri. Downtown'a gidecekler için yollar erken kapanıyor, metroyla gitmeyi planla.",
+      "text": "Şehrin birçok noktasında havai fişek gösterileri. RTA bu gece özel feribot, abra ve su taksisi turları düzenliyor (rezervasyon: marinebooking@rta.ae). Downtown'a gidecekler için yollar erken kapanıyor, metroyla gitmeyi planla.",
       "tag": "Kutlama",
       "url": "https://www.visitdubai.com/en/festivals-and-events"
     }
