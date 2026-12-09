@@ -9,6 +9,7 @@
     "gunaydin": true,
     "stories": 6,
     "representative_stories": 5,
-    "morning_post": true
+    "morning_post": true,
+    "evening_post": true
   }
 }
