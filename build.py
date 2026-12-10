@@ -261,6 +261,14 @@ def day_page(day, all_days, guides, is_home):
     return layout(title=title, desc=desc, path=path, body=body, og_img=b.get("image"), jsonld=ld, nav="bugun" if is_home else "", extra_head=pre, ust=serit(day), hero=True)
 
 
+def rehber_link(html, guides):
+    """Turn /rehber/<slug>/ mentions in body text into links titled with the guide name."""
+    titles = {g["slug"]: g["title"] for g in guides}
+    return re.sub(r"/rehber/([a-z0-9-]+)/",
+                  lambda m: f'<a href="/rehber/{m.group(1)}/">{e(titles[m.group(1)])}</a>' if m.group(1) in titles else m.group(0),
+                  html)
+
+
 def article_page(a, day, guides):
     siblings = [x for x in [day["banner"]] + day.get("items", []) if x["slug"] != a["slug"]]
     paras = a.get("body") or [a["text"]]
@@ -278,7 +286,7 @@ def article_page(a, day, guides):
     </div>
     <figure class="kapak">{picture(a.get('image'), a['title'], [800, 1200, 1800], "(max-width:1100px) 100vw, 1044px", ratio=16/9, eager=True)}</figure>
     <div class="makale icerik">
-      {''.join(f'<p>{e(p)}</p>' for p in paras)}
+      {''.join(f'<p>{rehber_link(e(p), guides)}</p>' for p in paras)}
       <p class="kaynakkutu">{kaynak(a.get('source'), a.get('url'))}. Görsel temsilidir.</p>
     </div>
   </article>

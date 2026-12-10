@@ -119,7 +119,7 @@
   "short": "Konsolosluk",
   "category": "Türklere özel",
   "description": "T.C. Dubai Başkonsolosluğu'nda pasaport, kimlik, nüfus, vekaletname ve askerlik işlemleri: randevu, çalışma saatleri, adres ve dövizle askerlik bilgisi.",
-  "updated": "2026-12-08",
+  "updated": "2026-12-10",
   "updatedLabel": "Aralık 2026",
   "image": "https://d8j0ntlcm91z4.cloudfront.net/user_2wC5SBsajZjVfypT6j64QkMJsx4/hf_20261208_174045_98bcafc2-a88c-4053-ba77-d12d061b0252.png",
   "intro": "Pasaport yenilemek, çocuğunu nüfusa kaydettirmek, vekaletname vermek ya da askerlik işini halletmek için gideceğin yer T.C. Dubai Başkonsolosluğu. Neredeyse tüm işlemler randevuyla yapılıyor.",
@@ -134,19 +134,27 @@
      "rows": [
       [
        "Adres",
-       "World Trade Centre binası, Dubai"
+       "Dubai World Trade Center binası, 29. kat, Sheikh Zayed Road"
       ],
       [
        "Telefon",
-       "+971 4 331 47 88"
+       "+971 4 376 06 00"
+      ],
+      [
+       "Acil durum",
+       "+971 50 459 8229"
       ],
       [
        "Çalışma saatleri",
-       "Pazartesi-Cuma 09:00-12:00 / 13:00-16:00"
+       "Pazartesi-Cuma 08:30-12:00 / 13:00-16:30"
       ],
       [
        "Randevu",
-       "konsolosluk.gov.tr (e-Konsolosluk)"
+       "dubai-cg.mfa.gov.tr > Türk Vatandaşları İçin Konsolosluk İşlemleri"
+      ],
+      [
+       "7/24 konsolosluk çağrı merkezi",
+       "+90 312 292 29 29"
       ]
      ]
     }
@@ -154,19 +162,20 @@
    {
     "h": "Randevu nasıl alınır?",
     "steps": [
-     "konsolosluk.gov.tr adresine gir ve T.C. kimlik numaranla işlemini seç.",
-     "Dubai Başkonsolosluğu'nu ve uygun saati seç.",
+     "dubai-cg.mfa.gov.tr adresine gir ve \"Türk Vatandaşları İçin Konsolosluk İşlemleri\" bölümünü aç.",
+     "Yapacağın işlemi ve uygun gün ve saati seç.",
      "İstenen belgeleri listeden kontrol et; eksik belge randevunu boşa çıkarır.",
-     "Randevu saatinde belgelerin asıllarıyla git."
+     "Randevu saatinde belgelerin asıllarıyla git. Randevunu aynı sitedeki \"Randevu Sorgulama\" bölümünden kontrol edip iptal edebilirsin."
     ],
     "p": [
-     "Randevusuz konsolosluk başvurusu kabul edilmiyor. Telefonla ya da e-postayla randevu verilmiyor."
+     "Online randevu olmadan konsolosluk başvurusu kabul edilmiyor. Aşağıdaki teslim ve ehliyet belgesi işlemleri bunun dışında."
     ]
    },
    {
-    "h": "Kimlik, pasaport ve ehliyet teslimi",
+    "h": "Randevusuz işlemler: teslim ve ehliyet belgesi",
     "p": [
-     "Hazır olan kimlik kartı, pasaport ve ehliyetler randevusuz teslim alınabiliyor: hafta içi 10:00-12:00 arasında Başkonsolosluğa bizzat gitmen yeterli."
+     "Hazır olan kimlik kartı, pasaport ve ehliyetler randevusuz teslim alınabiliyor: hafta içi 10:00-12:00 arasında Başkonsolosluğa bizzat gitmen yeterli.",
+     "Türk ehliyetini BAE ehliyetine çevirmek için gereken belge başvurusu da randevusuz: hafta içi 09:00-12:00 arasında ehliyetinin aslıyla bizzat başvurabilirsin."
     ]
    },
    {
@@ -205,12 +214,16 @@
   ],
   "sources": [
    {
-    "name": "T.C. Dubai Başkonsolosluğu",
+    "name": "T.C. Dubai Başkonsolosluğu: iletişim",
+    "url": "https://dubai-cg.mfa.gov.tr/Mission/Contact"
+   },
+   {
+    "name": "T.C. Dubai Başkonsolosluğu: teslim duyurusu",
     "url": "https://dubai-cg.mfa.gov.tr/Mission/ShowAnnouncement/415614"
    },
    {
-    "name": "e-Konsolosluk",
-    "url": "https://www.konsolosluk.gov.tr/"
+    "name": "T.C. Dubai Başkonsolosluğu: ehliyet belgesi duyurusu",
+    "url": "https://dubai-cg.mfa.gov.tr/Mission/ShowAnnouncement/416687"
    },
    {
     "name": "MSB dövizle askerlik bedeli duyurusu",
@@ -849,7 +862,7 @@
   "title": "Türk ehliyetini Dubai ehliyetine çevirme",
   "short": "Ehliyet çevirme",
   "description": "Türkiye ehliyeti Dubai'de sınavsız BAE ehliyetine çevrilebiliyor. Gerekli belgeler, konsolosluk yazısı, göz testi ve RTA başvuru adımları.",
-  "updated": "2026-12-08",
+  "updated": "2026-12-10",
   "updatedLabel": "Aralık 2026",
   "image": "https://d8j0ntlcm91z4.cloudfront.net/user_2wC5SBsajZjVfypT6j64QkMJsx4/hf_20261208_172527_7316fb03-38ca-4fcd-a0cd-40ab8bd9e85d.png",
   "intro": "İyi haber: Türkiye, Dubai'de ehliyeti doğrudan değiştirilebilen ülkeler listesinde. Yani sürücü kursuna gitmeden, sınava girmeden Türk ehliyetini BAE ehliyetine çevirebilirsin. RTA'ya göre Ocak 2026 itibarıyla bu listede 57 ülke var.",
@@ -893,7 +906,7 @@
    }
   ],
   "tips": [
-   "Konsolosluk belgesi için Dubai Başkonsolosluğu'nun randevu sistemini önceden kontrol et.",
+   "Konsolosluk belgesi için randevu gerekmiyor: hafta içi 09:00-12:00 arasında ehliyetinin aslıyla Dubai Başkonsolosluğu'na bizzat git.",
    "Ehliyetin süresi dolmak üzereyse önce Türkiye'de yenile; süresi geçmiş ehliyet çevrilemez.",
    "Başvuru sırasında Türk ehliyetinin aslını teslim etmen istenebilir."
   ],
@@ -905,6 +918,10 @@
    {
     "name": "WAM",
     "url": "https://www.wam.ae/en/article/bybndlu-dubai-rta-replaces-over-58000-foreign-driving"
+   },
+   {
+    "name": "T.C. Dubai Başkonsolosluğu",
+    "url": "https://dubai-cg.mfa.gov.tr/Mission/ShowAnnouncement/416687"
    }
   ],
   "category": "Ulaşım"
