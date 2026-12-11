@@ -1,7 +1,27 @@
 {
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "intro": "Bu hafta ve önümüzdeki günlerde Dubai'de neler var? Takvimi her gün güncelliyoruz. Bilet ve saat değişiklikleri için etkinliğin resmi sayfasını kontrol et.",
   "events": [
+    {
+      "start": "2026-10-08",
+      "end": "2027-05-31",
+      "dateLabel": "Her gün 09:00-21:00",
+      "title": "Dubai Miracle Garden (15. sezon)",
+      "place": "Al Barsha South 3",
+      "text": "Milyonlarca çiçek ve 50'den fazla çiçek düzenlemesi. BAE sakinlerine Emirates ID ile indirimli bilet; 3 yaş altı ücretsiz. Biletler resmi sitede.",
+      "tag": "Gezi",
+      "url": "https://www.khaleejtimes.com/travel/uae-attractions/dubai-miracle-garden-season-15-ticket-prices-opening-hours-best-time-to-visit"
+    },
+    {
+      "start": "2026-10-12",
+      "end": "2027-05-31",
+      "dateLabel": "Sezon boyunca",
+      "title": "Dubai Safari Park (8. sezon)",
+      "place": "Al Warqa 5, Al Aweer Road",
+      "text": "Safari Park Pass 50 dirhem (3 yaş ve üzeri): altı bölge, kısa çöl safarisi, sunumlar ve ücretsiz otopark dahil.",
+      "tag": "Gezi",
+      "url": "https://gulfnews.com/lifestyle/from-al-maha-to-pogi-the-baboon-first-look-inside-dubai-safari-parks-eighth-season-1.500706201"
+    },
     {
       "start": "2026-10-14",
       "end": "2027-05-31",
@@ -28,19 +48,9 @@
       "dateLabel": "17 Ocak'a kadar",
       "title": "Dubai Shopping Festival",
       "place": "Şehrin genelinde",
-      "text": "İndirimler, çekilişler, her gece iki drone gösterisi ve Nessnass Beach'te ücretsiz yemek festivali.",
+      "text": "İndirimler, çekilişler ve 17 Ocak'a kadar her akşam 20:00 ve 22:00'de JBR ile Bluewaters arasındaki koyda ücretsiz ışık ve drone gösterisi.",
       "tag": "Festival",
       "url": "https://www.khaleejtimes.com/dubai-shopping-festival-2026-dates-events-guide"
-    },
-    {
-      "start": "2026-12-11",
-      "end": "2026-12-31",
-      "dateLabel": "11 Aralık'tan itibaren",
-      "title": "Guggenheim Abu Dhabi açılıyor",
-      "place": "Saadiyat Kültür Bölgesi, Abu Dhabi",
-      "text": "Frank Gehry imzalı yeni müze ziyarete açılıyor. Genel giriş 70 dirhem, 18 yaş altı ücretsiz.",
-      "tag": "Kültür",
-      "url": "https://www.khaleejtimes.com/uae/guggenheim-abu-dhabi-museum-tickets-available-december-11-2026-opening"
     },
     {
       "start": "2026-12-11",
@@ -53,16 +63,6 @@
       "url": "https://gulfnews.com/uae/dubai/hatta-winter-returns-with-six-festivals-and-new-events-1.500777727"
     },
     {
-      "start": "2026-12-18",
-      "end": "2026-12-18",
-      "dateLabel": "18 Aralık",
-      "title": "Dubai Racing Carnival: Festive Friday",
-      "place": "Meydan Racecourse",
-      "text": "Dubai Racing Carnival kapsamında yılbaşı temalı at yarışı gecesi.",
-      "tag": "Spor",
-      "url": "https://www.visitdubai.com/en/festivals-and-events/dubai-events-calendar/dubai-racing-carnival-festive-friday"
-    },
-    {
       "start": "2026-12-20",
       "end": "2026-12-20",
       "dateLabel": "20 Aralık",
@@ -70,16 +70,6 @@
       "place": "Hatta",
       "text": "3 km'lik gece koşusu; kapılar 16:00'da açılıyor, start 19:00.",
       "tag": "Spor",
-      "url": "https://gulfnews.com/uae/dubai/hatta-winter-returns-with-six-festivals-and-new-events-1.500777727"
-    },
-    {
-      "start": "2026-12-26",
-      "end": "2027-01-02",
-      "dateLabel": "26 Aralık-2 Ocak",
-      "title": "Hatta Bal ve Tarım Festivali",
-      "place": "Hatta Wedding Hall, Hatta",
-      "text": "70'ten fazla arıcı ve 40 yerel çiftlik; bal tadımı, atölyeler, yemek kamyonları.",
-      "tag": "Festival",
       "url": "https://gulfnews.com/uae/dubai/hatta-winter-returns-with-six-festivals-and-new-events-1.500777727"
     },
     {
