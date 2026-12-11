@@ -1,12 +1,5 @@
 {
   "version": 1,
-  "include": [
-    "/api/*",
-    "/content/*",
-    "/build.py",
-    "/README.md",
-    "/.git/*",
-    "/indexnow.py"
-  ],
-  "exclude": []
+  "include": ["/*"],
+  "exclude": ["/logo-white.png", "/favicon.png", "/barlow-condensed-latin-800-normal.woff2", "/barlow-latin-400-normal.woff2"]
 }
